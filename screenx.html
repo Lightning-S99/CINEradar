@@ -41,22 +41,17 @@
       </nav>
 
       <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
-        <div>
-          <span class="salon-etiket detay-etiket etiket-screenx">SCREENX</span>
+        <div class="detay-ust-sol">
+          <div class="detay-marka-rozet">
+            <img src="img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo">
+          </div>
           <h1 id="salon-baslik" class="detay-baslik">ScreenX Salon Bilgileri ve İncelememiz</h1>
           <p class="detay-aciklama">
             Çoklu projeksiyon teknolojisiyle görüntüyü salonun sağ ve sol yan duvarlarına taşıyarak 270 derecelik
             panoramik bir görüş alanı oluşturan; özellikle geniş mekanlı sahnelerde çevreleme hissi veren formattır.
           </p>
+
           <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Perde Yapısı</span>
-              <span class="teknik-deger">270° Üç Cepheli Panoramik</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Projeksiyon</span>
-              <span class="teknik-deger">5'li Senkronize Çoklu Yansıtma</span>
-            </div>
             <div class="teknik-kutu">
               <span class="teknik-etiket">Koltuk Düzeni</span>
               <span class="teknik-deger">Geniş Açılı Standart Amfi</span>
@@ -66,6 +61,17 @@
               <span class="teknik-deger">G - H - I Sıraları (Tam Merkez)</span>
             </div>
           </div>
+
+          <div id="sinemalar" class="ozet-sinemalar-kutu">
+            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+            <ul class="ozet-sinema-liste" role="list">
+              <li>Emaar Square Mall — Üsküdar <span>Anadolu Yakası · İdeal: G–H Merkez</span></li>
+              <li>Piazza AVM — Maltepe <span>Anadolu Yakası · İdeal: G Sırası (8–13)</span></li>
+              <li>Kanyon AVM — Levent <span>Avrupa Yakası · İdeal: F–G Merkez Blok</span></li>
+              <li>Vadistanbul AVM — Sarıyer <span>Avrupa Yakası · İdeal: H Sırası Orta</span></li>
+            </ul>
+          </div>
+
           <div class="film-uyum-satiri">
             <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
             <div class="film-turu-etiketler">
@@ -76,60 +82,27 @@
             </div>
           </div>
         </div>
-        <div class="detay-kapak-cerceve">
-          <img src="img/screenx-kapak.svg" alt="ScreenX üç cepheli 270 derece panoramik perde illüstrasyonu" width="800" height="450">
+
+        <div class="detay-kapak-cerceve detay-logo-paneli">
+          <img src="img/screenx-logo.png" alt="ScreenX panoramik sinema formatı logosu" width="800" height="170" class="ters-beyaz-logo" fetchpriority="high">
         </div>
       </section>
 
-      <section id="sinemalar" class="detay-bolum" aria-labelledby="sinemalar-baslik">
-        <div class="bolum-baslik-satiri">
-          <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
-          <div class="yaka-filtre-grup" role="group" aria-label="Yakaya göre filtrele">
-            <button type="button" class="yaka-filtre-buton aktif" data-filtre="tumu" aria-pressed="true">Tümü (4)</button>
-            <button type="button" class="yaka-filtre-buton" data-filtre="anadolu" aria-pressed="false">Anadolu Yakası (2)</button>
-            <button type="button" class="yaka-filtre-buton" data-filtre="avrupa" aria-pressed="false">Avrupa Yakası (2)</button>
+      <!-- 1. 270 DERECE TAM PERDE GÖRÜNÜMÜ -->
+      <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
+        <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi 270° Tam Perde Görünümü</h2>
+        <figure class="tam-perde-kapsayici">
+          <div class="tam-perde-gorsel-alan">
+            <img src="img/screenx-kapak.svg" alt="ScreenX üç cepheli 270 derece panoramik perde görünümü" width="800" height="450" loading="lazy">
           </div>
-        </div>
-
-        <div class="sinema-listesi-grid">
-          <article class="sinema-kutu" data-yaka="anadolu">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Emaar Square Mall — Üsküdar</h3>
-              <span class="yaka-etiket">Anadolu Yakası</span>
-            </div>
-            <p class="sinema-not">Yan duvar kaplaması yansıma yapmayan mat dokudadır; orta-üst sıralardan 3 cephe simetrik görünür.</p>
-            <p class="ideal-sira">İdeal Koltuk: G ve H Sıraları, Orta Merkez</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="anadolu">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Piazza AVM — Maltepe</h3>
-              <span class="yaka-etiket">Anadolu Yakası</span>
-            </div>
-            <p class="sinema-not">Yan projeksiyon hizalaması düzgün çalışır; kenar duvarlara fazla yaklaşmadan merkez koltuk seçilmelidir.</p>
-            <p class="ideal-sira">İdeal Koltuk: G Sırası, 8 - 13 Numara Arası</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="avrupa">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Kanyon AVM — Levent</h3>
-              <span class="yaka-etiket">Avrupa Yakası</span>
-            </div>
-            <p class="sinema-not">Akustik denge ve yan duvar parlaklık uyumu başarılıdır; orta bloktan çevresel etki net hissedilir.</p>
-            <p class="ideal-sira">İdeal Koltuk: F ve G Sıraları, Merkez Blok</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="avrupa">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Vadistanbul AVM — Sarıyer</h3>
-              <span class="yaka-etiket">Avrupa Yakası</span>
-            </div>
-            <p class="sinema-not">Geniş salon mimarisi sayesinde yan duvar görüntüleri göz yormadan çevresel görüşü tamamlar.</p>
-            <p class="ideal-sira">İdeal Koltuk: H Sırası, Orta Blok</p>
-          </article>
-        </div>
+          <figcaption class="tam-perde-altyazi">
+            <strong>ScreenX 270° Üç Cepheli Panoramik Perde Simetrisi</strong>
+            <span>Ana perde ile sağ ve sol yan duvar yansıtmalarının orta-üst sıralardan görünümü</span>
+          </figcaption>
+        </figure>
       </section>
 
+      <!-- 2. DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -153,45 +126,16 @@
               <div class="kriter-ust"><span>Koltuk Konforu ve Diz Mesafesi</span><span>8.4 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 84%;"></div></div>
             </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Temizlik ve Salon Bakımı</span><span>8.8 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 88%;"></div></div>
-            </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Altyazı Okunabilirliği</span><span>8.9 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 89%;"></div></div>
-            </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Bilet Fiyat / Performans Oranı</span><span>8.2 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 82%;"></div></div>
-            </div>
-
-            <!-- CINEradar Görsel İdeal Koltuk Radarı -->
-            <div class="koltuk-radari" aria-label="ScreenX ideal koltuk bölgesi şeması">
-              <div class="koltuk-radari-baslik">
-                <span>CINEradar 270° Simetri Haritası</span>
-                <span>G – H – I Tam Merkez</span>
-              </div>
-              <div class="radar-perde-yay" aria-hidden="true"></div>
-              <div class="radar-sira-izgara">
-                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
-                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok"></span><span class="radar-blok radar-blok-yakin"></span></div>
-                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok radar-blok-yakin"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
-              </div>
-              <div class="radar-lejant">
-                <span><i class="lejant-nokta lejant-ideal"></i>Simetrik 3 Cephe (G–I Merkez)</span>
-                <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
-                <span><i class="lejant-nokta lejant-yakin"></i>Tek Duvar Baskın (Kenar/Ön)</span>
-              </div>
-            </div>
           </div>
 
           <div class="deneyim-not-karti">
+            <div class="deneyim-madde">
+              <h3>Ekip Gözlem Notumuz</h3>
+              <p>
+                Yan duvarlar filmin tamamında değil, yönetmenin seçtiği aksiyon ve manzara sahnelerinde açılıyor;
+                devreye girdiği anlarda salonun duvarları kaybolmuş hissi yaratıyor.
+              </p>
+            </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
               <p>
@@ -206,30 +150,36 @@
                 ve 270 derece simetrisi bozulur. İlk 3 sıra ise yan perdeleri geride bırakır.
               </p>
             </div>
-            <div class="deneyim-madde">
-              <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                Yan duvarlar filmin tamamında değil, yönetmenin seçtiği aksiyon ve manzara sahnelerinde açılıyor;
-                devreye girdiği anlarda salonun duvarları kaybolmuş hissi yaratıyor.
-              </p>
-            </div>
+          </div>
+        </div>
+
+        <div class="koltuk-radari" aria-label="ScreenX ideal koltuk bölgesi şeması">
+          <div class="koltuk-radari-baslik">
+            <span>CINEradar 270° Simetri Haritası</span>
+            <span>G – H – I Tam Merkez</span>
+          </div>
+          <div class="radar-perde-yay" aria-hidden="true"></div>
+          <div class="radar-sira-izgara">
+            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
+            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok"></span><span class="radar-blok radar-blok-yakin"></span></div>
+            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok radar-blok-yakin"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+          </div>
+          <div class="radar-lejant">
+            <span><i class="lejant-nokta lejant-ideal"></i>Simetrik 3 Cephe (G–I Merkez)</span>
+            <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
+            <span><i class="lejant-nokta lejant-yakin"></i>Tek Duvar Baskın (Kenar/Ön)</span>
           </div>
         </div>
       </section>
 
+      <!-- 3. SALON YERLEŞİMİ VE AÇI ŞEMALARI -->
       <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
         <h2 id="foto-baslik" class="detay-bolum-baslik">Salon Yerleşimi ve Açı Şemaları</h2>
         <div class="fotograf-galeri-grid galeri-sema-grid">
           <figure class="foto-kart">
-            <button
-              type="button"
-              class="foto-zoom-buton"
-              data-baslik="ScreenX H Sırası Merkez — 270° Panoramik Simetri"
-              data-aciklama="Ana perdeyi doğrudan karşılayan, sağ ve sol yan duvar projeksiyonlarını eşit açıyla gören merkez nokta."
-            >
-              <img src="img/taslak-perde-acisi.svg" alt="ScreenX H sırasından üç cepheli perde görüş konisi şeması" width="800" height="450" loading="lazy">
-              <span class="foto-zoom-etiket">Şemayı Büyüt ↗</span>
-            </button>
+            <img src="img/taslak-perde-acisi.svg" alt="ScreenX H sırasından üç cepheli perde görüş konisi şeması" width="800" height="450" loading="lazy">
             <figcaption class="foto-altyazi">
               <span class="foto-baslik">H Sırası Merkez — 270° Panoramik Simetri</span>
               <span class="foto-kamera-bilgi">Ana perdeyi doğrudan, yan perdeleri ise çevresel görüşte tutan nokta</span>
@@ -237,15 +187,7 @@
           </figure>
 
           <figure class="foto-kart">
-            <button
-              type="button"
-              class="foto-zoom-buton"
-              data-baslik="ScreenX Üst-Orta Sıra Yükseltisi"
-              data-aciklama="Üç cepheli projeksiyonun kesintisiz birleştiği G, H ve I basamaklarının kesit görünümü."
-            >
-              <img src="img/taslak-salon-genel.svg" alt="ScreenX stadyum amfi eğimi ve göz hizası şeması" width="800" height="450" loading="lazy">
-              <span class="foto-zoom-etiket">Şemayı Büyüt ↗</span>
-            </button>
+            <img src="img/taslak-salon-genel.svg" alt="ScreenX stadyum amfi eğimi ve göz hizası şeması" width="800" height="450" loading="lazy">
             <figcaption class="foto-altyazi">
               <span class="foto-baslik">Üst-Orta Sıra Yükseltisi ve Yan Duvar Hizası</span>
               <span class="foto-kamera-bilgi">Yan duvar projeksiyonlarının tam boy göründüğü arka-orta basamaklar</span>
@@ -266,7 +208,7 @@
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, temizlik puanınızı ve 270 derece perde gözleminizi bizimle paylaşabilirsiniz.</p>
+          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve 270 derece perde notunuzu bizimle paylaşabilirsiniz.</p>
         </div>
         <a href="deneyim-paylas.html?salon=SCREENX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
       </div>
@@ -281,29 +223,10 @@
     </div>
   </footer>
 
-  <dialog id="foto-lightbox" class="foto-lightbox" closedby="any" aria-labelledby="lightbox-baslik">
-    <div class="lightbox-ic">
-      <div class="lightbox-ust">
-        <div class="lightbox-baslik-grup">
-          <span id="lightbox-sayac" class="lightbox-sayac">1 / 2</span>
-          <h2 id="lightbox-baslik" class="lightbox-baslik">Açı Şeması</h2>
-        </div>
-        <form method="dialog">
-          <button type="submit" class="lightbox-kapat" aria-label="Önizlemeyi kapat">Kapat ✕</button>
-        </form>
-      </div>
-      <div class="lightbox-gorsel-alani">
-        <img id="lightbox-gorsel" src="img/taslak-perde-acisi.svg" alt="" width="800" height="450">
-      </div>
-      <div class="lightbox-alt-bar">
-        <p id="lightbox-aciklama" class="lightbox-alt-aciklama"></p>
-        <div id="lightbox-gecis-grup" class="lightbox-gecis-grup">
-          <button type="button" id="lightbox-onceki" class="lightbox-nav-buton">← Önceki</button>
-          <button type="button" id="lightbox-sonraki" class="lightbox-nav-buton">Sonraki →</button>
-        </div>
-      </div>
-    </div>
-  </dialog>
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+  </button>
 
   <script src="js/script.js"></script>
 </body>

@@ -1,9 +1,9 @@
 /* =========================================================
    CINEradar — ANA JAVASCRIPT DOSYASI
    1) Masaüstü ve mobil uyumlu, kasma yapmayan gerçekçi fener efekti
-   2) Ana sayfa ihtiyaca göre salon filtreleme & detay yaka filtreleme
+   2) Ana sayfa ihtiyaca göre hızlı salon filtreleme
    3) Etkileşimli CINEradar koltuk radarı bilgi satırı
-   4) İleri-geri ve dokunmatik kaydırma (swipe) destekli Lightbox
+   4) Sağda kaydırdıkça yüzen Mısır Floating Action Button (Yukarı Çık)
    5) Deneyim formu doğrulama, görsel önizleme, URL salon seçimi
    ========================================================= */
 
@@ -77,7 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
     );
   }
 
-  /* 2A. ANA SAYFA — İHTİYACA GÖRE HIZLI SALON FİLTRELEME */
+  /* 2. ANA SAYFA — İHTİYACA GÖRE HIZLI SALON FİLTRELEME */
   const salonFiltreButonlari = document.querySelectorAll(".salon-filtre-buton");
   const salonKartlari = document.querySelectorAll(".salon-kart[data-kategori]");
 
@@ -95,28 +95,6 @@ document.addEventListener("DOMContentLoaded", () => {
           const kategoriler = (kart.dataset.kategori || "").split(" ");
           const goster = kategori === "tumu" || kategoriler.includes(kategori);
           kart.hidden = !goster;
-        });
-      });
-    });
-  }
-
-  /* 2B. DETAY SAYFALARI — YAKA HIZLI FİLTRELEME */
-  const filtreButonlari = document.querySelectorAll(".yaka-filtre-buton");
-  const sinemaKutulari = document.querySelectorAll(".sinema-kutu[data-yaka]");
-
-  if (filtreButonlari.length > 0 && sinemaKutulari.length > 0) {
-    filtreButonlari.forEach((buton) => {
-      buton.addEventListener("click", () => {
-        const secilenYaka = buton.dataset.filtre;
-        filtreButonlari.forEach((b) => {
-          const aktif = b === buton;
-          b.classList.toggle("aktif", aktif);
-          b.setAttribute("aria-pressed", aktif ? "true" : "false");
-        });
-
-        sinemaKutulari.forEach((kutu) => {
-          const goster = secilenYaka === "tumu" || kutu.dataset.yaka === secilenYaka;
-          kutu.hidden = !goster;
         });
       });
     });
@@ -141,9 +119,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
       let mesaj = "Standart Bölge: Dengeli görüş açısı, hafif yan veya üst perspektif.";
       if (blok.classList.contains("radar-blok-ideal")) {
-        mesaj = "★ İdeal Radar Bölgesi: Perde tam göz hizasında, ses dengesi ve altyazı okunabilirliği maksimum.";
+        mesaj = "★ İdeal Radar Bölgesi: Perde tam göz hizasında, ses dengesi ve görüntü bütünlüğü maksimum.";
       } else if (blok.classList.contains("radar-blok-yakin")) {
-        mesaj = "Dikkat Bölgesi: Perdeye çok yakın veya dik yan açı; boyun ve altyazı takibi yorucu olabilir.";
+        mesaj = "Dikkat Bölgesi: Perdeye çok yakın veya dik yan açı; boyun açısı yorucu olabilir.";
       }
       blok.setAttribute("aria-label", mesaj);
 
@@ -157,81 +135,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* 4. FOTOĞRAF VE ŞEMA TAM BOYUT ÖNİZLEME (İLERİ / GERİ + SWIPE LIGHTBOX) */
-  const lightbox = document.getElementById("foto-lightbox");
-  const lightboxGorsel = document.getElementById("lightbox-gorsel");
-  const lightboxBaslik = document.getElementById("lightbox-baslik");
-  const lightboxAciklama = document.getElementById("lightbox-aciklama");
-  const lightboxSayac = document.getElementById("lightbox-sayac");
-  const lightboxGecisGrup = document.getElementById("lightbox-gecis-grup");
-  const oncekiButon = document.getElementById("lightbox-onceki");
-  const sonrakiButon = document.getElementById("lightbox-sonraki");
-  const zoomButonlar = Array.from(document.querySelectorAll(".foto-zoom-buton"));
+  /* 4. SAĞDA KAYDIRDIKÇA YÜZEN MISIR FLOATING ACTION BUTTON */
+  const misirFab = document.getElementById("misir-fab");
 
-  if (lightbox && lightboxGorsel && zoomButonlar.length > 0) {
-    let aktifIndeks = 0;
-    let dokunmaBaslangicX = 0;
-
-    const gorselGoster = (indeks) => {
-      aktifIndeks = (indeks + zoomButonlar.length) % zoomButonlar.length;
-      const buton = zoomButonlar[aktifIndeks];
-      const img = buton.querySelector("img");
-      if (!img) return;
-
-      lightboxGorsel.src = img.currentSrc || img.src;
-      lightboxGorsel.alt = img.alt;
-      if (lightboxBaslik) lightboxBaslik.textContent = buton.dataset.baslik || "Salon Görseli";
-      if (lightboxAciklama) lightboxAciklama.textContent = buton.dataset.aciklama || "";
-      if (lightboxSayac) lightboxSayac.textContent = `${aktifIndeks + 1} / ${zoomButonlar.length}`;
-      if (lightboxGecisGrup) lightboxGecisGrup.hidden = zoomButonlar.length <= 1;
+  if (misirFab) {
+    const fabDurumGuncelle = () => {
+      misirFab.classList.toggle("gorunur", window.scrollY > 140);
     };
 
-    zoomButonlar.forEach((buton, indeks) => {
-      buton.addEventListener("click", () => {
-        gorselGoster(indeks);
-        lightbox.showModal();
-      });
-    });
+    fabDurumGuncelle();
+    window.addEventListener("scroll", fabDurumGuncelle, { passive: true });
 
-    if (oncekiButon) {
-      oncekiButon.addEventListener("click", () => gorselGoster(aktifIndeks - 1));
-    }
-
-    if (sonrakiButon) {
-      sonrakiButon.addEventListener("click", () => gorselGoster(aktifIndeks + 1));
-    }
-
-    document.addEventListener("keydown", (olay) => {
-      if (!lightbox.open || zoomButonlar.length <= 1) return;
-      if (olay.key === "ArrowLeft") gorselGoster(aktifIndeks - 1);
-      if (olay.key === "ArrowRight") gorselGoster(aktifIndeks + 1);
-    });
-
-    /* Mobil dokunmatik sağa/sola kaydırma (swipe) desteği */
-    lightbox.addEventListener(
-      "touchstart",
-      (olay) => {
-        if (olay.touches.length > 0) dokunmaBaslangicX = olay.touches[0].clientX;
-      },
-      { passive: true }
-    );
-
-    lightbox.addEventListener(
-      "touchend",
-      (olay) => {
-        if (zoomButonlar.length <= 1 || olay.changedTouches.length === 0) return;
-        const farkX = olay.changedTouches[0].clientX - dokunmaBaslangicX;
-        if (Math.abs(farkX) > 45) {
-          gorselGoster(farkX < 0 ? aktifIndeks + 1 : aktifIndeks - 1);
-        }
-      },
-      { passive: true }
-    );
-
-    lightbox.addEventListener("click", (olay) => {
-      if (olay.target === lightbox) {
-        lightbox.close();
-      }
+    misirFab.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
 
@@ -312,7 +228,13 @@ document.addEventListener("DOMContentLoaded", () => {
       (olay) => {
         const alan = olay.target;
         if (alan && alan.matches && alan.matches(".form-girdi, .form-secim, .form-metin-alani") && alan.value !== "") {
-          alan.classList.toggle("hatali-alan", !alan.validity.valid);
+          const gecersiz = !alan.validity.valid;
+          alan.classList.toggle("hatali-alan", gecersiz);
+          if (gecersiz) {
+            alan.setAttribute("aria-invalid", "true");
+          } else {
+            alan.removeAttribute("aria-invalid");
+          }
         }
       },
       true
@@ -322,6 +244,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "invalid",
       (olay) => {
         olay.target.classList.add("hatali-alan");
+        olay.target.setAttribute("aria-invalid", "true");
       },
       true
     );
@@ -329,12 +252,14 @@ document.addEventListener("DOMContentLoaded", () => {
     deneyimFormu.addEventListener("input", (olay) => {
       if (olay.target.validity && olay.target.validity.valid) {
         olay.target.classList.remove("hatali-alan");
+        olay.target.removeAttribute("aria-invalid");
       }
     });
 
     deneyimFormu.addEventListener("change", (olay) => {
       if (olay.target !== dosyaGirdisi && olay.target.validity && olay.target.validity.valid) {
         olay.target.classList.remove("hatali-alan");
+        olay.target.removeAttribute("aria-invalid");
       }
     });
 
@@ -368,8 +293,11 @@ document.addEventListener("DOMContentLoaded", () => {
     deneyimFormu.addEventListener("reset", () => {
       if (dosyaGirdisi) dosyaGirdisi.setCustomValidity("");
       onizlemeTemizle();
-      const hataliAlanlar = deneyimFormu.querySelectorAll(".hatali-alan");
-      hataliAlanlar.forEach((alan) => alan.classList.remove("hatali-alan"));
+      const hataliAlanlar = deneyimFormu.querySelectorAll(".hatali-alan, [aria-invalid]");
+      hataliAlanlar.forEach((alan) => {
+        alan.classList.remove("hatali-alan");
+        alan.removeAttribute("aria-invalid");
+      });
     });
 
     if (temizleButonu) {

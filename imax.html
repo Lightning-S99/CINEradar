@@ -40,24 +40,19 @@
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
-      <!-- SALON GENEL ÖZETİ -->
+      <!-- SALON GENEL ÖZETİ & KESİLMEYEN 9:16 DİKEY KAPAK -->
       <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
-        <div>
-          <span class="salon-etiket detay-etiket etiket-imax">IMAX</span>
+        <div class="detay-ust-sol">
+          <div class="detay-marka-rozet">
+            <img src="img/imax-logo.jpg" alt="IMAX" width="756" height="195">
+          </div>
           <h1 id="salon-baslik" class="detay-baslik">IMAX Salon Bilgileri ve İncelememiz</h1>
           <p class="detay-aciklama">
             Zeminden tavana uzanan hafif kavisli dev perdesi, çift projeksiyon parlaklığı ve lazer kalibrasyonlu
             çok kanallı ses sistemiyle özellikle yüksek bütçeli görsel yapımlarda en geniş görüş açısını sunan formattır.
           </p>
+
           <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Perde Yapısı</span>
-              <span class="teknik-deger">Tam Duvar Kavisli Dev Perde</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Ses Sistemi</span>
-              <span class="teknik-deger">Lazer Kalibrasyonlu Çevresel Ses</span>
-            </div>
             <div class="teknik-kutu">
               <span class="teknik-etiket">Koltuk Düzeni</span>
               <span class="teknik-deger">Dik Eğimli Stadyum Amfi</span>
@@ -67,6 +62,17 @@
               <span class="teknik-deger">G - H - I Sıraları (Orta Blok)</span>
             </div>
           </div>
+
+          <div id="sinemalar" class="ozet-sinemalar-kutu">
+            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+            <ul class="ozet-sinema-liste" role="list">
+              <li>Akasya AVM — Üsküdar <span>Anadolu Yakası · İdeal: G–H (11–16)</span></li>
+              <li>Hilltown AVM — Küçükyalı <span>Anadolu Yakası · İdeal: F–G Merkez</span></li>
+              <li>İstinyePark AVM — Sarıyer <span>Avrupa Yakası · İdeal: H–I Orta Blok</span></li>
+              <li>Marmara Park AVM — Esenyurt <span>Avrupa Yakası · İdeal: H–J Orta Blok</span></li>
+            </ul>
+          </div>
+
           <div class="film-uyum-satiri">
             <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
             <div class="film-turu-etiketler">
@@ -77,62 +83,27 @@
             </div>
           </div>
         </div>
+
         <div class="detay-kapak-cerceve">
-          <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş kapısı" width="900" height="1600" class="kapak-odak-imax" fetchpriority="high">
+          <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş kapısı" width="900" height="1600" fetchpriority="high">
         </div>
       </section>
 
-      <!-- 1. BU SALON HANGİ SİNEMALARDA VAR? -->
-      <section id="sinemalar" class="detay-bolum" aria-labelledby="sinemalar-baslik">
-        <div class="bolum-baslik-satiri">
-          <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
-          <div class="yaka-filtre-grup" role="group" aria-label="Yakaya göre filtrele">
-            <button type="button" class="yaka-filtre-buton aktif" data-filtre="tumu" aria-pressed="true">Tümü (4)</button>
-            <button type="button" class="yaka-filtre-buton" data-filtre="anadolu" aria-pressed="false">Anadolu Yakası (2)</button>
-            <button type="button" class="yaka-filtre-buton" data-filtre="avrupa" aria-pressed="false">Avrupa Yakası (2)</button>
+      <!-- 1. TAM PERDE GÖRÜNÜMÜ VİTRİNİ -->
+      <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
+        <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde Görünümü</h2>
+        <figure class="tam-perde-kapsayici">
+          <div class="tam-perde-gorsel-alan">
+            <img src="img/imax-perde.jpg" alt="IMAX salonunda koltuk sıralarının üzerinden tam duvar dev perde görünümü" width="900" height="1600" class="tam-perde-odak-ust" loading="lazy">
           </div>
-        </div>
-
-        <div class="sinema-listesi-grid">
-          <article class="sinema-kutu" data-yaka="anadolu">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Akasya AVM — Üsküdar</h3>
-              <span class="yaka-etiket">Anadolu Yakası</span>
-            </div>
-            <p class="sinema-not">Geniş kavisli perde oranı ve dik amfi yerleşimi sayesinde ön sıradaki izleyiciler görüşü kapatmaz.</p>
-            <p class="ideal-sira">İdeal Koltuk: G ve H Sıraları, 11 - 16 Numara Arası</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="anadolu">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Hilltown AVM — Küçükyalı</h3>
-              <span class="yaka-etiket">Anadolu Yakası</span>
-            </div>
-            <p class="sinema-not">Yeni nesil koltuk aralığı ve dengeli akustik yalıtımı ile uzun süreli filmlerde konforludur.</p>
-            <p class="ideal-sira">İdeal Koltuk: F ve G Sıraları, Orta Merkez</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="avrupa">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">İstinyePark AVM — Sarıyer</h3>
-              <span class="yaka-etiket">Avrupa Yakası</span>
-            </div>
-            <p class="sinema-not">Yüksek tavanlı salon mimarisi ve parlak lazer projeksiyon kalitesiyle referans salonlardan biridir.</p>
-            <p class="ideal-sira">İdeal Koltuk: H ve I Sıraları, Orta Blok</p>
-          </article>
-
-          <article class="sinema-kutu" data-yaka="avrupa">
-            <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Marmara Park AVM — Esenyurt</h3>
-              <span class="yaka-etiket">Avrupa Yakası</span>
-            </div>
-            <p class="sinema-not">Büyük perde boyutu nedeniyle ilk dört sırada boyun açısı zorlanabilir; üst-orta sıralar tercih edilmelidir.</p>
-            <p class="ideal-sira">İdeal Koltuk: H, I ve J Sıraları, Orta Blok</p>
-          </article>
-        </div>
+          <figcaption class="tam-perde-altyazi">
+            <strong>IMAX Tam Duvar Kavisli Perde ve Amfi Görüş Açısı</strong>
+            <span>Orta-üst sıralardan (G–H) perdenin tamamını kapsayan bakış hizası</span>
+          </figcaption>
+        </figure>
       </section>
 
-      <!-- 2. BİZİM DENEYİMLERİMİZ VE PUANLAMALARIMIZ -->
+      <!-- 2. BİZİM DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -156,45 +127,16 @@
               <div class="kriter-ust"><span>Koltuk Konforu ve Diz Mesafesi</span><span>8.6 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 86%;"></div></div>
             </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Temizlik ve Salon Bakımı</span><span>9.1 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 91%;"></div></div>
-            </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Altyazı Okunabilirliği</span><span>9.0 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 90%;"></div></div>
-            </div>
-
-            <div class="kriter-satir">
-              <div class="kriter-ust"><span>Bilet Fiyat / Performans Oranı</span><span>8.5 / 10</span></div>
-              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 85%;"></div></div>
-            </div>
-
-            <!-- CINEradar Görsel İdeal Koltuk Radarı -->
-            <div class="koltuk-radari" aria-label="IMAX ideal koltuk bölgesi şeması">
-              <div class="koltuk-radari-baslik">
-                <span>CINEradar Koltuk Haritası</span>
-                <span>G – H – I Merkez</span>
-              </div>
-              <div class="radar-perde-yay" aria-hidden="true"></div>
-              <div class="radar-sira-izgara">
-                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
-              </div>
-              <div class="radar-lejant">
-                <span><i class="lejant-nokta lejant-ideal"></i>İdeal Radar Bölgesi</span>
-                <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
-                <span><i class="lejant-nokta lejant-yakin"></i>Dik Boyun Açısı (A–C)</span>
-              </div>
-            </div>
           </div>
 
           <div class="deneyim-not-karti">
+            <div class="deneyim-madde">
+              <h3>Ekip Gözlem Notumuz</h3>
+              <p>
+                Özellikle IMAX kameralarıyla çekilmiş yapımlarda üst ve alt siyah bantların kalkması sahne derinliğini
+                ciddi biçimde artırıyor. Ses seviyesi yüksek ancak diyalog netliği ve salon temizliği başarılı.
+              </p>
+            </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
               <p>
@@ -209,31 +151,37 @@
                 gerekir. En kenar koltuklarda ise kavis nedeniyle hafif perspektif daralması oluşur.
               </p>
             </div>
-            <div class="deneyim-madde">
-              <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                Özellikle IMAX kameralarıyla çekilmiş yapımlarda üst ve alt siyah bantların kalkması sahne derinliğini
-                ciddi biçimde artırıyor. Ses seviyesi yüksek ancak diyalog netliği ve salon temizliği başarılı.
-              </p>
-            </div>
+          </div>
+        </div>
+
+        <!-- İki kutunun altında tam ortalanmış CINEradar Koltuk Haritası -->
+        <div class="koltuk-radari" aria-label="IMAX ideal koltuk bölgesi şeması">
+          <div class="koltuk-radari-baslik">
+            <span>CINEradar Koltuk Haritası</span>
+            <span>G – H – I Merkez</span>
+          </div>
+          <div class="radar-perde-yay" aria-hidden="true"></div>
+          <div class="radar-sira-izgara">
+            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+          </div>
+          <div class="radar-lejant">
+            <span><i class="lejant-nokta lejant-ideal"></i>İdeal Radar Bölgesi</span>
+            <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
+            <span><i class="lejant-nokta lejant-yakin"></i>Dik Boyun Açısı (A–C)</span>
           </div>
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR -->
+      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR (SADE KARTLAR) -->
       <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
         <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
         <div class="fotograf-galeri-grid">
           <figure class="foto-kart foto-kart-dikey">
-            <button
-              type="button"
-              class="foto-zoom-buton"
-              data-baslik="IMAX Salon 7 — Giriş Kapısı"
-              data-aciklama="Mavi aydınlatmalı IMAX giriş tabelası ve salon numarası yönlendirmesi."
-            >
-              <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş tabelası" width="900" height="1600" loading="lazy">
-              <span class="foto-zoom-etiket">Tam Boyut ↗</span>
-            </button>
+            <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş tabelası" width="900" height="1600" loading="lazy">
             <figcaption class="foto-altyazi">
               <span class="foto-baslik">IMAX Salon 7 — Giriş Kapısı</span>
               <span class="foto-kamera-bilgi">Mavi ışıklı IMAX tabelası ve salon giriş koridoru</span>
@@ -241,15 +189,7 @@
           </figure>
 
           <figure class="foto-kart foto-kart-dikey">
-            <button
-              type="button"
-              class="foto-zoom-buton"
-              data-baslik="IMAX Salonu — Perde Bakış Açısı"
-              data-aciklama="Amfi koltukların üzerinden tam duvar dev IMAX perdesi yüksekliği ve görüntü parlaklığı."
-            >
-              <img src="img/imax-perde.jpg" alt="IMAX salonunda koltukların üzerinden dev perde görünümü" width="900" height="1600" loading="lazy">
-              <span class="foto-zoom-etiket">Tam Boyut ↗</span>
-            </button>
+            <img src="img/imax-perde.jpg" alt="IMAX salonunda koltukların üzerinden dev perde görünümü" width="900" height="1600" loading="lazy">
             <figcaption class="foto-altyazi">
               <span class="foto-baslik">IMAX Salonu — Perde Bakış Açısı</span>
               <span class="foto-kamera-bilgi">Yerden tavana uzanan dev IMAX perdesi ve sıra eğimi</span>
@@ -270,7 +210,7 @@
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, temizlik puanınızı ve perde açısı gözleminizi bizimle paylaşabilirsiniz.</p>
+          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve perde açısı notunuzu bizimle paylaşabilirsiniz.</p>
         </div>
         <a href="deneyim-paylas.html?salon=IMAX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
       </div>
@@ -285,29 +225,10 @@
     </div>
   </footer>
 
-  <dialog id="foto-lightbox" class="foto-lightbox" closedby="any" aria-labelledby="lightbox-baslik">
-    <div class="lightbox-ic">
-      <div class="lightbox-ust">
-        <div class="lightbox-baslik-grup">
-          <span id="lightbox-sayac" class="lightbox-sayac">1 / 2</span>
-          <h2 id="lightbox-baslik" class="lightbox-baslik">Salon Fotoğrafı</h2>
-        </div>
-        <form method="dialog">
-          <button type="submit" class="lightbox-kapat" aria-label="Fotoğraf önizlemesini kapat">Kapat ✕</button>
-        </form>
-      </div>
-      <div class="lightbox-gorsel-alani">
-        <img id="lightbox-gorsel" src="img/imax-perde.jpg" alt="" width="900" height="1600">
-      </div>
-      <div class="lightbox-alt-bar">
-        <p id="lightbox-aciklama" class="lightbox-alt-aciklama"></p>
-        <div id="lightbox-gecis-grup" class="lightbox-gecis-grup">
-          <button type="button" id="lightbox-onceki" class="lightbox-nav-buton">← Önceki</button>
-          <button type="button" id="lightbox-sonraki" class="lightbox-nav-buton">Sonraki →</button>
-        </div>
-      </div>
-    </div>
-  </dialog>
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+  </button>
 
   <script src="js/script.js"></script>
 </body>
