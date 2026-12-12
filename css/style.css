@@ -43,6 +43,7 @@ html {
   box-sizing: border-box;
   scroll-behavior: smooth;
   color-scheme: dark;
+  background-color: var(--zemin-siyah);
 }
 
 body,
@@ -73,12 +74,27 @@ span {
 }
 
 body {
+  position: relative;
+  isolation: isolate;
   margin: 0;
   background-color: var(--zemin-siyah);
   color: var(--metin-beyaz);
   font-family: var(--yazi-tipi);
   font-size: 1rem;
   line-height: 1.6;
+}
+
+/* Sayfa kaydırıldığında sabit kalan alt köşe & alt orta #2F0A19 ışık sızması */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(ellipse 52% 44% at 0% 100%, rgba(47, 10, 25, 0.28) 0%, rgba(47, 10, 25, 0.12) 45%, transparent 78%),
+    radial-gradient(ellipse 52% 44% at 100% 100%, rgba(47, 10, 25, 0.28) 0%, rgba(47, 10, 25, 0.12) 45%, transparent 78%),
+    radial-gradient(ellipse 58% 40% at 50% 100%, rgba(47, 10, 25, 0.24) 0%, rgba(47, 10, 25, 0.10) 48%, transparent 80%);
 }
 
 h1,
@@ -533,20 +549,20 @@ textarea:focus-visible {
   overflow: hidden;
 }
 
-.kart-gorsel-link img {
+.kart-gorsel-link > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
 }
 
-/* Resmi format logolu koyu kapak kartları (Gold Class, 4DX, ScreenX) */
+/* Resmi format logolu koyu kapak kartları */
 .kart-gorsel-link.kart-logo-kapak {
   background: radial-gradient(circle at 50% 45%, #1c1c24 0%, #09090c 100%);
   padding: 2.2rem 2.6rem;
 }
 
-.kart-gorsel-link.kart-logo-kapak img {
+.kart-gorsel-link.kart-logo-kapak > img {
   width: auto;
   height: auto;
   max-width: 78%;
@@ -558,13 +574,88 @@ textarea:focus-visible {
   filter: brightness(0) invert(1);
 }
 
-/* Dikey salon kapı fotoğraflarının ana sayfa 16:9 kart odakları */
+/* Ana sayfa salon kartlarının sol üst köşe gerçek logo rozetleri */
+.salon-logo-rozet {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0.26rem 0.58rem;
+  background-color: rgba(8, 8, 10, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+}
+
+.salon-logo-rozet img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-height: 20px;
+  max-width: 112px;
+  object-fit: contain;
+}
+
+.salon-logo-rozet-imax {
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--renk-imax);
+  border-color: rgba(0, 114, 206, 0.65);
+}
+
+.salon-logo-rozet-imax img {
+  max-height: 30px;
+}
+
+.salon-logo-rozet-gold {
+  height: 34px;
+  padding: 0.2rem 0.55rem;
+  border-color: rgba(229, 184, 75, 0.42);
+}
+
+.salon-logo-rozet-gold img {
+  max-height: 26px;
+}
+
+.salon-logo-rozet-screenx img {
+  max-height: 15px;
+}
+
+.salon-logo-rozet-starium {
+  padding: 0.18rem 0.45rem;
+  background-color: #050507;
+  border-color: rgba(217, 115, 24, 0.48);
+}
+
+.salon-logo-rozet-starium img {
+  max-height: 22px;
+}
+
+.salon-etiket.kart-metin-rozet {
+  left: 0.75rem;
+  border-radius: 6px;
+}
+
+/* Salon kapı fotoğraflarının ana sayfa 16:9 kart odakları */
 .kapak-odak-imax {
   object-position: 85% 28%;
 }
 
 .kapak-odak-gold {
-  object-position: center 34%;
+  object-position: center 36%;
+}
+
+.kapak-odak-4dx {
+  object-position: center 42%;
+}
+
+.kapak-odak-screenx {
+  object-position: center 48%;
 }
 
 .kapak-odak-starium {
@@ -575,7 +666,7 @@ textarea:focus-visible {
   object-position: center 21%;
 }
 
-.salon-kart:hover .kart-gorsel-link img {
+.salon-kart:hover .kart-gorsel-link > img {
   transform: scale(1.03);
 }
 
@@ -637,19 +728,24 @@ textarea:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 36px;
-  padding: 0.42rem 1.7rem;
-  background-color: var(--buton-yesil);
-  color: #0d0d10;
+  min-height: 40px;
+  padding: 0.45rem 1.85rem;
+  background-color: var(--zemin-kutu);
+  border: 1px solid #3b3b42;
+  color: #f0f0f0;
   font-size: 0.85rem;
   font-weight: 800;
+  letter-spacing: 0.03em;
   border-radius: 999px;
   margin-bottom: 1.05rem;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
 .incele-buton:hover {
-  background-color: var(--buton-yesil-hover);
+  background-color: var(--zemin-kutu-hover);
+  border-color: #62626c;
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .kart-alt-linkler {
@@ -812,6 +908,14 @@ textarea:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+.detay-kapak-cerceve.detay-kapak-yatay {
+  aspect-ratio: 4 / 3;
+}
+
+.detay-kapak-cerceve.detay-kapak-yatay img {
+  object-fit: cover;
 }
 
 /* Dikey kapı fotoğrafı olmayan formatlar için resmi logo paneli */
@@ -1265,6 +1369,14 @@ textarea:focus-visible {
   grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
   margin-bottom: 1.25rem;
+}
+
+.foto-kart-tek-yatay {
+  margin-bottom: 1.25rem;
+}
+
+.foto-kart-tek-yatay > img {
+  max-height: 480px;
 }
 
 .foto-kart {
@@ -1936,7 +2048,7 @@ textarea:focus-visible {
    ========================================================= */
 .alt-bilgi {
   border-top: 1px solid var(--kenarlik-koyu);
-  background-color: #050505;
+  background-color: rgba(5, 5, 5, 0.78);
   padding-block: 2rem;
   margin-top: 3rem;
   color: var(--metin-soluk);
@@ -1971,6 +2083,10 @@ textarea:focus-visible {
   .detay-kapak-cerceve {
     max-width: 320px;
     margin-inline: auto;
+  }
+
+  .detay-kapak-cerceve.detay-kapak-yatay {
+    max-width: 480px;
   }
 
   .detay-kapak-cerceve.detay-logo-paneli {
