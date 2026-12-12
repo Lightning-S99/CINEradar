@@ -1,3 +1,48 @@
-.DS_Store
-newimg/
+# =========================================================
+# CINEradar — GitHub Gizlilik ve Güvenlik Filtresi (.gitignore)
+# Bu listedeki dosya ve klasörler bilgisayarınızda kalır,
+# "git add ." yaptığınızda GitHub'a YÜKLENMEZ.
+# =========================================================
+
+# Kişisel proje taslakları, ham fotoğraflar ve PDF notları
+*.pdf
 Floating Action Button.png
+newimg/
+_gizli/
+_taslak/
+
+# GPS metaverisi içeren, yayında kullanılmayan özgün fotoğraflar
+img/goldclass_perde.JPG
+img/imax_kapi.heic
+img/preimum_kapi.heic
+img/starium_kapi.heic
+img/premium_bekleme alani.heic
+img/premium_perde.heic
+img/starium_perde.JPG
+img/premium_koltuk.heic
+img/salon_genis_goruntu.heic
+img/premium_koltuk2.heic
+
+# Gizli anahtarlar, şifreler ve ortam değişkenleri
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+config.local.*
+
+# macOS ve Windows sistem izi / meta veri dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Kod editörü kişisel ayar klasörleri
+.vscode/
+.idea/
+*.swp
+*~

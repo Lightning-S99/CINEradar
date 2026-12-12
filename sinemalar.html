@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>İstanbul Sinema Salonları | CINEradar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="index.html#salonlar" class="aktif-bolum">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bolum">
+    <div class="konteyner">
+
+      <nav class="salon-kutulari-bar" aria-label="Salon formatları hızlı erişim">
+        <a href="imax.html" class="salon-kutu-link">IMAX</a>
+        <a href="gold-class.html" class="salon-kutu-link">GOLD CLASS</a>
+        <a href="4dx.html" class="salon-kutu-link">4DX</a>
+        <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
+        <a href="starium.html" class="salon-kutu-link">STARIUM</a>
+        <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
+      </nav>
+
+      <section class="sinema-rehber-ust" aria-labelledby="sinemalar-ana-baslik">
+        <h1 id="sinemalar-ana-baslik" class="sinema-rehber-baslik">İstanbul Sinema Salonları</h1>
+        <p class="sinema-rehber-aciklama">
+          Tüm özel salon formatlarının İstanbul'da hangi ilçe ve AVM'lerde bulunduğunu format veya ilçe seçerek kolayca filtreleyebilirsiniz.
+        </p>
+      </section>
+
+      <section class="sinema-filtre-panel" aria-label="Sinema salonu filtreleme seçenekleri">
+        <div class="sinema-format-butonlar" role="group" aria-label="Salon formatına göre filtrele">
+          <button type="button" class="sinema-format-buton aktif" data-sinema-format="tumu" aria-pressed="true">Tümü (20)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="imax" aria-pressed="false">IMAX (4)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="gold-class" aria-pressed="false">GOLD CLASS (17)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="4dx" aria-pressed="false">4DX (3)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="screenx" aria-pressed="false">SCREENX (5)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="starium" aria-pressed="false">STARIUM (1)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="premium-cinema" aria-pressed="false">PREMIUM CINEMA (4)</button>
+        </div>
+
+        <div class="sinema-filtre-alt">
+          <div class="sinema-ilce-grup">
+            <label for="sinema-ilce-filtre" class="sinema-ilce-etiket">İlçe / Yaka</label>
+            <select id="sinema-ilce-filtre" class="sinema-ilce-secim">
+              <option value="tumu">Tüm İstanbul (20 Sinema)</option>
+              <option value="yaka:anadolu">Anadolu Yakası (8)</option>
+              <option value="yaka:avrupa">Avrupa Yakası (12)</option>
+              <optgroup label="Anadolu Yakası İlçeleri">
+                <option value="Beykoz">Beykoz</option>
+                <option value="Kadıköy">Kadıköy</option>
+                <option value="Kartal">Kartal</option>
+                <option value="Maltepe">Maltepe</option>
+                <option value="Ümraniye">Ümraniye</option>
+                <option value="Üsküdar">Üsküdar</option>
+              </optgroup>
+              <optgroup label="Avrupa Yakası İlçeleri">
+                <option value="Arnavutköy">Arnavutköy</option>
+                <option value="Bakırköy">Bakırköy</option>
+                <option value="Beşiktaş">Beşiktaş</option>
+                <option value="Esenyurt">Esenyurt</option>
+                <option value="Fatih">Fatih</option>
+                <option value="Güngören">Güngören</option>
+                <option value="Sarıyer">Sarıyer</option>
+                <option value="Şişli">Şişli</option>
+              </optgroup>
+            </select>
+          </div>
+          <p id="sinema-sonuc-sayac" class="sinema-sonuc-sayac" aria-live="polite">20 sinema listeleniyor</p>
+        </div>
+      </section>
+
+      <section aria-label="Sinema listesi">
+        <div class="sinema-rehber-grid">
+
+          <article class="sinema-rehber-kart" data-formatlar="imax gold-class screenx premium-cinema" data-ilce="Üsküdar" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Akasya AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Üsküdar</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Acıbadem Mahallesi, Çeçen Sokak No:25, Üsküdar / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet etiket-imax">IMAX</a>
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="screenx.html" class="sinema-format-rozet etiket-screenx">ScreenX</a>
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class 4dx screenx" data-ilce="Üsküdar" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Emaar Square Mall</h2>
+              <span class="sinema-konum-rozet">İstanbul / Üsküdar</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Ünalan Mah., Ayazma Cad. No:78 Kapı No:B1-N-15, Üsküdar / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="4dx.html" class="sinema-format-rozet etiket-4dx">4DX</a>
+              <a href="screenx.html" class="sinema-format-rozet etiket-screenx">ScreenX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax gold-class screenx" data-ilce="Maltepe" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Hilltown Küçükyalı</h2>
+              <span class="sinema-konum-rozet">İstanbul / Maltepe</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Aydınevler Mahallesi, Çamlıca Sitesi Yolu Sk., 34765 Maltepe / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet etiket-imax">IMAX</a>
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="screenx.html" class="sinema-format-rozet etiket-screenx">ScreenX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="starium gold-class 4dx" data-ilce="Maltepe" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Maltepe Piazza AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Maltepe</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Cevizli Mahallesi, Tugay Yolu Cd. No:71, Maltepe / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="starium.html" class="sinema-format-rozet etiket-starium">STARIUM</a>
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="4dx.html" class="sinema-format-rozet etiket-4dx">4DX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class premium-cinema" data-ilce="Kartal" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Anatolium Marmara</h2>
+              <span class="sinema-konum-rozet">İstanbul / Kartal</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Soğanlık Yeni Mah., Soğanlık D-100 Kuzey Yanyol Cad. No:72, Kartal / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="premium-cinema" data-ilce="Kadıköy" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Tepe Nautilus AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Kadıköy</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Fatih Cad. No:1, Acıbadem, Kadıköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Beykoz" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Acarkent Coliseum</h2>
+              <span class="sinema-konum-rozet">İstanbul / Beykoz</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Acarkent Sitesi 3. Kısım, 9. Cadde No:2, 34820 Beykoz / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Ümraniye" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Metrogarden AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Ümraniye</span>
+            </div>
+            <span class="sinema-yaka-alt">Anadolu Yakası</span>
+            <p class="sinema-adres">Aşağı Dudullu Mah., Alemdağ Cd. No:940, Ümraniye / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax gold-class 4dx" data-ilce="Sarıyer" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">İstinyePark AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Sarıyer</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">İstinyePark AVM, İstinye Bayırı Cad., İstinye, Sarıyer / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet etiket-imax">IMAX</a>
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="4dx.html" class="sinema-format-rozet etiket-4dx">4DX <span class="yeni-mini-etiket">Yeni</span></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class screenx" data-ilce="Sarıyer" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Vadistanbul AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Sarıyer</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Vadistanbul, Ayazağa, Sarıyer / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="screenx.html" class="sinema-format-rozet etiket-screenx">ScreenX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class screenx" data-ilce="Şişli" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Kanyon AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Şişli (Levent)</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Büyükdere Cad. No:185, Levent, Şişli / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+              <a href="screenx.html" class="sinema-format-rozet etiket-screenx">ScreenX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Şişli" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Trump Towers</h2>
+              <span class="sinema-konum-rozet">İstanbul / Şişli</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Karkuyusu Sok. No:19, 34387 Şişli / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Beşiktaş" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Zorlu Center</h2>
+              <span class="sinema-konum-rozet">İstanbul / Beşiktaş</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Zorlu Center AVM, Beşiktaş / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Bakırköy" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">A Plus AVM (Ataköy)</h2>
+              <span class="sinema-konum-rozet">İstanbul / Bakırköy</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Ataköy A Plus, Adnan Kahveci Bulvarı 6. Kısım, Ataköy, Bakırköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Bakırköy" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Aqua Florya AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Bakırköy</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Aqua Florya AVM, Şenlikköy Mah., Yeşilköy Halkalı Cad. No:93, Florya, Bakırköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Bakırköy" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Capacity AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Bakırköy</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Zeytinlik Mah., Fişekhane Cad., 34140 Bakırköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Fatih" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Historia AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Fatih</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Vatan Cad. No:2, Aksaray, Fatih / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="gold-class" data-ilce="Güngören" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Kale AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Güngören</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Güven Mah., Londra Cad. No:89, Güngören / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="gold-class.html" class="sinema-format-rozet etiket-gold">Gold Class</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax" data-ilce="Esenyurt" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Marmara Park AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Esenyurt</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Güzelyurt Mahallesi, 1. Cadde No:33A, Esenyurt / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet etiket-imax">IMAX</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="premium-cinema" data-ilce="Arnavutköy" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Avlu 34 AVM</h2>
+              <span class="sinema-konum-rozet">İstanbul / Arnavutköy</span>
+            </div>
+            <span class="sinema-yaka-alt">Avrupa Yakası</span>
+            <p class="sinema-adres">Arnavutköy Merkez Mahallesi, 34275 Arnavutköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="sinema-bos-durum" class="sinema-bos-durum" hidden>
+          Seçtiğiniz salon formatı ve ilçe kriterine uyan sinema bulunamadı.
+        </p>
+      </section>
+
+      <div class="alt-cagri-kutu">
+        <div>
+          <h3>Salon ve Koltuk Deneyiminizi Paylaşın</h3>
+          <p>Listelenen sinemalarda oturduğunuz koltuk numarasını ve görüş açısı gözleminizi formumuzdan iletebilirsiniz.</p>
+        </div>
+        <a href="deneyim-paylas.html" class="beyaz-buton">Kayıt Formuna Git →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <a href="index.html">← Ana Sayfaya Dön</a>
+    </div>
+  </footer>
+
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

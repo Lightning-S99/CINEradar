@@ -306,4 +306,79 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
   }
+
+  /* 6. SİNEMALAR SAYFASI — FORMAT, YAKA VE İLÇE FİLTRELEME */
+  const formatButonlari = document.querySelectorAll(".sinema-format-buton");
+  const ilceSecim = document.getElementById("sinema-ilce-filtre");
+  const sinemaRehberKartlari = document.querySelectorAll(".sinema-rehber-kart");
+  const sinemaSayac = document.getElementById("sinema-sonuc-sayac");
+  const sinemaBosDurum = document.getElementById("sinema-bos-durum");
+
+  if (formatButonlari.length > 0 && sinemaRehberKartlari.length > 0) {
+    let aktifFormat = "tumu";
+
+    const gelenParam = new URLSearchParams(window.location.search).get("salon");
+    if (gelenParam) {
+      const kucuk = gelenParam.trim().toLowerCase();
+      const eslesenButon = Array.from(formatButonlari).find(
+        (b) => b.dataset.sinemaFormat === kucuk
+      );
+      if (eslesenButon) {
+        aktifFormat = kucuk;
+        formatButonlari.forEach((b) => {
+          const secili = b === eslesenButon;
+          b.classList.toggle("aktif", secili);
+          b.setAttribute("aria-pressed", secili ? "true" : "false");
+        });
+      }
+    }
+
+    const sinemalariFiltrele = () => {
+      const ilceDeger = ilceSecim ? ilceSecim.value : "tumu";
+      let gorunen = 0;
+
+      sinemaRehberKartlari.forEach((kart) => {
+        const formatlar = (kart.dataset.formatlar || "").split(" ");
+        const formatUygun = aktifFormat === "tumu" || formatlar.includes(aktifFormat);
+
+        let ilceUygun = true;
+        if (ilceDeger === "yaka:anadolu") {
+          ilceUygun = kart.dataset.yaka === "anadolu";
+        } else if (ilceDeger === "yaka:avrupa") {
+          ilceUygun = kart.dataset.yaka === "avrupa";
+        } else if (ilceDeger !== "tumu") {
+          ilceUygun = kart.dataset.ilce === ilceDeger;
+        }
+
+        const goster = formatUygun && ilceUygun;
+        kart.hidden = !goster;
+        if (goster) gorunen++;
+      });
+
+      if (sinemaSayac) {
+        sinemaSayac.textContent = `${gorunen} sinema listeleniyor`;
+      }
+      if (sinemaBosDurum) {
+        sinemaBosDurum.hidden = gorunen > 0;
+      }
+    };
+
+    formatButonlari.forEach((buton) => {
+      buton.addEventListener("click", () => {
+        aktifFormat = buton.dataset.sinemaFormat || "tumu";
+        formatButonlari.forEach((b) => {
+          const secili = b === buton;
+          b.classList.toggle("aktif", secili);
+          b.setAttribute("aria-pressed", secili ? "true" : "false");
+        });
+        sinemalariFiltrele();
+      });
+    });
+
+    if (ilceSecim) {
+      ilceSecim.addEventListener("change", sinemalariFiltrele);
+    }
+
+    sinemalariFiltrele();
+  }
 });
