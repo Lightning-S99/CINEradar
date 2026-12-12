@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon Rehberi | Sinema Salon ve Koltuk Deneyimleri</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <!-- Site isminizi buradan değiştirebilirsiniz -->
+      <a href="index.html" class="site-logo">SALON REHBERİ</a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="#salonlar">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- İLK AÇILIŞ EKRANI: İMLEÇ HAREKET ETTİKÇE FENER GİBİ ALTTAKİ YAZIYI GÖSTERİR -->
+    <section id="fener-alani" class="fener-alani" aria-label="Açılış ekranı">
+      <div class="fener-isik-izi" aria-hidden="true"></div>
+
+      <div class="fener-gizli-katman">
+        <p class="fener-ust-etiket">Sinema Salon ve Koltuk Rehberi</p>
+        <!-- Site isminizi ve mottonuzu buradan düzenleyebilirsiniz -->
+        <h1 class="fener-site-ismi">SALON REHBERİ</h1>
+        <p class="fener-motto">Doğru Salon, Doğru Koltuk, Gerçek Sinema Deneyimi.</p>
+      </div>
+
+      <div class="fener-alt-ipucu">
+        <p class="fener-ipucu-yazi">İmleci ekran üzerinde hareket ettirin</p>
+        <a href="#salonlar" class="asagi-kaydir-link">Salonları Keşfet ↓</a>
+      </div>
+    </section>
+
+    <!-- SALONLAR BÖLÜMÜ -->
+    <section id="salonlar" class="bolum">
+      <div class="konteyner">
+        <div class="bolum-baslik-alani">
+          <h2 class="bolum-baslik">Özel Sinema Salon Teknolojileri</h2>
+          <p class="bolum-aciklama">
+            İncelemek istediğiniz salon formatına tıklayarak hangi sinemalarda bulunduğunu,
+            koltuk açısı puanlarımızı ve çektiğimiz salon fotoğraflarını görebilirsiniz.
+          </p>
+        </div>
+
+        <!-- HIZLI GEÇİŞ SALON KUTULARI -->
+        <nav class="salon-kutulari-bar" aria-label="Salon formatları hızlı erişim">
+          <a href="imax.html" class="salon-kutu-link">IMAX</a>
+          <a href="gold-class.html" class="salon-kutu-link">GOLD CLASS</a>
+          <a href="4dx.html" class="salon-kutu-link">4DX</a>
+          <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
+          <a href="starium.html" class="salon-kutu-link">STARİUM</a>
+          <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
+        </nav>
+
+        <!-- 6'LI SALON KARTLARI İZGARASI -->
+        <div class="salon-kartlari-grid">
+
+          <!-- 1. IMAX -->
+          <article class="salon-kart">
+            <a href="imax.html" class="kart-gorsel-link">
+              <img src="img/imax-kapak.svg" alt="IMAX dev kavisli perde salon görünümü" width="800" height="450"
+                fetchpriority="high">
+              <span class="salon-etiket etiket-imax">IMAX</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">IMAX</h3>
+              <p class="kart-slogan">Maksimum Görüntü ve Kristal Ses Kalitesi!</p>
+              <a href="imax.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="imax.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="imax.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. GOLD CLASS -->
+          <article class="salon-kart">
+            <a href="gold-class.html" class="kart-gorsel-link">
+              <img src="img/gold-class-kapak.svg" alt="Gold Class yatabilir VIP koltuklu salon görünümü" width="800"
+                height="450" loading="lazy">
+              <span class="salon-etiket etiket-gold">GOLD CLASS</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">GOLD CLASS</h3>
+              <p class="kart-slogan">Yatabilir Koltuklarda Konforlu Sinema Deneyimi!</p>
+              <a href="gold-class.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="gold-class.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="gold-class.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. 4DX -->
+          <article class="salon-kart">
+            <a href="4dx.html" class="kart-gorsel-link">
+              <img src="img/4dx-kapak.svg" alt="4DX hareketli koltuk ve efekt salonu görünümü" width="800" height="450"
+                loading="lazy">
+              <span class="salon-etiket etiket-4dx">4DX</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">4DX</h3>
+              <p class="kart-slogan">Filme Göre Hareket Eden Koltuklar!</p>
+              <a href="4dx.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="4dx.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="4dx.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. SCREENX -->
+          <article class="salon-kart">
+            <a href="screenx.html" class="kart-gorsel-link">
+              <img src="img/screenx-kapak.svg" alt="ScreenX 270 derece üç duvarlı perde görünümü" width="800"
+                height="450" loading="lazy">
+              <span class="salon-etiket etiket-screenx">SCREENX</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">SCREENX</h3>
+              <p class="kart-slogan">270 Derece Üç Cepheli Panoramik Perde!</p>
+              <a href="screenx.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="screenx.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="screenx.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. STARİUM -->
+          <article class="salon-kart">
+            <a href="starium.html" class="kart-gorsel-link">
+              <img src="img/starium-kapak.svg" alt="Starium dev perde ve geniş amfi salon görünümü" width="800"
+                height="450" loading="lazy">
+              <span class="salon-etiket etiket-starium">STARİUM</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">STARİUM</h3>
+              <p class="kart-slogan">Daha Gerçekçi ve Canlı Görüntü!</p>
+              <a href="starium.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="starium.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="starium.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. PREMIUM CINEMA -->
+          <article class="salon-kart">
+            <a href="premium-cinema.html" class="kart-gorsel-link">
+              <img src="img/premium-cinema-kapak.svg" alt="Premium Cinema geniş deri koltuklu salon görünümü"
+                width="800" height="450" loading="lazy">
+              <span class="salon-etiket etiket-premium">PREMIUM CINEMA</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-baslik">PREMIUM CINEMA</h3>
+              <p class="kart-slogan">Deri Koltuklarda Konforlu Sinema Deneyimi!</p>
+              <a href="premium-cinema.html" class="incele-buton">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="premium-cinema.html#sinemalar" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Bu salon hangi sinemalarda var?</span>
+                </a>
+                <a href="premium-cinema.html#deneyim" class="kart-mini-link">
+                  <span class="soru-ikon" aria-hidden="true">?</span>
+                  <span>Deneyim ve puanlamalarımız</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- DENEYİM PAYLAŞMA FORMUNA YÖNLENDİRME BÖLÜMÜ -->
+        <div class="alt-cagri-kutu">
+          <div>
+            <h3>Salon ve Koltuk Deneyiminizi Paylaşın</h3>
+            <p>İzlediğiniz sinema salonunun koltuk açısını, ses dengesini ve çektiğiniz 16:9 fotoğrafları kayıt
+              formumuzdan iletebilirsiniz.</p>
+          </div>
+          <a href="deneyim-paylas.html" class="beyaz-buton">Kayıt Formuna Git →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 Salon Rehberi — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <a href="deneyim-paylas.html">Kullanıcı Deneyim Formu</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

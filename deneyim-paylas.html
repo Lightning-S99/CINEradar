@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon ve Koltuk Deneyimi Paylaş | Salon Rehberi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <a href="index.html" class="site-logo">SALON REHBERİ</a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="index.html#salonlar">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton" aria-current="page">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bolum">
+    <div class="konteyner">
+
+      <!-- SALONLAR ARASI HIZLI GEÇİŞ KUTULARI -->
+      <nav class="salon-kutulari-bar" aria-label="Salon formatları hızlı erişim">
+        <a href="imax.html" class="salon-kutu-link">IMAX</a>
+        <a href="gold-class.html" class="salon-kutu-link">GOLD CLASS</a>
+        <a href="4dx.html" class="salon-kutu-link">4DX</a>
+        <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
+        <a href="starium.html" class="salon-kutu-link">STARİUM</a>
+        <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
+      </nav>
+
+      <!-- KULLANICIDAN DENEYİM ALINAN FORM BÖLÜMÜ (PDF SAYFA 2) -->
+      <section class="form-dis-kapsayici" aria-labelledby="form-ana-baslik">
+        <h1 id="form-ana-baslik" class="form-ust-baslik">Salon ve Koltuk Deneyimi Paylaş</h1>
+        <p class="form-ust-aciklama">
+          Anadolu Yakası'nda deneyimlediğiniz bir sinema salonunun koltuk açısını, kısa gözlemlerinizi
+          ve varsa 16:9 yatay fotoğrafınızın çekim bilgilerini aşağıdaki kayıt formu üzerinden iletebilirsiniz.
+        </p>
+
+        <div class="form-cerceve-kutu">
+          <h2 id="kayit-formu-baslik" class="form-ic-baslik">Salon / Koltuk Kayıt Formu</h2>
+
+          <form id="salon-kayit-formu" action="#" method="post" enctype="multipart/form-data" aria-labelledby="kayit-formu-baslik">
+
+            <div class="form-grup">
+              <label for="ad-soyad" class="form-etiket">
+                Ad Soyad <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="ad-soyad"
+                name="ad_soyad"
+                class="form-girdi"
+                placeholder="Örn: Ayşe Yılmaz"
+                autocomplete="name"
+                required
+              >
+              <p class="form-hata-metni">Hata: Lütfen adınızı ve soyadınızı girin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="eposta" class="form-etiket">
+                E-Posta Adresi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="eposta"
+                name="eposta"
+                class="form-girdi"
+                placeholder="Örn: ayse@ornek.edu.tr"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                required
+              >
+              <p class="form-hata-metni">Hata: Lütfen ayse@ornek.edu.tr biçiminde geçerli bir e-posta adresi girin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="ilce" class="form-etiket">
+                İlçe Seçimi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <select id="ilce" name="ilce" class="form-secim" required>
+                <option value="">-- İlçe seçiniz --</option>
+                <option value="Kadıköy">Kadıköy</option>
+                <option value="Üsküdar">Üsküdar</option>
+                <option value="Ataşehir">Ataşehir</option>
+                <option value="Ümraniye">Ümraniye</option>
+                <option value="Maltepe">Maltepe</option>
+                <option value="Kartal">Kartal</option>
+                <option value="Pendik">Pendik</option>
+                <option value="Tuzla">Tuzla</option>
+                <option value="Beykoz">Beykoz</option>
+                <option value="Çekmeköy">Çekmeköy</option>
+                <option value="Sancaktepe">Sancaktepe</option>
+                <option value="Sultanbeyli">Sultanbeyli</option>
+                <option value="Şile">Şile</option>
+                <option value="Adalar">Adalar</option>
+              </select>
+              <p class="form-hata-metni">Hata: Lütfen deneyimlediğiniz sinemanın bulunduğu ilçeyi seçin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="sinema-salon" class="form-etiket">
+                Sinema ve Salon Adı <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="sinema-salon"
+                name="sinema_salon"
+                class="form-girdi"
+                placeholder="Örn: Kadıköy Sineması — Salon 1"
+                required
+              >
+              <p class="form-hata-metni">Hata: Lütfen sinema ve salon adını belirtin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="izleyici-grubu" class="form-etiket">
+                Uygun İzleyici Grubu <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <select id="izleyici-grubu" name="izleyici_grubu" class="form-secim" required>
+                <option value="">-- Hedef kitle seçiniz --</option>
+                <option value="Genel İzleyici">Genel İzleyici</option>
+                <option value="Aksiyon ve Görsel Efekt Odaklı">Aksiyon ve Görsel Efekt Odaklı</option>
+                <option value="Sinefil / Altyazılı Film İzleyicisi">Sinefil / Altyazılı Film İzleyicisi</option>
+                <option value="Konfor ve VIP Arayanlar">Konfor ve VIP Arayanlar</option>
+                <option value="Aile ve Çocuk">Aile ve Çocuk</option>
+                <option value="Öğrenci / Fiyat-Performans Odaklı">Öğrenci / Fiyat-Performans Odaklı</option>
+              </select>
+              <p class="form-hata-metni">Hata: Lütfen hedef izleyici grubunu seçin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="sira-koltuk" class="form-etiket">
+                Sıra ve Koltuk Numarası <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="sira-koltuk"
+                name="sira_koltuk"
+                class="form-girdi"
+                placeholder="Örn: G Sırası 8 Numara (İdeal) veya A-2 (Kötü)"
+                required
+              >
+              <p class="form-hata-metni">Hata: Lütfen oturduğunuz sıra ve koltuk numarasını girin.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="salon-fotografi" class="form-etiket">
+                Salon Fotoğrafı (16:9 Yatay)
+              </label>
+              <input
+                type="file"
+                id="salon-fotografi"
+                name="salon_fotografi"
+                class="form-dosya-girdi"
+                accept="image/*"
+                aria-describedby="foto-yardim"
+              >
+              <p id="foto-yardim" class="form-yardim-metni">Kendi çektiğiniz yatay (16:9) fotoğrafları ekleyebilirsiniz.</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="kamera-bilgi" class="form-etiket">
+                Kamera Çekim Bilgisi (Diyafram / Enstantane / ISO)
+              </label>
+              <input
+                type="text"
+                id="kamera-bilgi"
+                name="kamera_bilgi"
+                class="form-girdi"
+                placeholder="Örn: Diyafram: f/2.8 | Enstantane: 1/50s | ISO: 800"
+              >
+            </div>
+
+            <div class="form-grup">
+              <label for="salon-gozlem" class="form-etiket">
+                Koltuk Açısı ve Salon Gözlemi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="salon-gozlem"
+                name="salon_gozlem"
+                class="form-metin-alani"
+                placeholder="Perde açısı, altyazı okunabilirliği, diz mesafesi ve ses dengesi hakkında kısa notunuzu yazın..."
+                required
+              ></textarea>
+              <p class="form-hata-metni">Hata: Lütfen koltuk açısı ve salon gözleminizi yazın.</p>
+            </div>
+
+            <div class="form-buton-satiri">
+              <button type="submit" class="buton-gonder">Kaydı Gönder</button>
+              <button type="reset" class="buton-temizle">Formu Temizle</button>
+            </div>
+
+            <div id="form-sonuc-mesaji" class="form-sonuc-mesaji" role="status" hidden></div>
+          </form>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 Salon Rehberi — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <a href="index.html">← Ana Sayfaya Dön</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

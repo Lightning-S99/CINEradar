@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#110b06"/>
+      <stop offset="60%" stop-color="#241509"/>
+      <stop offset="100%" stop-color="#080604"/>
+    </linearGradient>
+    <radialGradient id="burst" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#ff9d3b" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#b84e14" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#110b06" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="400" cy="175" rx="370" ry="185" fill="url(#burst)"/>
+  <!-- Dev Starium tam duvar perde -->
+  <path d="M 85 45 Q 400 68 715 45 L 695 268 Q 400 248 105 268 Z" fill="#2a190d" stroke="#e07b24" stroke-width="2"/>
+  <circle cx="400" cy="158" r="78" fill="#f38b2a" opacity="0.32"/>
+  <circle cx="400" cy="158" r="42" fill="#ffd199" opacity="0.45"/>
+  <!-- Geniş kapasiteli stadyum düzeni -->
+  <g fill="#120c08" stroke="#4d2e16" stroke-width="1.2">
+    <path d="M 140 312 Q 400 296 660 312 L 690 345 Q 400 328 110 345 Z"/>
+    <path d="M 95 355 Q 400 338 705 355 L 742 392 Q 400 374 58 392 Z"/>
+    <path d="M 45 402 Q 400 385 755 402 L 790 450 L 10 450 Z"/>
+  </g>
+</svg>

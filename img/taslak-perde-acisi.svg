@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#101012"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#2c2c32" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- 16:9 Perde perspektif çizgileri -->
+  <polygon points="170,70 630,70 660,260 140,260" fill="#18181d" stroke="#454550" stroke-width="2"/>
+  <line x1="24" y1="24" x2="170" y2="70" stroke="#26262c" stroke-width="1.5"/>
+  <line x1="776" y1="24" x2="630" y2="70" stroke="#26262c" stroke-width="1.5"/>
+  <path d="M 110 355 Q 400 335 690 355 L 730 410 Q 400 390 70 410 Z" fill="#16161b" stroke="#363640" stroke-width="1.5"/>
+  <!-- Vizör köşe işaretleri -->
+  <path d="M 355 145 L 355 130 L 370 130 M 445 145 L 445 130 L 430 130 M 355 185 L 355 200 L 370 200 M 445 185 L 445 200 L 430 200" fill="none" stroke="#8a8a96" stroke-width="2"/>
+  <text x="400" y="170" fill="#d4d4dc" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" text-anchor="middle">TASLAK FOTOĞRAF — PERDE AÇISI (16:9)</text>
+  <text x="400" y="302" fill="#888894" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Kendi çektiğiniz fotoğrafı img/ klasörüne ekleyip değiştirebilirsiniz</text>
+</svg>

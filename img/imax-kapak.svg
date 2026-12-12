@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#040b18"/>
+      <stop offset="60%" stop-color="#091d3a"/>
+      <stop offset="100%" stop-color="#03070e"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="38%" r="50%">
+      <stop offset="0%" stop-color="#38a1ff" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#0066cc" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#040b18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenSurface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7cc8ff"/>
+      <stop offset="50%" stop-color="#1d7be0"/>
+      <stop offset="100%" stop-color="#0b3568"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <ellipse cx="400" cy="180" rx="380" ry="190" fill="url(#screenGlow)"/>
+  <!-- Kavisli dev IMAX perdesi -->
+  <path d="M 110 55 Q 400 85 690 55 L 665 265 Q 400 240 135 265 Z" fill="url(#screenSurface)" opacity="0.9"/>
+  <circle cx="430" cy="155" r="58" fill="#06162d" opacity="0.75"/>
+  <circle cx="412" cy="142" r="56" fill="#58b4ff" opacity="0.35"/>
+  <!-- Amfi koltuk silüetleri -->
+  <g fill="#071120" stroke="#183863" stroke-width="1">
+    <path d="M 160 330 Q 400 310 640 330 L 670 365 Q 400 345 130 365 Z"/>
+    <path d="M 100 375 Q 400 352 700 375 L 740 415 Q 400 390 60 415 Z"/>
+    <path d="M 40 422 Q 400 398 760 422 L 790 450 L 10 450 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140708"/>
+      <stop offset="60%" stop-color="#290e11"/>
+      <stop offset="100%" stop-color="#0b0405"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#d6363f" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#140708" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#redGlow)"/>
+  <!-- Perde -->
+  <rect x="165" y="46" width="470" height="168" rx="4" fill="#3b161a" stroke="#9e2a31" stroke-width="1.5"/>
+  <!-- Geniş deri koltuk sıraları -->
+  <g fill="#2b1215" stroke="#7a2930" stroke-width="2">
+    <rect x="115" y="268" width="110" height="78" rx="14"/>
+    <rect x="245" y="268" width="110" height="78" rx="14"/>
+    <rect x="445" y="268" width="110" height="78" rx="14"/>
+    <rect x="575" y="268" width="110" height="78" rx="14"/>
+    <rect x="75" y="362" width="130" height="82" rx="16"/>
+    <rect x="225" y="362" width="130" height="82" rx="16"/>
+    <rect x="445" y="362" width="130" height="82" rx="16"/>
+    <rect x="595" y="362" width="130" height="82" rx="16"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="centerScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eab66a"/>
+      <stop offset="55%" stop-color="#9e4d3a"/>
+      <stop offset="100%" stop-color="#2c1828"/>
+    </linearGradient>
+    <linearGradient id="sideScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c97b52" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2b1b2e" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#07070b"/>
+  <!-- 270 derece sol yan duvar perdesi -->
+  <polygon points="20,20 235,85 235,255 20,355" fill="url(#sideScreen)"/>
+  <!-- Orta ana perde -->
+  <rect x="240" y="85" width="320" height="170" fill="url(#centerScreen)"/>
+  <!-- 270 derece sağ yan duvar perdesi -->
+  <polygon points="565,85 780,20 780,355 565,255" fill="url(#sideScreen)"/>
+  <!-- İzleyici koltuk sıraları -->
+  <g fill="#121218" stroke="#363244" stroke-width="1.5">
+    <path d="M 210 320 L 590 320 L 635 360 L 165 360 Z"/>
+    <path d="M 145 372 L 655 372 L 715 425 L 85 425 Z"/>
+  </g>
+</svg>
