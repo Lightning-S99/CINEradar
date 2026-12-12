@@ -3,19 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4DX Salon İncelemesi | Salon Rehberi</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>4DX Salon İncelemesi | CINEradar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="ust-menu">
     <div class="konteyner ust-menu-ic">
-      <a href="index.html" class="site-logo">SALON REHBERİ</a>
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
       <nav aria-label="Ana menü">
         <ul class="menu-linkler">
           <li><a href="index.html">Ana Sayfa</a></li>
-          <li><a href="index.html#salonlar">Salonlar</a></li>
-          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+          <li><a href="index.html#salonlar" class="aktif-bolum">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html?salon=4DX" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
         </ul>
       </nav>
     </div>
@@ -29,7 +36,7 @@
         <a href="gold-class.html" class="salon-kutu-link">GOLD CLASS</a>
         <a href="4dx.html" class="salon-kutu-link aktif" aria-current="page">4DX</a>
         <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
-        <a href="starium.html" class="salon-kutu-link">STARİUM</a>
+        <a href="starium.html" class="salon-kutu-link">STARIUM</a>
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
@@ -59,16 +66,33 @@
               <span class="teknik-deger">E - F Sıraları (Orta Platform)</span>
             </div>
           </div>
+          <div class="film-uyum-satiri">
+            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <div class="film-turu-etiketler">
+              <span class="film-etiket">Yarış &amp; Havacılık</span>
+              <span class="film-etiket">Süper Kahraman &amp; Macera</span>
+              <span class="film-etiket">Animasyon</span>
+              <span class="film-etiket film-etiket-uyari">Ağır Diyalog Filmleri İçin Önerilmez</span>
+            </div>
+          </div>
         </div>
         <div class="detay-kapak-cerceve">
-          <img src="img/4dx-kapak.svg" alt="4DX hareketli koltuk platformu salon görünümü" width="800" height="450">
+          <img src="img/4dx-kapak.svg" alt="4DX hareketli koltuk platformu salon illüstrasyonu" width="800" height="450">
         </div>
       </section>
 
       <section id="sinemalar" class="detay-bolum" aria-labelledby="sinemalar-baslik">
-        <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
+        <div class="bolum-baslik-satiri">
+          <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
+          <div class="yaka-filtre-grup" role="group" aria-label="Yakaya göre filtrele">
+            <button type="button" class="yaka-filtre-buton aktif" data-filtre="tumu" aria-pressed="true">Tümü (4)</button>
+            <button type="button" class="yaka-filtre-buton" data-filtre="anadolu" aria-pressed="false">Anadolu Yakası (2)</button>
+            <button type="button" class="yaka-filtre-buton" data-filtre="avrupa" aria-pressed="false">Avrupa Yakası (2)</button>
+          </div>
+        </div>
+
         <div class="sinema-listesi-grid">
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="anadolu">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">Emaar Square Mall — Üsküdar</h3>
               <span class="yaka-etiket">Anadolu Yakası</span>
@@ -77,7 +101,7 @@
             <p class="ideal-sira">İdeal Koltuk: E ve F Sıraları, 5 - 12 Numara</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="anadolu">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">Buyaka AVM — Ümraniye</h3>
               <span class="yaka-etiket">Anadolu Yakası</span>
@@ -86,7 +110,7 @@
             <p class="ideal-sira">İdeal Koltuk: E Sırası, Orta Blok</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="avrupa">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">Marmara Forum — Bakırköy</h3>
               <span class="yaka-etiket">Avrupa Yakası</span>
@@ -95,7 +119,7 @@
             <p class="ideal-sira">İdeal Koltuk: F Sırası, Merkez Dörtlü</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="avrupa">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">İstinyePark AVM — Sarıyer</h3>
               <span class="yaka-etiket">Avrupa Yakası</span>
@@ -112,7 +136,7 @@
           <div class="puan-karti">
             <div class="genel-puan-satir">
               <span class="genel-puan-baslik">Genel Salon Puanımız</span>
-              <span class="genel-puan-sayi">8.6 / 10</span>
+              <span class="genel-puan-sayi">8.6 <small>/ 10</small></span>
             </div>
 
             <div class="kriter-satir">
@@ -131,6 +155,11 @@
             </div>
 
             <div class="kriter-satir">
+              <div class="kriter-ust"><span>Temizlik ve Salon Bakımı</span><span>8.4 / 10</span></div>
+              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 84%;"></div></div>
+            </div>
+
+            <div class="kriter-satir">
               <div class="kriter-ust"><span>Altyazı Okunabilirliği</span><span>7.9 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 79%;"></div></div>
             </div>
@@ -138,6 +167,26 @@
             <div class="kriter-satir">
               <div class="kriter-ust"><span>Bilet Fiyat / Performans Oranı</span><span>8.3 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 83%;"></div></div>
+            </div>
+
+            <!-- CINEradar Görsel İdeal Koltuk Radarı -->
+            <div class="koltuk-radari" aria-label="4DX ideal koltuk bölgesi şeması">
+              <div class="koltuk-radari-baslik">
+                <span>CINEradar Efekt &amp; Platform Haritası</span>
+                <span>E – F Merkez 4'lü</span>
+              </div>
+              <div class="radar-perde-yay" aria-hidden="true"></div>
+              <div class="radar-sira-izgara">
+                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+              </div>
+              <div class="radar-lejant">
+                <span><i class="lejant-nokta lejant-ideal"></i>En Dengeli Fan &amp; Açı (E–F)</span>
+                <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
+                <span><i class="lejant-nokta lejant-yakin"></i>Ön Sis Yoğunluğu (A–B)</span>
+              </div>
             </div>
           </div>
 
@@ -159,8 +208,8 @@
             <div class="deneyim-madde">
               <h3>Ekip Gözlem Notumuz</h3>
               <p>
-                Otomobil yarışı, havacılık ve macera filmlerinde eğlenceyi ikiye katlıyor; ancak diyalog ağırlıklı
-                sakin filmler yerine yüksek tempolu yapımlar için tercih edilmeli.
+                Otomobil yarışı, havacılık ve macera filmlerinde eğlenceyi ikiye katlıyor. Su spreyi kullanılan seanslar
+                sonrasında kolçak başlıklarının temizliği genel olarak iyi korunuyor.
               </p>
             </div>
           </div>
@@ -168,40 +217,57 @@
       </section>
 
       <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-        <div class="fotograf-galeri-grid">
+        <h2 id="foto-baslik" class="detay-bolum-baslik">Salon Yerleşimi ve Açı Şemaları</h2>
+        <div class="fotograf-galeri-grid galeri-sema-grid">
           <figure class="foto-kart">
-            <img src="img/taslak-perde-acisi.svg" alt="4DX E sırasından perde ve efekt açısı taslağı" width="800" height="450" loading="lazy">
+            <button
+              type="button"
+              class="foto-zoom-buton"
+              data-baslik="4DX E Sırası Merkez — Görüş ve Fan Açısı Şeması"
+              data-aciklama="36°–40° ideal görüş konisi ile tavan rüzgar/ışık ünitelerinin kesiştiği merkez platform."
+            >
+              <img src="img/taslak-perde-acisi.svg" alt="4DX E sırasından 36 derece perde görüş konisi şeması" width="800" height="450" loading="lazy">
+              <span class="foto-zoom-etiket">Şemayı Büyüt ↗</span>
+            </button>
             <figcaption class="foto-altyazi">
-              <span class="foto-baslik">E Sırası 8 Numara — Perde ve Yan Fan Açısı</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/2.8 | Enstantane: 1/50s | ISO: 800</span>
+              <span class="foto-baslik">E Sırası Merkez — Görüş ve Fan Açısı</span>
+              <span class="foto-kamera-bilgi">Tavan rüzgar üniteleri ve perde merkezinin kesiştiği ideal nokta</span>
             </figcaption>
           </figure>
 
           <figure class="foto-kart">
-            <img src="img/taslak-koltuk-gorunumu.svg" alt="4DX 4'lü hareketli platform koltuk görünümü taslağı" width="800" height="450" loading="lazy">
+            <button
+              type="button"
+              class="foto-zoom-buton"
+              data-baslik="4DX 4'lü Hareket Platformu Simetrisi"
+              data-aciklama="3 eksenli hareketli platformlarda sarsıntı dengesi en yüksek olan iç-orta iki koltuk."
+            >
+              <img src="img/taslak-koltuk-gorunumu.svg" alt="4DX 4'lü hareketli platform blok şeması" width="800" height="450" loading="lazy">
+              <span class="foto-zoom-etiket">Şemayı Büyüt ↗</span>
+            </button>
             <figcaption class="foto-altyazi">
-              <span class="foto-baslik">4'lü Hareket Platformu ve Ayak Basamağı</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/3.2 | Enstantane: 1/50s | ISO: 1000</span>
+              <span class="foto-baslik">4'lü Hareket Platformu Simetrisi</span>
+              <span class="foto-kamera-bilgi">Sarsıntı sırasında denge için platformun iç-orta iki koltuğu önerilir</span>
             </figcaption>
           </figure>
 
-          <figure class="foto-kart">
-            <img src="img/taslak-salon-genel.svg" alt="4DX salonu genel platform yerleşimi taslağı" width="800" height="450" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Tavan Rüzgar/Işık Üniteleri ve Genel Görünüm</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/2.8 | Enstantane: 1/60s | ISO: 800</span>
-            </figcaption>
-          </figure>
+          <aside class="foto-katki-karti" aria-label="4DX fotoğraf katkısı çağrısı">
+            <span class="foto-katki-etiket">Saha Çekimi Planlanıyor</span>
+            <h3>4DX Salonundan Fotoğrafınız Var mı?</h3>
+            <p>
+              Emaar veya Buyaka 4DX salonlarında çektiğiniz koltuk platformu ve perde açısı karelerinizi kendi adınızla yayınlayabiliriz.
+            </p>
+            <a href="deneyim-paylas.html?salon=4DX" class="katki-link-buton">4DX Fotoğrafı Paylaş →</a>
+          </aside>
         </div>
       </section>
 
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını ve perde açısı gözleminizi form sayfamızdan bizimle paylaşabilirsiniz.</p>
+          <p>Oturduğunuz koltuk numarasını, temizlik puanınızı ve efekt deneyiminizi bizimle paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=4DX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
       </div>
 
     </div>
@@ -209,10 +275,34 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 Salon Rehberi — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>
+
+  <dialog id="foto-lightbox" class="foto-lightbox" closedby="any" aria-labelledby="lightbox-baslik">
+    <div class="lightbox-ic">
+      <div class="lightbox-ust">
+        <div class="lightbox-baslik-grup">
+          <span id="lightbox-sayac" class="lightbox-sayac">1 / 2</span>
+          <h2 id="lightbox-baslik" class="lightbox-baslik">Açı Şeması</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="lightbox-kapat" aria-label="Önizlemeyi kapat">Kapat ✕</button>
+        </form>
+      </div>
+      <div class="lightbox-gorsel-alani">
+        <img id="lightbox-gorsel" src="img/taslak-perde-acisi.svg" alt="" width="800" height="450">
+      </div>
+      <div class="lightbox-alt-bar">
+        <p id="lightbox-aciklama" class="lightbox-alt-aciklama"></p>
+        <div id="lightbox-gecis-grup" class="lightbox-gecis-grup">
+          <button type="button" id="lightbox-onceki" class="lightbox-nav-buton">← Önceki</button>
+          <button type="button" id="lightbox-sonraki" class="lightbox-nav-buton">Sonraki →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script src="js/script.js"></script>
 </body>

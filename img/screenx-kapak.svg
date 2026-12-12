@@ -1,25 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
   <defs>
-    <linearGradient id="centerScreen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#eab66a"/>
-      <stop offset="55%" stop-color="#9e4d3a"/>
-      <stop offset="100%" stop-color="#2c1828"/>
+    <linearGradient id="centerScx" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="45%" stop-color="#b45309"/>
+      <stop offset="85%" stop-color="#311042"/>
+      <stop offset="100%" stop-color="#12091c"/>
     </linearGradient>
-    <linearGradient id="sideScreen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#c97b52" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#2b1b2e" stop-opacity="0.9"/>
+    <linearGradient id="leftScx" x1="1" y1="0" x2="0" y2="0.4">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e1035" stop-opacity="0.88"/>
     </linearGradient>
+    <linearGradient id="rightScx" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e1035" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="floorGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06050a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="450" fill="#07070b"/>
-  <!-- 270 derece sol yan duvar perdesi -->
-  <polygon points="20,20 235,85 235,255 20,355" fill="url(#sideScreen)"/>
+
+  <rect width="800" height="450" fill="#06050a"/>
+  <rect width="800" height="450" fill="url(#floorGlow)"/>
+
+  <!-- Sol 270 derece yan duvar projeksiyonu -->
+  <polygon points="0,12 242,84 242,248 0,368" fill="url(#leftScx)"/>
   <!-- Orta ana perde -->
-  <rect x="240" y="85" width="320" height="170" fill="url(#centerScreen)"/>
-  <!-- 270 derece sağ yan duvar perdesi -->
-  <polygon points="565,85 780,20 780,355 565,255" fill="url(#sideScreen)"/>
-  <!-- İzleyici koltuk sıraları -->
-  <g fill="#121218" stroke="#363244" stroke-width="1.5">
-    <path d="M 210 320 L 590 320 L 635 360 L 165 360 Z"/>
-    <path d="M 145 372 L 655 372 L 715 425 L 85 425 Z"/>
+  <rect x="245" y="84" width="310" height="164" fill="url(#centerScx)"/>
+  <!-- Sağ 270 derece yan duvar projeksiyonu -->
+  <polygon points="558,84 800,12 800,368 558,248" fill="url(#rightScx)"/>
+
+  <!-- 3 perde boyunca kesintisiz devam eden panoramik ufuk silüeti -->
+  <path d="M 0 278 L 242 198 L 400 182 L 558 198 L 800 278 L 800 368 L 558 248 L 242 248 L 0 368 Z" fill="#0d0818" opacity="0.72"/>
+  <circle cx="400" cy="148" r="34" fill="#fef3c7" opacity="0.55"/>
+
+  <!-- Panoramik açı referans yayı -->
+  <path d="M 155 292 Q 400 250 645 292" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.55"/>
+
+  <!-- Amfi koltuk sıraları -->
+  <g fill="#110e1a" stroke="#3b2d54" stroke-width="1.4">
+    <path d="M 225 312 Q 400 298 575 312 L 608 342 Q 400 328 192 342 Z"/>
+    <path d="M 172 352 Q 400 336 628 352 L 672 388 Q 400 372 128 388 Z"/>
+    <path d="M 110 398 Q 400 380 690 398 L 748 446 L 52 446 Z"/>
   </g>
 </svg>

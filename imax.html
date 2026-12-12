@@ -3,19 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IMAX Salon İncelemesi | Salon Rehberi</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>IMAX Salon İncelemesi | CINEradar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="ust-menu">
     <div class="konteyner ust-menu-ic">
-      <a href="index.html" class="site-logo">SALON REHBERİ</a>
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
       <nav aria-label="Ana menü">
         <ul class="menu-linkler">
           <li><a href="index.html">Ana Sayfa</a></li>
-          <li><a href="index.html#salonlar">Salonlar</a></li>
-          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+          <li><a href="index.html#salonlar" class="aktif-bolum">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html?salon=IMAX" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
         </ul>
       </nav>
     </div>
@@ -24,13 +31,12 @@
   <main class="bolum">
     <div class="konteyner">
 
-      <!-- SALONLAR ARASI HIZLI GEÇİŞ KUTULARI -->
       <nav class="salon-kutulari-bar" aria-label="Salon formatları hızlı erişim">
         <a href="imax.html" class="salon-kutu-link aktif" aria-current="page">IMAX</a>
         <a href="gold-class.html" class="salon-kutu-link">GOLD CLASS</a>
         <a href="4dx.html" class="salon-kutu-link">4DX</a>
         <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
-        <a href="starium.html" class="salon-kutu-link">STARİUM</a>
+        <a href="starium.html" class="salon-kutu-link">STARIUM</a>
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
@@ -61,17 +67,34 @@
               <span class="teknik-deger">G - H - I Sıraları (Orta Blok)</span>
             </div>
           </div>
+          <div class="film-uyum-satiri">
+            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <div class="film-turu-etiketler">
+              <span class="film-etiket">Bilimkurgu &amp; Uzay</span>
+              <span class="film-etiket">IMAX Kameralı Dev Yapımlar</span>
+              <span class="film-etiket">Görsel Efekt &amp; Aksiyon</span>
+              <span class="film-etiket">Konser &amp; Doğa Belgeselleri</span>
+            </div>
+          </div>
         </div>
         <div class="detay-kapak-cerceve">
-          <img src="img/imax-kapak.svg" alt="IMAX salonu kavisli dev perde görünümü" width="800" height="450">
+          <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş kapısı" width="900" height="1600" class="kapak-odak-imax" fetchpriority="high">
         </div>
       </section>
 
       <!-- 1. BU SALON HANGİ SİNEMALARDA VAR? -->
       <section id="sinemalar" class="detay-bolum" aria-labelledby="sinemalar-baslik">
-        <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
+        <div class="bolum-baslik-satiri">
+          <h2 id="sinemalar-baslik" class="detay-bolum-baslik">Bu Salon Hangi Sinemalarda Var?</h2>
+          <div class="yaka-filtre-grup" role="group" aria-label="Yakaya göre filtrele">
+            <button type="button" class="yaka-filtre-buton aktif" data-filtre="tumu" aria-pressed="true">Tümü (4)</button>
+            <button type="button" class="yaka-filtre-buton" data-filtre="anadolu" aria-pressed="false">Anadolu Yakası (2)</button>
+            <button type="button" class="yaka-filtre-buton" data-filtre="avrupa" aria-pressed="false">Avrupa Yakası (2)</button>
+          </div>
+        </div>
+
         <div class="sinema-listesi-grid">
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="anadolu">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">Akasya AVM — Üsküdar</h3>
               <span class="yaka-etiket">Anadolu Yakası</span>
@@ -80,16 +103,16 @@
             <p class="ideal-sira">İdeal Koltuk: G ve H Sıraları, 11 - 16 Numara Arası</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="anadolu">
             <div class="sinema-kutu-ust">
-              <h3 class="sinema-adi">Hilltown AVM — Küçükyalı / Maltepe</h3>
+              <h3 class="sinema-adi">Hilltown AVM — Küçükyalı</h3>
               <span class="yaka-etiket">Anadolu Yakası</span>
             </div>
             <p class="sinema-not">Yeni nesil koltuk aralığı ve dengeli akustik yalıtımı ile uzun süreli filmlerde konforludur.</p>
             <p class="ideal-sira">İdeal Koltuk: F ve G Sıraları, Orta Merkez</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="avrupa">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">İstinyePark AVM — Sarıyer</h3>
               <span class="yaka-etiket">Avrupa Yakası</span>
@@ -98,7 +121,7 @@
             <p class="ideal-sira">İdeal Koltuk: H ve I Sıraları, Orta Blok</p>
           </article>
 
-          <article class="sinema-kutu">
+          <article class="sinema-kutu" data-yaka="avrupa">
             <div class="sinema-kutu-ust">
               <h3 class="sinema-adi">Marmara Park AVM — Esenyurt</h3>
               <span class="yaka-etiket">Avrupa Yakası</span>
@@ -116,7 +139,7 @@
           <div class="puan-karti">
             <div class="genel-puan-satir">
               <span class="genel-puan-baslik">Genel Salon Puanımız</span>
-              <span class="genel-puan-sayi">9.3 / 10</span>
+              <span class="genel-puan-sayi">9.3 <small>/ 10</small></span>
             </div>
 
             <div class="kriter-satir">
@@ -135,6 +158,11 @@
             </div>
 
             <div class="kriter-satir">
+              <div class="kriter-ust"><span>Temizlik ve Salon Bakımı</span><span>9.1 / 10</span></div>
+              <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 91%;"></div></div>
+            </div>
+
+            <div class="kriter-satir">
               <div class="kriter-ust"><span>Altyazı Okunabilirliği</span><span>9.0 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 90%;"></div></div>
             </div>
@@ -142,6 +170,27 @@
             <div class="kriter-satir">
               <div class="kriter-ust"><span>Bilet Fiyat / Performans Oranı</span><span>8.5 / 10</span></div>
               <div class="puan-cubuk-dis"><div class="puan-cubuk-ic" style="width: 85%;"></div></div>
+            </div>
+
+            <!-- CINEradar Görsel İdeal Koltuk Radarı -->
+            <div class="koltuk-radari" aria-label="IMAX ideal koltuk bölgesi şeması">
+              <div class="koltuk-radari-baslik">
+                <span>CINEradar Koltuk Haritası</span>
+                <span>G – H – I Merkez</span>
+              </div>
+              <div class="radar-perde-yay" aria-hidden="true"></div>
+              <div class="radar-sira-izgara">
+                <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
+                <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+              </div>
+              <div class="radar-lejant">
+                <span><i class="lejant-nokta lejant-ideal"></i>İdeal Radar Bölgesi</span>
+                <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
+                <span><i class="lejant-nokta lejant-yakin"></i>Dik Boyun Açısı (A–C)</span>
+              </div>
             </div>
           </div>
 
@@ -164,50 +213,66 @@
               <h3>Ekip Gözlem Notumuz</h3>
               <p>
                 Özellikle IMAX kameralarıyla çekilmiş yapımlarda üst ve alt siyah bantların kalkması sahne derinliğini
-                ciddi biçimde artırıyor. Ses seviyesi yüksek ancak diyalog netliği bozulmuyor.
+                ciddi biçimde artırıyor. Ses seviyesi yüksek ancak diyalog netliği ve salon temizliği başarılı.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR (TASLAK ALAN) -->
+      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR -->
       <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
         <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-        <!-- Kendi çektiğiniz fotoğrafları img/ klasörüne yükleyip aşağıdaki src adreslerini güncelleyebilirsiniz -->
         <div class="fotograf-galeri-grid">
-          <figure class="foto-kart">
-            <img src="img/taslak-perde-acisi.svg" alt="IMAX G sırası orta koltuktan perde görünümü taslağı" width="800" height="450" loading="lazy">
+          <figure class="foto-kart foto-kart-dikey">
+            <button
+              type="button"
+              class="foto-zoom-buton"
+              data-baslik="IMAX Salon 7 — Giriş Kapısı"
+              data-aciklama="Mavi aydınlatmalı IMAX giriş tabelası ve salon numarası yönlendirmesi."
+            >
+              <img src="img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş tabelası" width="900" height="1600" loading="lazy">
+              <span class="foto-zoom-etiket">Tam Boyut ↗</span>
+            </button>
             <figcaption class="foto-altyazi">
-              <span class="foto-baslik">G Sırası 14 Numara — Perde Bakış Açısı</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/2.8 | Enstantane: 1/50s | ISO: 800</span>
+              <span class="foto-baslik">IMAX Salon 7 — Giriş Kapısı</span>
+              <span class="foto-kamera-bilgi">Mavi ışıklı IMAX tabelası ve salon giriş koridoru</span>
             </figcaption>
           </figure>
 
-          <figure class="foto-kart">
-            <img src="img/taslak-koltuk-gorunumu.svg" alt="IMAX koltuk diz mesafesi görünümü taslağı" width="800" height="450" loading="lazy">
+          <figure class="foto-kart foto-kart-dikey">
+            <button
+              type="button"
+              class="foto-zoom-buton"
+              data-baslik="IMAX Salonu — Perde Bakış Açısı"
+              data-aciklama="Amfi koltukların üzerinden tam duvar dev IMAX perdesi yüksekliği ve görüntü parlaklığı."
+            >
+              <img src="img/imax-perde.jpg" alt="IMAX salonunda koltukların üzerinden dev perde görünümü" width="900" height="1600" loading="lazy">
+              <span class="foto-zoom-etiket">Tam Boyut ↗</span>
+            </button>
             <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Koltuk Eğimi ve Diz Mesafesi Detayı</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/3.2 | Enstantane: 1/40s | ISO: 1000</span>
+              <span class="foto-baslik">IMAX Salonu — Perde Bakış Açısı</span>
+              <span class="foto-kamera-bilgi">Yerden tavana uzanan dev IMAX perdesi ve sıra eğimi</span>
             </figcaption>
           </figure>
 
-          <figure class="foto-kart">
-            <img src="img/taslak-salon-genel.svg" alt="IMAX salonu arka sıradan genel görünüm taslağı" width="800" height="450" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Üst Sıradan Salon Amfi Genişliği</span>
-              <span class="foto-kamera-bilgi">Diyafram: f/2.8 | Enstantane: 1/60s | ISO: 640</span>
-            </figcaption>
-          </figure>
+          <aside class="foto-katki-karti" aria-label="Fotoğraf katkısı çağrısı">
+            <span class="foto-katki-etiket">Saha Arşivi</span>
+            <h3>Farklı Bir Sıradan Çekiminiz Var mı?</h3>
+            <p>
+              IMAX salonlarında oturduğunuz sıradan perde açısını ve diz mesafesini gösteren karelerinizi rehbere ekleyebiliriz.
+            </p>
+            <a href="deneyim-paylas.html?salon=IMAX" class="katki-link-buton">IMAX Fotoğrafı Gönder →</a>
+          </aside>
         </div>
       </section>
 
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını ve perde açısı gözleminizi form sayfamızdan bizimle paylaşabilirsiniz.</p>
+          <p>Oturduğunuz koltuk numarasını, temizlik puanınızı ve perde açısı gözleminizi bizimle paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=IMAX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
       </div>
 
     </div>
@@ -215,10 +280,34 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 Salon Rehberi — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>
+
+  <dialog id="foto-lightbox" class="foto-lightbox" closedby="any" aria-labelledby="lightbox-baslik">
+    <div class="lightbox-ic">
+      <div class="lightbox-ust">
+        <div class="lightbox-baslik-grup">
+          <span id="lightbox-sayac" class="lightbox-sayac">1 / 2</span>
+          <h2 id="lightbox-baslik" class="lightbox-baslik">Salon Fotoğrafı</h2>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="lightbox-kapat" aria-label="Fotoğraf önizlemesini kapat">Kapat ✕</button>
+        </form>
+      </div>
+      <div class="lightbox-gorsel-alani">
+        <img id="lightbox-gorsel" src="img/imax-perde.jpg" alt="" width="900" height="1600">
+      </div>
+      <div class="lightbox-alt-bar">
+        <p id="lightbox-aciklama" class="lightbox-alt-aciklama"></p>
+        <div id="lightbox-gecis-grup" class="lightbox-gecis-grup">
+          <button type="button" id="lightbox-onceki" class="lightbox-nav-buton">← Önceki</button>
+          <button type="button" id="lightbox-sonraki" class="lightbox-nav-buton">Sonraki →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <script src="js/script.js"></script>
 </body>

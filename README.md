@@ -5,36 +5,28 @@ Türkçe sinema salonu formatları ve koltuk deneyimleri için statik web sitesi
 ## Proje yapısı
 
 - `index.html` ana sayfa
-- `*.html` salon formatları ve deneyim paylaşım sayfası
+- `*.html` salon inceleme ve deneyim paylaşım sayfaları
 - `css/style.css` site stilleri
 - `js/script.js` etkileşimler ve deneyim formu arayüzü
-- `img/` sayfalarda kullanılan SVG görselleri
-- `VERSION` geçerli sürüm
+- `img/` sayfalarda kullanılan görseller
+- `VERSION` bu çalışma kopyasının sürümü (`1.5.0`)
 
-`taslaklar/` klasöründeki PDF proje referansı yerel olarak saklanır ve site kodunun parçası olmadığı için GitHub'a gönderilmez. `img/taslak-*.svg` görselleri ise HTML sayfalarında kullanıldığından projede tutulmalıdır.
+`newimg/` içindeki ham/yeni görseller ve `Floating Action Button.png` mevcut sayfalarda kullanılmayan çalışma dosyalarıdır. Yerelde korunurlar, ancak yayın paketine dahil edilmezler. Yayında kullanılan görseller `img/` altındadır.
 
-## Çalıştırma
+## Yerelde çalıştırma
 
-`index.html` dosyasını tarayıcıda açabilir veya proje klasöründe yerel sunucu başlatabilirsiniz:
+Proje klasöründe şu komutu çalıştırın:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Ardından `http://localhost:8000` adresini açın. Derleme adımı veya paket yükleme gerektirmez.
+Ardından `http://localhost:8000` adresini açın. Derleme adımı veya paket yükleme gerekmez.
 
-> Deneyim paylaşım formu şu an yalnızca tarayıcı arayüzünde onay mesajı gösterir; verileri bir sunucuya kaydetmez.
+## Deneyim formu
 
-## Sürüm yayınlama
+Form şu anda yalnızca tarayıcıda onay mesajı gösterir; gönderilen verileri bir sunucuya kaydetmez.
 
-Sürümler `MAJOR.MINOR.PATCH` biçiminde tutulur. Yeni bir yüklemede `VERSION` dosyasını güncelleyin ve aynı sürüm numarasıyla Git etiketi oluşturun:
+## Sürümleme ve yayınlama
 
-```sh
-git add .
-git commit -m "Release vX.Y.Z"
-git tag -a vX.Y.Z -m "Release vX.Y.Z"
-git push origin main
-git push origin vX.Y.Z
-```
-
-İlk yükleme `VERSION` dosyasındaki `1.0.0` sürümünü `v1.0.0` etiketiyle yayınlar.
+Bu kopya CINEradar `v1.5.0` yayını için hazırlanmıştır. Mevcut `v1.0.0` etiketi değiştirilmemeli veya silinmemelidir. Yeni sürümü depoya aktarırken `VERSION` dosyasını ve `v1.5.0` etiketini kullanın; önceki sürüm etiketi geçmişteki kodu korur.
