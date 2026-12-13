@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let hedefY = 0;
     let mevcutX = 0;
     let mevcutY = 0;
-    let ilkTemasOldu = false;
+    let merkezHazir = false;
     let animasyonId = null;
 
     const animasyonuDurdur = () => {
@@ -31,18 +31,28 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     };
 
+    const merkezeSabitle = () => {
+      const kutu = fenerAlani.getBoundingClientRect();
+      mevcutX = kutu.width / 2;
+      mevcutY = kutu.height / 2;
+      hedefX = mevcutX;
+      hedefY = mevcutY;
+      merkezHazir = true;
+      fenerAlani.style.setProperty("--fener-x", "50%");
+      fenerAlani.style.setProperty("--fener-y", "50%");
+    };
+
     const konumuUygula = () => {
       if (fenerAlani.classList.contains("fener-isik-acik") || hareketAzaltTercihi() || dokunmatikCihazMi()) {
         animasyonId = null;
         return;
       }
 
-      mevcutX += (hedefX - mevcutX) * 0.16;
-      mevcutY += (hedefY - mevcutY) * 0.16;
+      mevcutX += (hedefX - mevcutX) * 0.14;
+      mevcutY += (hedefY - mevcutY) * 0.14;
 
       fenerAlani.style.setProperty("--fener-x", `${mevcutX.toFixed(1)}px`);
       fenerAlani.style.setProperty("--fener-y", `${mevcutY.toFixed(1)}px`);
-      fenerIsik.style.transform = `translate3d(${(mevcutX - 450).toFixed(1)}px, ${(mevcutY - 450).toFixed(1)}px, 0)`;
 
       if (Math.abs(hedefX - mevcutX) > 0.25 || Math.abs(hedefY - mevcutY) > 0.25) {
         animasyonId = requestAnimationFrame(konumuUygula);
@@ -57,36 +67,45 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       const kutu = fenerAlani.getBoundingClientRect();
+      if (!merkezHazir) {
+        mevcutX = kutu.width / 2;
+        mevcutY = kutu.height / 2;
+        merkezHazir = true;
+      }
+
       hedefX = istemciX - kutu.left;
       hedefY = istemciY - kutu.top;
-
-      if (!ilkTemasOldu) {
-        ilkTemasOldu = true;
-        mevcutX = hedefX;
-        mevcutY = hedefY;
-        fenerAlani.classList.add("fener-aktif");
-      }
+      fenerAlani.classList.add("fener-aktif");
 
       if (animasyonId === null) {
         animasyonId = requestAnimationFrame(konumuUygula);
       }
     };
 
+    merkezeSabitle();
+
     if (!hareketAzaltTercihi() && !dokunmatikCihazMi()) {
       fenerAlani.addEventListener("mousemove", (olay) => {
         hedefBelirle(olay.clientX, olay.clientY);
       });
+
+      window.addEventListener("resize", () => {
+        if (!fenerAlani.classList.contains("fener-aktif")) {
+          merkezeSabitle();
+        }
+      });
     }
 
     if (fenerButon) {
-      fenerButon.addEventListener("click", () => {
+      fenerButon.addEventListener("click", (olay) => {
         const acik = fenerAlani.classList.toggle("fener-isik-acik");
         fenerButon.setAttribute("aria-pressed", acik ? "true" : "false");
         fenerButon.textContent = acik ? "Işığı Kapat" : "Işığı Aç";
-        if (acik) {
-          animasyonuDurdur();
-          fenerAlani.classList.remove("fener-aktif");
-          ilkTemasOldu = false;
+        animasyonuDurdur();
+        fenerAlani.classList.remove("fener-aktif");
+        merkezeSabitle();
+        if (!acik && olay.detail > 0) {
+          fenerButon.blur();
         }
       });
     }
