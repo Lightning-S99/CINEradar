@@ -6,9 +6,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>4DX Salon İncelemesi | CINEradar</title>
+  <meta name="description" content="4DX hareketli 4'lü koltuk platformları, rüzgar ve sis efektleri, İstanbul'daki 3 4DX sineması ve E–F ideal koltuk haritası.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -109,7 +111,7 @@
           <div class="puan-karti">
             <div class="genel-puan-satir">
               <span class="genel-puan-baslik">Genel Salon Puanımız</span>
-              <span class="genel-puan-sayi">8.6 <small>/ 10</small></span>
+              <span class="genel-puan-sayi">8.8 <small>/ 10</small></span>
             </div>
 
             <div class="kriter-satir">
@@ -158,12 +160,41 @@
             <span>CINEradar Efekt &amp; Platform Haritası</span>
             <span>E – F Merkez 4'lü</span>
           </div>
-          <div class="radar-perde-yay" aria-hidden="true"></div>
+          <div class="radar-perde-alan" aria-hidden="true">
+            <span class="radar-perde-etiket">PERDE</span>
+            <div class="radar-perde-yay"></div>
+          </div>
           <div class="radar-sira-izgara">
-            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">A–B</span>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Sol Platform): Sahne önündeki sis makineleri yoğun çalıştığında kısa süreli olarak altyazıları perdeleyebilir." aria-label="A–B sıraları ön sol platform"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Merkez Platform): Ön sis yoğunluğu ve yakın perde açısı nedeniyle altyazı takibi yer yer zorlaşabilir." aria-label="A–B sıraları ön merkez platform"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Sağ Platform): Sis makinelerine ve yan flaşlara çok yakın; gözlük kullananlar kolçaktan su spreyini kapatabilir." aria-label="A–B sıraları ön sağ platform"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">C–D</span>
+              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Sol): Güçlü sarsıntı ve yan rüzgar hissi; perdeye hafif yakın dinamik açı." aria-label="C–D sıraları sol platform"></button>
+              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Merkez): Ön sis alanının gerisinde kalır, aksiyon ve hareket senkronizasyonu oldukça yoğun hissedilir." aria-label="C–D sıraları merkez platform"></button>
+              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Sağ): Hareket efektleri canlı, yan duvar ışık çakmaları yakından hissedilir." aria-label="C–D sıraları sağ platform"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">E</span>
+              <button type="button" class="radar-blok" data-not="E Sırası (Yan Sol 4'lü): Perde açısı çok rahat; yan duvar efektleri sol taraftan daha belirgin hissedilir." aria-label="E sırası sol platform"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ E Sırası (Merkez 4'lü Platform): Tavan fanları, yan ışıklar ve 4'lü platform hareketini en dengeli hisseden ideal merkez." aria-label="E sırası merkez platform, ideal bölge"></button>
+              <button type="button" class="radar-blok" data-not="E Sırası (Yan Sağ 4'lü): Ferah ayak basamağı ve iyi ekran hizası; merkez 4'lüye göre yan rüzgar biraz daha baskın." aria-label="E sırası sağ platform"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">F</span>
+              <button type="button" class="radar-blok" data-not="F Sırası (Yan Sol 4'lü): Dengeli perde açısı ve yüksek görüş hakimiyeti." aria-label="F sırası sol platform"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ F Sırası (Merkez 4'lü Platform): Ekran parlaklığı, tavan fanı dağılımı ve sarsıntı dengesi açısından ikinci en verimli nokta." aria-label="F sırası merkez platform, ideal bölge"></button>
+              <button type="button" class="radar-blok" data-not="F Sırası (Yan Sağ 4'lü): İyi görüş ve dengeli platform hareketi." aria-label="F sırası sağ platform"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">G–I</span>
+              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Sol): Tüm salonu ve perdeyi rahat gören açı; ön sis ve tavan rüzgarı daha yumuşak hissedilir." aria-label="G–I sıraları arka sol platform"></button>
+              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Merkez): Perdeye hakim ferah görüş; yoğun efekt yerine daha dengeli sarsıntı isteyenler için uygundur." aria-label="G–I sıraları arka merkez platform"></button>
+              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Sağ): Rahat izleme açısı, ön efekt ünitelerine mesafeli konum." aria-label="G–I sıraları arka sağ platform"></button>
+            </div>
           </div>
           <div class="radar-lejant">
             <span><i class="lejant-nokta lejant-ideal"></i>En Dengeli Fan &amp; Açı (E–F)</span>
@@ -195,15 +226,7 @@
           </figure>
         </div>
 
-        <div class="fotograf-galeri-grid">
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/4dx-img/4dx-kapi.jpg" alt="4DX Salon 04 giriş tabelası ve A–I oturma planı" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon 04 — Giriş ve Oturma Planı</span>
-              <span class="foto-kamera-bilgi">A–I sıralarını ve 4'lü blok yapısını gösteren kapı girişi panosu</span>
-            </figcaption>
-          </figure>
-
+        <div class="fotograf-galeri-grid fotograf-galeri-dortlu">
           <figure class="foto-kart foto-kart-dikey">
             <img src="img/4dx-img/4dx-koltuk-1.jpg" alt="4DX E5–E8 4'lü hareket platformu koltukları ve kırmızı kolçaklar" width="900" height="1600" loading="lazy">
             <figcaption class="foto-altyazi">
@@ -267,7 +290,7 @@
 
   <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
     <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
-    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
   </button>
 
   <script src="js/script.js"></script>

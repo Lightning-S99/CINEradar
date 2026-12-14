@@ -6,9 +6,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>IMAX Salon İncelemesi | CINEradar</title>
+  <meta name="description" content="IMAX salon teknolojisi, İstanbul'daki 4 IMAX sineması, G–H–I ideal koltuk haritası, puanlama ve saha gözlemleri.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -95,7 +97,7 @@
         <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde Görünümü</h2>
         <figure class="tam-perde-kapsayici">
           <div class="tam-perde-gorsel-alan">
-            <img src="img/imax-img/imax-perde.jpg" alt="IMAX salonunda koltuk sıralarının üzerinden tam duvar dev perde görünümü" width="900" height="1600" class="tam-perde-odak-ust" loading="lazy">
+            <img src="img/imax-img/imax-perde-yatay.jpg" alt="IMAX salonunda koltuk sıralarının üzerinden tam duvar dev perde görünümü" width="1600" height="900" loading="lazy">
           </div>
           <figcaption class="tam-perde-altyazi">
             <strong>IMAX Tam Duvar Kavisli Perde ve Amfi Görüş Açısı</strong>
@@ -161,13 +163,41 @@
             <span>CINEradar Koltuk Haritası</span>
             <span>G – H – I Merkez</span>
           </div>
-          <div class="radar-perde-yay" aria-hidden="true"></div>
+          <div class="radar-perde-alan" aria-hidden="true">
+            <span class="radar-perde-etiket">PERDE</span>
+            <div class="radar-perde-yay"></div>
+          </div>
           <div class="radar-sira-izgara">
-            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">A–C</span>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Sol Ön): Dev IMAX perdesi görüş alanını aşar; altyazı takibinde başı sürekli yukarı ve yana çevirmek gerekir." aria-label="A–C sıraları sol ön blok"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Orta Ön): Perdeye çok yakın dik boyun açısı; büyük sahnelerde kadrajın tamamını tek bakışta görmek zorlaşır." aria-label="A–C sıraları orta ön blok"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Sağ Ön): Dev perdeye dik yan açı ve yüksek boyun yorgunluğu; kaçınılması önerilen ön blok." aria-label="A–C sıraları sağ ön blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">D–F</span>
+              <button type="button" class="radar-blok" data-not="D–F Sıraları (Sol Blok): Güçlü perde doluluğu sunar; ancak kenar açıda kavis nedeniyle hafif perspektif daralması olur." aria-label="D–F sıraları sol blok"></button>
+              <button type="button" class="radar-blok" data-not="D–F Sıraları (Orta Blok): Dev ekran hissini yakından sevenler için iyi görüş; göz hizası hafif aşağıda kalır." aria-label="D–F sıraları orta blok"></button>
+              <button type="button" class="radar-blok" data-not="D–F Sıraları (Sağ Blok): İyi görüntü netliği, yan kenarda hafif kavis açısı hissedilir." aria-label="D–F sıraları sağ blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">G–H</span>
+              <button type="button" class="radar-blok" data-not="G–H Sıraları (Sol Blok): İdeal mesafede iyi görüş; ancak kavisli perdede orta blok kadar simetrik değildir." aria-label="G–H sıraları sol blok"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ G–H Sıraları (Orta Blok): IMAX için en ideal nokta. Göz hizası tam merkezde, görüntü bütünlüğü ve çok kanallı ses odağı maksimum." aria-label="G–H sıraları orta blok, ideal bölge"></button>
+              <button type="button" class="radar-blok" data-not="G–H Sıraları (Sağ Blok): Dengeli mesafe, yan koltuklarda perdede hafif perspektif daralması oluşur." aria-label="G–H sıraları sağ blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">I</span>
+              <button type="button" class="radar-blok" data-not="I Sırası (Sol Blok): Geniş ve göz yormayan üst-orta bakış; merkez bloğa göre ses hafif yan ağırlıklıdır." aria-label="I sırası sol blok"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ I Sırası (Orta Blok): Zeminden tavana dev IMAX perdesini tek bakışta rahatça kavrayan ideal üst-orta göz hizası." aria-label="I sırası orta blok, ideal bölge"></button>
+              <button type="button" class="radar-blok" data-not="I Sırası (Sağ Blok): Rahat izleme açısı, uzun filmlerde boyun yorgunluğu oluşturmaz." aria-label="I sırası sağ blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">J–K</span>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sol): Geniş kadraj hakimiyeti iyi; perde büyüklüğü hissi orta sıralara göre biraz azalır." aria-label="J–K sıraları arka sol blok"></button>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Merkez): Göz yormayan temiz görüş açısı; IMAX içine çekme hissi G–I merkezine göre daha uzaktır." aria-label="J–K sıraları arka merkez blok"></button>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sağ): Rahat arka blok; ses ve kadraj dengesi merkez sıralara göre daha geridedir." aria-label="J–K sıraları arka sağ blok"></button>
+            </div>
           </div>
           <div class="radar-lejant">
             <span><i class="lejant-nokta lejant-ideal"></i>İdeal Radar Bölgesi</span>
@@ -177,31 +207,15 @@
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR (SADE KARTLAR) -->
+      <!-- 3. SAHA FOTOĞRAF KATKISI (YUKARIDA GÖSTERİLEN KAPAK VE PERDE TEKRAR EDİLMEZ) -->
       <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-        <div class="fotograf-galeri-grid">
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/imax-img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş tabelası" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">IMAX Salon 7 — Giriş Kapısı</span>
-              <span class="foto-kamera-bilgi">Mavi ışıklı IMAX tabelası ve salon giriş koridoru</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/imax-img/imax-perde.jpg" alt="IMAX salonunda koltukların üzerinden dev perde görünümü" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">IMAX Salonu — Perde Bakış Açısı</span>
-              <span class="foto-kamera-bilgi">Yerden tavana uzanan dev IMAX perdesi ve sıra eğimi</span>
-            </figcaption>
-          </figure>
-
+        <h2 id="foto-baslik" class="detay-bolum-baslik">Saha Fotoğraf Arşivi ve Katkı</h2>
+        <div class="fotograf-galeri-tek">
           <aside class="foto-katki-karti" aria-label="Fotoğraf katkısı çağrısı">
             <span class="foto-katki-etiket">Saha Arşivi</span>
-            <h3>Farklı Bir Sıradan Çekiminiz Var mı?</h3>
+            <h3>Farklı Bir Sıradan IMAX Çekiminiz Var mı?</h3>
             <p>
-              IMAX salonlarında oturduğunuz sıradan perde açısını ve diz mesafesini gösteren karelerinizi rehbere ekleyebiliriz.
+              Akasya, Hilltown Küçükyalı, İstinyePark veya Marmara Park IMAX salonlarında oturduğunuz sıradan perde açısını ve diz mesafesini gösteren karelerinizi rehbere ekleyebiliriz.
             </p>
             <a href="deneyim-paylas.html?salon=IMAX" class="katki-link-buton">IMAX Fotoğrafı Gönder →</a>
           </aside>
@@ -228,7 +242,7 @@
 
   <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
     <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
-    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
   </button>
 
   <script src="js/script.js"></script>

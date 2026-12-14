@@ -9,7 +9,7 @@ Türkçe sinema salonu formatları ve koltuk deneyimleri için statik web sitesi
 - `css/style.css` site stilleri
 - `js/script.js` etkileşimler ve deneyim formu arayüzü
 - `img/` sayfalarda kullanılan, yayın için hazırlanmış görseller
-- `VERSION` bu çalışma kopyasının sürümü (`2.0.0`)
+- `VERSION` bu çalışma kopyasının sürümü (`2.2.3`)
 - `newimg/` yayın sayfalarında kullanılmayan ham/yeni görsellerdir; yerelde korunur ve Git'e eklenmez.
 
 ## Yerelde çalıştırma
@@ -28,4 +28,4 @@ Form şu anda yalnızca tarayıcıda onay mesajı gösterir; gönderilen veriler
 
 ## Sürümleme ve yayınlama
 
-Bu kopya CINEradar `v2.0.0` yayını için hazırlanmıştır. Önceki sürüm etiketleri korunur; bu sürüm `main` geçmişindeki yeni bir commit ve `v2.0.0` etiketi olarak yayımlanır.
+Bu kopya CINEradar `v2.2.3` yayını için hazırlanmıştır. Önceki sürüm etiketleri korunur; bu sürüm `main` geçmişindeki yeni bir commit ve `v2.2.3` etiketi olarak yayımlanır.

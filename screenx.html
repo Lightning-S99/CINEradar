@@ -6,9 +6,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>ScreenX Salon İncelemesi | CINEradar</title>
+  <meta name="description" content="ScreenX 270 derece üç cepheli panoramik perde teknolojisi, İstanbul'daki 5 ScreenX sineması, G–H–I tam merkez koltuk haritası ve incelemeler.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -111,7 +113,7 @@
           <div class="puan-karti">
             <div class="genel-puan-satir">
               <span class="genel-puan-baslik">Genel Salon Puanımız</span>
-              <span class="genel-puan-sayi">8.5 <small>/ 10</small></span>
+              <span class="genel-puan-sayi">8.7 <small>/ 10</small></span>
             </div>
 
             <div class="kriter-satir">
@@ -160,13 +162,41 @@
             <span>CINEradar 270° Simetri Haritası</span>
             <span>G – H – I Tam Merkez</span>
           </div>
-          <div class="radar-perde-yay" aria-hidden="true"></div>
+          <div class="radar-perde-alan" aria-hidden="true">
+            <span class="radar-perde-etiket">PERDE</span>
+            <div class="radar-perde-yay"></div>
+          </div>
           <div class="radar-sira-izgara">
-            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-yakin"></span></div>
-            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok"></span><span class="radar-blok radar-blok-yakin"></span></div>
-            <div class="radar-sira"><span class="radar-blok radar-blok-yakin"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok radar-blok-yakin"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok radar-blok-ideal"></span><span class="radar-blok"></span></div>
-            <div class="radar-sira"><span class="radar-blok"></span><span class="radar-blok"></span><span class="radar-blok"></span></div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">A–C</span>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Sol): İlk 3 sıra yan projeksiyon duvarlarını görüş alanının gerisinde bırakır; 270° panoramik etki kaybolur." aria-label="A–C sıraları ön sol blok"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Merkez): Yan duvar projeksiyonları başın hizasında kaldığı için 270° çevreleme hissi alınamaz." aria-label="A–C sıraları ön merkez blok"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Sağ): Ana perdeye yakın, yan projeksiyon duvarları görüş açısının dışında kalır." aria-label="A–C sıraları ön sağ blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">D–F</span>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="D–F Sıraları (Sol Kenar): Sol duvara aşırı yakınlık nedeniyle 270° üç cephe simetrisi bozulur." aria-label="D–F sıraları sol kenar blok"></button>
+              <button type="button" class="radar-blok" data-not="D–F Sıraları (Orta Blok): Ana perde çok net; yan duvarların tamamını tek bakışta görmek için 1–2 sıra geri geçmek daha iyidir." aria-label="D–F sıraları orta blok"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="D–F Sıraları (Sağ Kenar): Sağ yan projeksiyon çok dik açıda kalır; ScreenX için koridor kenarlarından kaçınılmalıdır." aria-label="D–F sıraları sağ kenar blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">G</span>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="G Sırası (Sol Kenar): Mesafe iyi olsa da sol duvara yakınlık yüzünden sağ-sol panoramik denge tek taraflı hissedilir." aria-label="G sırası sol kenar blok"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ G Sırası (Tam Merkez): Ana perde ile sağ-sol yan duvarların tam simetrik birleştiği ideal 270° panoramik odak." aria-label="G sırası tam merkez, ideal bölge"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" data-not="G Sırası (Sağ Kenar): Sağ duvar baskın kalır; 270° simetrisi için merkez koltuklar seçilmelidir." aria-label="G sırası sağ kenar blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">H–I</span>
+              <button type="button" class="radar-blok" data-not="H–I Sıraları (Sol Blok): Arka mesafe sayesinde simetri ön kenarlara göre daha dengeli, yine de tam merkez kadar eşit değil." aria-label="H–I sıraları sol blok"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ H–I Sıraları (Tam Merkez): Başı çevirmeden her iki yan duvarı ve ana perdeyi aynı anda çevreleyen en dengeli ScreenX bölgesi." aria-label="H–I sıraları tam merkez, ideal bölge"></button>
+              <button type="button" class="radar-blok" data-not="H–I Sıraları (Sağ Blok): İyi panoramik görüş; sağ yan perde sol duvara göre hafif daha yakın görünür." aria-label="H–I sıraları sağ blok"></button>
+            </div>
+            <div class="radar-sira">
+              <span class="radar-sira-etiket" aria-hidden="true">J–K</span>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sol): Tüm yan duvarlar görüş alanında, ancak ana perde uzaklaştığı için çevreleme yoğunluğu biraz düşer." aria-label="J–K sıraları arka sol blok"></button>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Merkez): Göz yormayan tam 3 cephe hakimiyeti; G–I merkezine göre daha mesafeli bir deneyim sunar." aria-label="J–K sıraları arka merkez blok"></button>
+              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sağ): Rahat arka konum; panoramik etki merkez sıralara göre daha uzaktan hissedilir." aria-label="J–K sıraları arka sağ blok"></button>
+            </div>
           </div>
           <div class="radar-lejant">
             <span><i class="lejant-nokta lejant-ideal"></i>Simetrik 3 Cephe (G–I Merkez)</span>
@@ -243,7 +273,7 @@
             <span class="foto-katki-etiket">Saha Arşivi</span>
             <h3>ScreenX Salonundan Fotoğrafınız Var mı?</h3>
             <p>
-              Emaar veya Piazza ScreenX salonlarında 3 cepheli panoramik perdeyi gösteren karelerinizi rehberimize gönderebilirsiniz.
+              Akasya, Emaar, Hilltown Küçükyalı, Kanyon veya Vadistanbul ScreenX salonlarında 3 cepheli panoramik perdeyi gösteren karelerinizi rehberimize gönderebilirsiniz.
             </p>
             <a href="deneyim-paylas.html?salon=SCREENX" class="katki-link-buton">ScreenX Fotoğrafı Paylaş →</a>
           </aside>
@@ -270,7 +300,7 @@
 
   <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
     <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
-    <img src="img/popcorn-fab.png" alt="" width="320" height="320">
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
   </button>
 
   <script src="js/script.js"></script>

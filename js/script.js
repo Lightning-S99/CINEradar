@@ -8,25 +8,51 @@
    ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
-  /* 1. YUMUŞAK VE AKICI FENER EFEKTİ (Masaüstü + Dokunmatik Ekran) */
+  const hareketAzaltTercihi = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const dokunmatikCihazMi = () => window.matchMedia("(pointer: coarse)").matches;
+
+  /* 1. YUMUŞAK VE AKICI FENER EFEKTİ (Yalnızca Fine Pointer + Hareket İzniyle) */
   const fenerAlani = document.getElementById("fener-alani");
   const fenerIsik = document.getElementById("fener-isik-izi");
+  const fenerButon = document.getElementById("fener-isik-buton");
 
   if (fenerAlani && fenerIsik) {
     let hedefX = 0;
     let hedefY = 0;
     let mevcutX = 0;
     let mevcutY = 0;
-    let ilkTemasOldu = false;
+    let merkezHazir = false;
     let animasyonId = null;
 
+    const animasyonuDurdur = () => {
+      if (animasyonId !== null) {
+        cancelAnimationFrame(animasyonId);
+        animasyonId = null;
+      }
+    };
+
+    const merkezeSabitle = () => {
+      const kutu = fenerAlani.getBoundingClientRect();
+      mevcutX = kutu.width / 2;
+      mevcutY = kutu.height / 2;
+      hedefX = mevcutX;
+      hedefY = mevcutY;
+      merkezHazir = true;
+      fenerAlani.style.setProperty("--fener-x", "50%");
+      fenerAlani.style.setProperty("--fener-y", "50%");
+    };
+
     const konumuUygula = () => {
-      mevcutX += (hedefX - mevcutX) * 0.16;
-      mevcutY += (hedefY - mevcutY) * 0.16;
+      if (fenerAlani.classList.contains("fener-isik-acik") || hareketAzaltTercihi() || dokunmatikCihazMi()) {
+        animasyonId = null;
+        return;
+      }
+
+      mevcutX += (hedefX - mevcutX) * 0.14;
+      mevcutY += (hedefY - mevcutY) * 0.14;
 
       fenerAlani.style.setProperty("--fener-x", `${mevcutX.toFixed(1)}px`);
       fenerAlani.style.setProperty("--fener-y", `${mevcutY.toFixed(1)}px`);
-      fenerIsik.style.transform = `translate3d(${(mevcutX - 450).toFixed(1)}px, ${(mevcutY - 450).toFixed(1)}px, 0)`;
 
       if (Math.abs(hedefX - mevcutX) > 0.25 || Math.abs(hedefY - mevcutY) > 0.25) {
         animasyonId = requestAnimationFrame(konumuUygula);
@@ -36,45 +62,53 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const hedefBelirle = (istemciX, istemciY) => {
+      if (fenerAlani.classList.contains("fener-isik-acik") || hareketAzaltTercihi() || dokunmatikCihazMi()) {
+        return;
+      }
+
       const kutu = fenerAlani.getBoundingClientRect();
+      if (!merkezHazir) {
+        mevcutX = kutu.width / 2;
+        mevcutY = kutu.height / 2;
+        merkezHazir = true;
+      }
+
       hedefX = istemciX - kutu.left;
       hedefY = istemciY - kutu.top;
-
-      if (!ilkTemasOldu) {
-        ilkTemasOldu = true;
-        mevcutX = hedefX;
-        mevcutY = hedefY;
-        fenerAlani.classList.add("fener-aktif");
-      }
+      fenerAlani.classList.add("fener-aktif");
 
       if (animasyonId === null) {
         animasyonId = requestAnimationFrame(konumuUygula);
       }
     };
 
-    fenerAlani.addEventListener("mousemove", (olay) => {
-      hedefBelirle(olay.clientX, olay.clientY);
-    });
+    merkezeSabitle();
 
-    fenerAlani.addEventListener(
-      "touchstart",
-      (olay) => {
-        if (olay.touches.length > 0) {
-          hedefBelirle(olay.touches[0].clientX, olay.touches[0].clientY);
-        }
-      },
-      { passive: true }
-    );
+    if (!hareketAzaltTercihi() && !dokunmatikCihazMi()) {
+      fenerAlani.addEventListener("mousemove", (olay) => {
+        hedefBelirle(olay.clientX, olay.clientY);
+      });
 
-    fenerAlani.addEventListener(
-      "touchmove",
-      (olay) => {
-        if (olay.touches.length > 0) {
-          hedefBelirle(olay.touches[0].clientX, olay.touches[0].clientY);
+      window.addEventListener("resize", () => {
+        if (!fenerAlani.classList.contains("fener-aktif")) {
+          merkezeSabitle();
         }
-      },
-      { passive: true }
-    );
+      });
+    }
+
+    if (fenerButon) {
+      fenerButon.addEventListener("click", (olay) => {
+        const acik = fenerAlani.classList.toggle("fener-isik-acik");
+        fenerButon.setAttribute("aria-pressed", acik ? "true" : "false");
+        fenerButon.textContent = acik ? "Işığı Kapat" : "Işığı Aç";
+        animasyonuDurdur();
+        fenerAlani.classList.remove("fener-aktif");
+        merkezeSabitle();
+        if (!acik && olay.detail > 0) {
+          fenerButon.blur();
+        }
+      });
+    }
   }
 
   /* 2. ANA SAYFA — İHTİYACA GÖRE HIZLI SALON FİLTRELEME */
@@ -110,28 +144,51 @@ document.addEventListener("DOMContentLoaded", () => {
     const bilgiSatiri = document.createElement("p");
     bilgiSatiri.className = "radar-canli-bilgi";
     bilgiSatiri.setAttribute("aria-live", "polite");
-    bilgiSatiri.textContent = "Haritadaki koltuk bloklarına dokunarak açı notunu görebilirsiniz.";
+    bilgiSatiri.textContent = "Haritadaki koltuk bloklarını seçerek (tıklama veya Enter/Space) sıraya özel notu görebilirsiniz.";
     radar.appendChild(bilgiSatiri);
 
     bloklar.forEach((blok) => {
-      blok.setAttribute("tabindex", "0");
-      blok.setAttribute("role", "button");
-
-      let mesaj = "Standart Bölge: Dengeli görüş açısı, hafif yan veya üst perspektif.";
-      if (blok.classList.contains("radar-blok-ideal")) {
-        mesaj = "★ İdeal Radar Bölgesi: Perde tam göz hizasında, ses dengesi ve görüntü bütünlüğü maksimum.";
-      } else if (blok.classList.contains("radar-blok-yakin")) {
-        mesaj = "Dikkat Bölgesi: Perdeye çok yakın veya dik yan açı; boyun açısı yorucu olabilir.";
+      if (blok.tagName !== "BUTTON") {
+        blok.setAttribute("tabindex", "0");
+        blok.setAttribute("role", "button");
       }
-      blok.setAttribute("aria-label", mesaj);
+      blok.setAttribute("aria-pressed", "false");
 
-      const guncelle = () => {
+      let mesaj = (blok.dataset.not || "").trim();
+      if (!mesaj) {
+        mesaj = "Standart Bölge: Dengeli görüş açısı, hafif yan veya üst perspektif.";
+        if (blok.classList.contains("radar-blok-ideal")) {
+          mesaj = "★ İdeal Radar Bölgesi: Perde tam göz hizasında, ses dengesi ve görüntü bütünlüğü maksimum.";
+        } else if (blok.classList.contains("radar-blok-yakin")) {
+          mesaj = "Dikkat Bölgesi: Perdeye çok yakın veya dik yan açı; boyun açısı yorucu olabilir.";
+        }
+      }
+      if (!blok.getAttribute("aria-label")) {
+        blok.setAttribute("aria-label", mesaj);
+      }
+
+      const notuGoster = () => {
         bilgiSatiri.textContent = mesaj;
       };
 
-      blok.addEventListener("mouseenter", guncelle);
-      blok.addEventListener("click", guncelle);
-      blok.addEventListener("focus", guncelle);
+      const bloguSec = () => {
+        bloklar.forEach((diger) => {
+          const secili = diger === blok;
+          diger.classList.toggle("secili", secili);
+          diger.setAttribute("aria-pressed", secili ? "true" : "false");
+        });
+        notuGoster();
+      };
+
+      blok.addEventListener("mouseenter", notuGoster);
+      blok.addEventListener("focus", notuGoster);
+      blok.addEventListener("click", bloguSec);
+      blok.addEventListener("keydown", (olay) => {
+        if (olay.key === "Enter" || olay.key === " ") {
+          olay.preventDefault();
+          bloguSec();
+        }
+      });
     });
   });
 
@@ -147,7 +204,7 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("scroll", fabDurumGuncelle, { passive: true });
 
     misirFab.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: hareketAzaltTercihi() ? "auto" : "smooth" });
     });
   }
 
@@ -216,7 +273,35 @@ document.addEventListener("DOMContentLoaded", () => {
     return true;
   };
 
+  const EPOSTA_DESENI = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  const alanGecerliMi = (alan) => {
+    if (!alan || !alan.matches || !alan.matches(".form-girdi, .form-secim, .form-metin-alani")) {
+      return true;
+    }
+
+    alan.setCustomValidity("");
+    const deger = String(alan.value || "").trim();
+
+    if (alan.hasAttribute("required") && deger === "") {
+      alan.setCustomValidity("Bu alan boş bırakılamaz.");
+    } else if (alan.type === "email" && deger !== "" && !EPOSTA_DESENI.test(deger)) {
+      alan.setCustomValidity("Lütfen geçerli bir alan adı ve uzantı içeren e-posta adresi girin.");
+    }
+
+    const gecersiz = !alan.validity.valid;
+    alan.classList.toggle("hatali-alan", gecersiz);
+    if (gecersiz) {
+      alan.setAttribute("aria-invalid", "true");
+    } else {
+      alan.removeAttribute("aria-invalid");
+    }
+    return !gecersiz;
+  };
+
   if (deneyimFormu && sonucKutusu) {
+    deneyimFormu.noValidate = true;
+
     if (dosyaGirdisi) {
       dosyaGirdisi.addEventListener("change", () => {
         dosyaGecerliMi(dosyaGirdisi);
@@ -227,14 +312,8 @@ document.addEventListener("DOMContentLoaded", () => {
       "blur",
       (olay) => {
         const alan = olay.target;
-        if (alan && alan.matches && alan.matches(".form-girdi, .form-secim, .form-metin-alani") && alan.value !== "") {
-          const gecersiz = !alan.validity.valid;
-          alan.classList.toggle("hatali-alan", gecersiz);
-          if (gecersiz) {
-            alan.setAttribute("aria-invalid", "true");
-          } else {
-            alan.removeAttribute("aria-invalid");
-          }
+        if (alan && alan.matches && alan.matches(".form-girdi, .form-secim, .form-metin-alani")) {
+          alanGecerliMi(alan);
         }
       },
       true
@@ -250,23 +329,48 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     deneyimFormu.addEventListener("input", (olay) => {
-      if (olay.target.validity && olay.target.validity.valid) {
-        olay.target.classList.remove("hatali-alan");
-        olay.target.removeAttribute("aria-invalid");
+      const alan = olay.target;
+      if (alan && alan.matches && alan.matches(".form-girdi, .form-metin-alani")) {
+        alan.setCustomValidity("");
+        const deger = String(alan.value || "").trim();
+        const gecerli =
+          (!alan.hasAttribute("required") || deger !== "") &&
+          (alan.type !== "email" || EPOSTA_DESENI.test(deger)) &&
+          alan.validity.valid;
+        if (gecerli) {
+          alan.classList.remove("hatali-alan");
+          alan.removeAttribute("aria-invalid");
+        }
       }
     });
 
     deneyimFormu.addEventListener("change", (olay) => {
-      if (olay.target !== dosyaGirdisi && olay.target.validity && olay.target.validity.valid) {
-        olay.target.classList.remove("hatali-alan");
-        olay.target.removeAttribute("aria-invalid");
+      if (olay.target !== dosyaGirdisi) {
+        alanGecerliMi(olay.target);
       }
     });
 
     deneyimFormu.addEventListener("submit", (olay) => {
       olay.preventDefault();
 
+      const zorunluAlanlar = deneyimFormu.querySelectorAll(".form-girdi, .form-secim, .form-metin-alani");
+      let ilkHataliAlan = null;
+
+      zorunluAlanlar.forEach((alan) => {
+        const gecerli = alanGecerliMi(alan);
+        if (!gecerli && !ilkHataliAlan) {
+          ilkHataliAlan = alan;
+        }
+      });
+
+      if (ilkHataliAlan) {
+        sonucKutusu.hidden = true;
+        ilkHataliAlan.focus();
+        return;
+      }
+
       if (!dosyaGecerliMi(dosyaGirdisi)) {
+        sonucKutusu.hidden = true;
         dosyaGirdisi.focus();
         return;
       }
@@ -285,16 +389,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
       deneyimFormu.reset();
       sonucKutusu.textContent =
-        `Teşekkürler ${adSoyad}! ${ilce} — ${sinemaAdi} (${format}, ${koltukNo}) için salon ve koltuk deneyiminiz başarıyla kaydedildi.`;
+        `Önizleme gönderimi doğrulandı — Teşekkürler ${adSoyad}! ${ilce} / ${sinemaAdi} (${format}, ${koltukNo}) için formunuz istemci tarafında kontrol edildi. (Not: Statik demo sürümünde veriler ve fotoğraflar bir sunucuya kaydedilmez.)`;
       sonucKutusu.hidden = false;
-      sonucKutusu.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      sonucKutusu.scrollIntoView({ behavior: hareketAzaltTercihi() ? "auto" : "smooth", block: "nearest" });
     });
 
     deneyimFormu.addEventListener("reset", () => {
       if (dosyaGirdisi) dosyaGirdisi.setCustomValidity("");
       onizlemeTemizle();
-      const hataliAlanlar = deneyimFormu.querySelectorAll(".hatali-alan, [aria-invalid]");
-      hataliAlanlar.forEach((alan) => {
+      const alanlar = deneyimFormu.querySelectorAll(".form-girdi, .form-secim, .form-metin-alani, .form-dosya-girdi");
+      alanlar.forEach((alan) => {
+        alan.setCustomValidity("");
         alan.classList.remove("hatali-alan");
         alan.removeAttribute("aria-invalid");
       });
