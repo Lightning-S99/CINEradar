@@ -6,7 +6,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>STARIUM Salon İncelemesi | CINEradar</title>
-  <meta name="description" content="STARIUM 4K lazer dev kavisli perde, Dolby Atmos ses mimarisi, Maltepe Piazza AVM salon bilgisi ve H–I–J ideal koltuk haritası.">
+  <meta name="description" content="STARIUM 4K lazer dev kavisli perde, Dolby Atmos ses mimarisi, Maltepe Piazza AVM salon bilgisi ve H–J ideal koltuk haritası.">
   <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,53 +42,60 @@
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
-      <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
+      <!-- 1. BÖLÜM: ÇERÇEVESİZ SİNEMATİK SPLIT HERO -->
+      <section class="detay-split-hero split-tema-starium" aria-labelledby="salon-baslik">
         <div class="detay-ust-sol">
-          <div class="detay-marka-rozet">
-            <img src="img/starium-img/starium-logo.jpg" alt="STARIUM" width="510" height="152">
+          <div class="detay-ust-kimlik">
+            <div class="detay-marka-rozet">
+              <img src="img/starium-img/starium-logo.jpg" alt="STARIUM" width="510" height="152">
+            </div>
+            <span class="detay-kimlik-ayirici" aria-hidden="true"></span>
+            <div class="detay-skor-blok" aria-label="CINEradar skoru 10 üzerinden 9.0">
+              <span class="detay-skor-deger">9.0</span>
+              <span class="detay-skor-payda">/ 10</span>
+              <span class="detay-skor-etiket">CINEradar Skoru</span>
+            </div>
           </div>
+
           <h1 id="salon-baslik" class="detay-baslik">STARIUM Salon Bilgileri ve İncelememiz</h1>
           <p class="detay-aciklama">
-            Standart sinema perdelerinden çok daha büyük tam boy kavisli ekranı, yüksek kontrastlı 4K lazer görüntü
-            kalitesi ve çok katmanlı Dolby Atmos ses mimarisiyle büyük ölçekli amfi deneyimi sunan özel salondur.
+            Tam boy dev kavisli ekranı, yüksek kontrastlı 4K lazer projeksiyonu ve çok katmanlı Dolby Atmos ses mimarisiyle büyük ölçekli amfi deneyimi sunar.
           </p>
 
-          <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Koltuk Düzeni</span>
-              <span class="teknik-deger">Yüksek Kapasiteli Geniş Amfi</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Önerilen Sıra</span>
-              <span class="teknik-deger">H - I - J Sıraları (Orta Blok)</span>
-            </div>
+          <div class="detay-ozet-serit">
+            <span class="detay-ozet-oge">Koltuk Düzeni: <strong>Geniş Amfi &amp; Sweetbox</strong></span>
+            <span class="detay-serit-nokta" aria-hidden="true">·</span>
+            <span class="detay-ozet-oge">İdeal: <a href="#koltuk-plani">H–J (8–15)</a></span>
+            <button type="button" class="detay-sinema-buton" aria-expanded="false" aria-controls="sinemalar-panel">
+              İstanbul'da 1 Sinema <span class="detay-sinema-ok" aria-hidden="true">↓</span>
+            </button>
           </div>
 
-          <div id="sinemalar" class="ozet-sinemalar-kutu">
-            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+          <div id="sinemalar-panel" class="detay-sinema-panel" hidden>
             <ul class="ozet-sinema-liste" role="list">
-              <li>Maltepe Piazza AVM — Maltepe <span>Anadolu Yakası · İdeal: H–I (12–18)</span></li>
+              <li>Maltepe Piazza AVM — Maltepe</li>
             </ul>
-            <a href="sinemalar.html?salon=starium" class="ozet-sinema-tumu-link">Sinema Detayı ve Adresi →</a>
+            <div class="detay-sinema-panel-alt">
+              <a href="sinemalar.html?salon=starium" class="ozet-sinema-tumu-link">Sinema Detayı ve Adresi →</a>
+            </div>
           </div>
 
           <div class="film-uyum-satiri">
-            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <span class="film-uyum-baslik">En Uygun Filmler:</span>
             <div class="film-turu-etiketler">
-              <span class="film-etiket">Dolby Atmos Sesli Yapımlar</span>
+              <span class="film-etiket">Dolby Atmos Yapımlar</span>
               <span class="film-etiket">Aksiyon &amp; Bilimkurgu</span>
-              <span class="film-etiket">Müzikal &amp; Epik Filmler</span>
-              <span class="film-etiket">Geniş Kadrajlı Yapımlar</span>
+              <span class="film-etiket">Epik &amp; Geniş Kadraj</span>
             </div>
           </div>
         </div>
 
-        <div class="detay-kapak-cerceve">
-          <img src="img/starium-img/starium-kapi.jpg" alt="STARIUM Salon 01 ışıklı giriş kapısı ve koltuk panosu" width="900" height="1600" fetchpriority="high">
+        <div class="detay-hero-gorsel">
+          <img src="img/starium-img/starium-kapi.jpg" alt="STARIUM Salon 01 ışıklı giriş kapısı ve koltuk panosu" width="900" height="1600" class="hero-odak-starium" fetchpriority="high">
         </div>
       </section>
 
-      <!-- 1. TAM PERDE GÖRÜNÜMÜ VİTRİNİ -->
+      <!-- 2. BÖLÜM: TAM PERDE GÖRÜNÜMÜ -->
       <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
         <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde Görünümü</h2>
         <figure class="tam-perde-kapsayici">
@@ -96,13 +103,13 @@
             <img src="img/starium-img/starium-perde.jpg" alt="STARIUM salonunda karanlık seans sırasında tam perde görüntüsü ve kontrastı" width="900" height="1600" loading="lazy">
           </div>
           <figcaption class="tam-perde-altyazi">
-            <strong>STARIUM Ultra Geniş 4K Lazer Perde Görünümü</strong>
-            <span>Tam karartılmış salonda yansımasız siyah dengesi ve tam ekran kadrajı</span>
+            <strong>STARIUM 4K Lazer Perde Görünümü</strong>
+            <span>Tam karartmada yüksek siyah dengesi ve ekran netliği</span>
           </figcaption>
         </figure>
       </section>
 
-      <!-- 2. DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
+      <!-- 3. BÖLÜM: DENEYİMLERİMİZ VE PUANLAMALARIMIZ -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -131,32 +138,27 @@
           <div class="deneyim-not-karti">
             <div class="deneyim-madde">
               <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                IMAX formatında vizyona girmeyen büyük prodüksiyonlu filmleri dev perdede ve güçlü Atmos sesle izlemek
-                için görüntü keskinliği ve akustik dengesi en başarılı salon formatlarından biridir.
-              </p>
+              <p>IMAX dışındaki büyük yapımları dev kavisli perdede ve güçlü Atmos sesle izlemek için keskinliği en yüksek salonlardan biridir.</p>
             </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
-              <p>
-                Geniş yatay perde oranı nedeniyle H ve I sıralarının orta bölümü tüm kadrajı göz yormadan tek bakışta
-                kavramanızı sağlar. Tavan ses kanalları da bu bölgede tam tepede odaklanır.
-              </p>
+              <p>H, I ve J sıralarının orta bloğu (8–15) geniş yatay kadrajı tek bakışta kavrar ve tavan seslerini tam tepede odaklar.</p>
             </div>
             <div class="deneyim-madde">
               <h3>Kaçınılması Gereken Sıralar</h3>
-              <p>
-                İlk dört sırada dev ekranın sağ ve sol uçlarını aynı anda takip etmek güçleşir; bu nedenle erken bilet
-                alıp orta-üst blokları seçmek büyük fark yaratır.
-              </p>
+              <p>İlk dört sırada (A–D) dev ekranın sağ ve sol uçlarını aynı anda takip etmek güçleşir.</p>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="koltuk-radari" aria-label="STARIUM ideal koltuk bölgesi şeması">
+      <!-- 5. BÖLÜM: SALON KOLTUK PLANI -->
+      <section id="koltuk-plani" class="detay-bolum" aria-labelledby="koltuk-plani-baslik">
+        <h2 id="koltuk-plani-baslik" class="detay-bolum-baslik">Salon Koltuk Planı ve İdeal Bölge</h2>
+        <div class="koltuk-radari" data-salon-harita="starium" aria-label="STARIUM Salon 01 amfi ve Sweetbox koltuk haritası">
           <div class="koltuk-radari-baslik">
-            <span>CINEradar Atmos &amp; Amfi Haritası</span>
-            <span>H – I – J Merkez</span>
+            <span>Salon 01 · STARIUM &amp; Sweetbox Planı</span>
+            <span>İdeal: H–J (8–15)</span>
           </div>
           <div class="radar-perde-alan" aria-hidden="true">
             <span class="radar-perde-etiket">PERDE</span>
@@ -164,65 +166,27 @@
           </div>
           <div class="radar-sira-izgara">
             <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">A–B</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (En Ön Sol): Ultra geniş yatay STARIUM ekranının sağ ve sol uçlarını aynı anda takip etmek oldukça güçleşir." aria-label="A–B sıraları en ön sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (En Ön Merkez): İlk 4 sırada dev kavisli perde görüş açısını fazlasıyla doldurur; baş hareketi artar." aria-label="A–B sıraları en ön merkez blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (En Ön Sağ): Geniş ekran kenarlarına çok yakın ve dik boyun açısı; önerilmeyen ön bölge." aria-label="A–B sıraları en ön sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">C–D</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="C–D Sıraları (Ön Sol): Yatay ekran genişliği nedeniyle altyazı ve yan aksiyon takibi hâlâ yorucudur." aria-label="C–D sıraları ön sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="C–D Sıraları (Ön Merkez): İlk 4 sıra sınırı; dev ekran etkisini yakından verir ancak orta-üst bloklar çok daha konforludur." aria-label="C–D sıraları ön merkez blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="C–D Sıraları (Ön Sağ): Geniş açı zorluğu devam eder; erken biletle H–J sıralarına çıkmak büyük fark yaratır." aria-label="C–D sıraları ön sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">E–G</span>
-              <button type="button" class="radar-blok" data-not="E–G Sıraları (Orta Sol): 4K lazer parlaklığı ve netlik çok güçlü; hafif yan açı hissedilir." aria-label="E–G sıraları orta sol blok"></button>
-              <button type="button" class="radar-blok" data-not="E–G Sıraları (Orta Merkez): Çok iyi görüntü keskinliği; Dolby Atmos tavan odağı için bir miktar daha geri sıralar idealdir." aria-label="E–G sıraları orta merkez blok"></button>
-              <button type="button" class="radar-blok" data-not="E–G Sıraları (Orta Sağ): Dengeli görüş ve yüksek kontrast; merkez H–J bloğuna alternatif." aria-label="E–G sıraları orta sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">H–I</span>
-              <button type="button" class="radar-blok" data-not="H–I Sıraları (Yan Sol): Mesafe çok ideal; perde genişliği tek bakışta kavranır, merkez bloğa göre hafif yan açı." aria-label="H–I sıraları yan sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ H–I Sıraları (Merkez Blok): Geniş yatay kadrajı göz yormadan kavrayan ve Dolby Atmos tavan kanallarını tam tepede odaklayan en ideal nokta." aria-label="H–I sıraları merkez blok, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="H–I Sıraları (Yan Sağ): Geniş ekran hakimiyeti ve ses dengesi güçlü." aria-label="H–I sıraları yan sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">J</span>
-              <button type="button" class="radar-blok" data-not="J Sırası (Üst Sol): Ferah arka-üst açı, göz yormayan geniş izleme mesafesi." aria-label="J sırası üst sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ J Sırası (Üst Merkez): 4K lazer kadraj bütünlüğü ve dengeli bas akustiği için en rahat üst sıra merkezi." aria-label="J sırası üst merkez, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="J Sırası (Üst Sağ): Rahat üst konum, iyi görüş ve temiz akustik." aria-label="J sırası üst sağ blok"></button>
+              <span class="radar-sira-etiket" aria-hidden="true">H–J</span>
+              <button type="button" class="radar-blok" aria-label="H–J yan sol"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" aria-label="H–J merkez blok, ideal bölge"></button>
+              <button type="button" class="radar-blok" aria-label="H–J yan sağ"></button>
             </div>
           </div>
           <div class="radar-lejant">
             <span><i class="lejant-nokta lejant-ideal"></i>Atmos &amp; Kadraj Odağı (H–J)</span>
             <span><i class="lejant-nokta lejant-standart"></i>İyi Görüş</span>
             <span><i class="lejant-nokta lejant-yakin"></i>Geniş Açı Zorluğu (A–D)</span>
+            <span><i class="lejant-nokta lejant-sweetbox"></i>K Sırası Sweetbox İkili</span>
           </div>
-        </div>
-      </section>
-
-      <!-- 3. SAHA FOTOĞRAF KATKISI (YUKARIDA GÖSTERİLEN KAPAK VE PERDE TEKRAR EDİLMEZ) -->
-      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Saha Fotoğraf Arşivi ve Katkı</h2>
-        <div class="fotograf-galeri-tek">
-          <aside class="foto-katki-karti" aria-label="Fotoğraf katkısı çağrısı">
-            <span class="foto-katki-etiket">Saha Arşivi</span>
-            <h3>STARIUM Salonundan Koltuk Kareniz Var mı?</h3>
-            <p>
-              Maltepe Piazza AVM STARIUM salonunda oturduğunuz sıradan görüş açınızı ve koltuk mesafesini gösteren fotoğraflarınızı paylaşabilirsiniz.
-            </p>
-            <a href="deneyim-paylas.html?salon=STARIUM" class="katki-link-buton">STARIUM Fotoğrafı Gönder →</a>
-          </aside>
         </div>
       </section>
 
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve perde açısı notunuzu bizimle paylaşabilirsiniz.</p>
+          <p>Koltuk numaranızı ve salon gözleminizi fotoğrafıyla birlikte paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html?salon=STARIUM" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=STARIUM" class="beyaz-buton">Deneyim Paylaş →</a>
       </div>
 
     </div>
@@ -230,7 +194,7 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>

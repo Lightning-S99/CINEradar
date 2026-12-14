@@ -42,69 +42,76 @@
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
-      <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
+      <!-- 1. BÖLÜM: ÇERÇEVESİZ SİNEMATİK SPLIT HERO -->
+      <section class="detay-split-hero split-tema-4dx" aria-labelledby="salon-baslik">
         <div class="detay-ust-sol">
-          <div class="detay-marka-rozet">
-            <img src="img/4dx-img/4dx-logo.svg" alt="4DX" width="500" height="201">
+          <div class="detay-ust-kimlik">
+            <div class="detay-marka-rozet">
+              <img src="img/4dx-img/4dx-logo.svg" alt="4DX" width="500" height="201">
+            </div>
+            <span class="detay-kimlik-ayirici" aria-hidden="true"></span>
+            <div class="detay-skor-blok" aria-label="CINEradar skoru 10 üzerinden 8.8">
+              <span class="detay-skor-deger">8.8</span>
+              <span class="detay-skor-payda">/ 10</span>
+              <span class="detay-skor-etiket">CINEradar Skoru</span>
+            </div>
           </div>
+
           <h1 id="salon-baslik" class="detay-baslik">4DX Salon Bilgileri ve İncelememiz</h1>
           <p class="detay-aciklama">
-            Filmdeki aksiyon sahneleriyle senkronize hareket eden 4'lü koltuk platformları; rüzgar, su spreyi, sis,
-            ışık çakması ve koku efektleriyle izleyiciyi sahnenin fiziksel bir parçası haline getiren deneyim salonudur.
+            Aksiyon sahneleriyle senkronize hareket eden 4'lü koltuk platformları; rüzgar, su, sis ve ışık efektleriyle sahneyi fiziksel olarak yaşatan deneyim salonudur.
           </p>
 
-          <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Koltuk Düzeni</span>
-              <span class="teknik-deger">4'lü Yüksek Platform Blokları</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Önerilen Sıra</span>
-              <span class="teknik-deger">E - F Sıraları (Orta Platform)</span>
-            </div>
+          <div class="detay-ozet-serit">
+            <span class="detay-ozet-oge">Koltuk Düzeni: <strong>4'lü Hareketli Platform</strong></span>
+            <span class="detay-serit-nokta" aria-hidden="true">·</span>
+            <span class="detay-ozet-oge">İdeal: <a href="#koltuk-plani">E–F (5–12)</a></span>
+            <button type="button" class="detay-sinema-buton" aria-expanded="false" aria-controls="sinemalar-panel">
+              İstanbul'da 3 Sinema <span class="detay-sinema-ok" aria-hidden="true">↓</span>
+            </button>
           </div>
 
-          <div id="sinemalar" class="ozet-sinemalar-kutu">
-            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+          <div id="sinemalar-panel" class="detay-sinema-panel" hidden>
             <ul class="ozet-sinema-liste" role="list">
-              <li>Emaar Square Mall — Üsküdar <span>Anadolu Yakası · İdeal: E–F (5–12)</span></li>
-              <li>Maltepe Piazza AVM — Maltepe <span>Anadolu Yakası · İdeal: E Sırası Orta</span></li>
-              <li>İstinyePark AVM — Sarıyer (Yeni) <span>Avrupa Yakası · İdeal: E–F Orta Blok</span></li>
+              <li>Emaar Square Mall — Üsküdar</li>
+              <li>Maltepe Piazza AVM — Maltepe</li>
+              <li>İstinyePark AVM — Sarıyer</li>
             </ul>
-            <a href="sinemalar.html?salon=4dx" class="ozet-sinema-tumu-link">Tüm 4DX Sinemaları ve Adresleri →</a>
+            <div class="detay-sinema-panel-alt">
+              <a href="sinemalar.html?salon=4dx" class="ozet-sinema-tumu-link">Tüm 4DX Sinemaları ve Adresleri →</a>
+            </div>
           </div>
 
           <div class="film-uyum-satiri">
-            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <span class="film-uyum-baslik">En Uygun Filmler:</span>
             <div class="film-turu-etiketler">
               <span class="film-etiket">Yarış &amp; Havacılık</span>
               <span class="film-etiket">Süper Kahraman &amp; Macera</span>
               <span class="film-etiket">Animasyon</span>
-              <span class="film-etiket film-etiket-uyari">Ağır Diyalog Filmleri İçin Önerilmez</span>
             </div>
           </div>
         </div>
 
-        <div class="detay-kapak-cerceve">
-          <img src="img/4dx-img/4dx-kapi.jpg" alt="4DX Salon 04 giriş tabelası ve koltuk yerleşim panosu" width="900" height="1600" fetchpriority="high">
+        <div class="detay-hero-gorsel">
+          <img src="img/4dx-img/4dx-kapi.jpg" alt="4DX Salon 04 giriş tabelası ve koltuk yerleşim panosu" width="900" height="1600" class="hero-odak-4dx" fetchpriority="high">
         </div>
       </section>
 
-      <!-- 1. TAM PERDE VE PLATFORM GÖRÜNÜMÜ -->
+      <!-- 2. BÖLÜM: TAM PERDE VE PLATFORM GÖRÜNÜMÜ -->
       <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
-        <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde ve Platform Görünümü</h2>
+        <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde Görünümü</h2>
         <figure class="tam-perde-kapsayici">
           <div class="tam-perde-gorsel-alan">
             <img src="img/4dx-img/4dx-perde.jpg" alt="4DX salonunda E sırası E9 koltuğu hizasından tam perde görünümü" width="1600" height="900" class="tam-perde-odak-orta" loading="lazy">
           </div>
           <figcaption class="tam-perde-altyazi">
-            <strong>4DX Tam Perde ve E Sırası Görüş Açısı</strong>
-            <span>E9 koltuğu hizasından ekran parlaklığı ve ön sıra yüksekliği</span>
+            <strong>4DX E9 Koltuğu Perde Açısı</strong>
+            <span>Merkez platformdan ekran parlaklığı ve sıra yüksekliği</span>
           </figcaption>
         </figure>
       </section>
 
-      <!-- 2. DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
+      <!-- 3. BÖLÜM: DENEYİMLERİMİZ VE PUANLAMALARIMIZ -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -133,32 +140,87 @@
           <div class="deneyim-not-karti">
             <div class="deneyim-madde">
               <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                Otomobil yarışı, havacılık ve macera filmlerinde eğlenceyi ikiye katlıyor. Su spreyi kullanılan seanslar
-                sonrasında kolçak başlıklarının bakımı genel olarak iyi korunuyor.
-              </p>
+              <p>Yarış, havacılık ve aksiyon filmlerinde eğlenceyi katlıyor; su spreyi kolçaktan istenildiğinde kapatılabiliyor.</p>
             </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
-              <p>
-                Tavan fanları ve yan duvar ışık efektlerini en dengeli hisseden bölge E ve F sıralarının merkezindeki
-                4'lü platformlardır. Ayak koyma basamağı yüksek olduğu için diz mesafesi ferahtır.
-              </p>
+              <p>E ve F sıralarının merkez 4'lü platformları (5–12) tavan fanlarını, yan ışıkları ve hareketi en dengeli hissettirir.</p>
             </div>
             <div class="deneyim-madde">
               <h3>Kaçınılması Gereken Sıralar</h3>
-              <p>
-                İlk iki sırada sahne önündeki sis makineleri yoğun çalıştığında kısa süreli olarak altyazıların önünü
-                perdeleyebilir. Gözlük kullanan izleyiciler kolçaktaki su efektini kapatabilir.
-              </p>
+              <p>A ve B sıralarında sahne önündeki sis makineleri yoğun çalıştığında kısa süreli olarak altyazıları perdeleyebilir.</p>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="koltuk-radari" aria-label="4DX ideal koltuk bölgesi şeması">
+      <!-- 4. BÖLÜM: EDİTORYAL BENTO FOTOĞRAF VİTRİNİ -->
+      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
+        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
+        <div class="galeri-bento">
+          <figure class="bento-kare bento-7">
+            <img src="img/4dx-img/4dx-arkaperde.jpg" alt="4DX salonu arka sıralarından perde, yan duvar hoparlörleri ve tavan efekt fanları" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">01</span>
+              <span class="bento-baslik">Tam Perde &amp; Tavan Fanları</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-5">
+            <img src="img/4dx-img/4dx-salon.jpg" alt="4DX ve Gold Class fuaye bekleme alanı, ışıklı 4DX tabelası ve Salon 04 kapı panosu" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">02</span>
+              <span class="bento-baslik">Salon 04 Fuaye Alanı</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/4dx-img/4dx-koltuk-1.jpg" alt="4DX E5–E8 4'lü hareket platformu koltukları ve kırmızı kolçaklar" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">03</span>
+              <span class="bento-baslik">E5–E8 Merkez Platform</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/4dx-img/4dx-koltuk-2.jpg" alt="4DX D5–D8 sırası kırmızı kolçak içi bardaklık ve sırtlık detayı" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">04</span>
+              <span class="bento-baslik">D5–D8 Kolçak &amp; Bardaklık</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/4dx-img/4dx-koltuk-3.jpg" alt="4DX koltuk sıralarının ayak basamakları ve tavan projektör üniteleri" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">05</span>
+              <span class="bento-baslik">Ayak Basamağı &amp; Efekt Spotları</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/4dx-img/4dx-koltuk-4.jpg" alt="4DX yan profil koltuk görünümü ve ışıklı sıra numarası" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">06</span>
+              <span class="bento-baslik">Koltuk Yan Profil &amp; LED</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. BÖLÜM: SALON KOLTUK PLANI -->
+      <section id="koltuk-plani" class="detay-bolum" aria-labelledby="koltuk-plani-baslik">
+        <h2 id="koltuk-plani-baslik" class="detay-bolum-baslik">Salon Koltuk Planı ve İdeal Bölge</h2>
+        <div class="koltuk-radari" data-salon-harita="4dx" aria-label="4DX Salon 04 4'lü platform koltuk haritası">
           <div class="koltuk-radari-baslik">
-            <span>CINEradar Efekt &amp; Platform Haritası</span>
-            <span>E – F Merkez 4'lü</span>
+            <span>Salon 04 · 4DX Platform Planı</span>
+            <span>İdeal: E–F (5–12)</span>
           </div>
           <div class="radar-perde-alan" aria-hidden="true">
             <span class="radar-perde-etiket">PERDE</span>
@@ -166,34 +228,10 @@
           </div>
           <div class="radar-sira-izgara">
             <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">A–B</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Sol Platform): Sahne önündeki sis makineleri yoğun çalıştığında kısa süreli olarak altyazıları perdeleyebilir." aria-label="A–B sıraları ön sol platform"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Merkez Platform): Ön sis yoğunluğu ve yakın perde açısı nedeniyle altyazı takibi yer yer zorlaşabilir." aria-label="A–B sıraları ön merkez platform"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–B Sıraları (Ön Sağ Platform): Sis makinelerine ve yan flaşlara çok yakın; gözlük kullananlar kolçaktan su spreyini kapatabilir." aria-label="A–B sıraları ön sağ platform"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">C–D</span>
-              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Sol): Güçlü sarsıntı ve yan rüzgar hissi; perdeye hafif yakın dinamik açı." aria-label="C–D sıraları sol platform"></button>
-              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Merkez): Ön sis alanının gerisinde kalır, aksiyon ve hareket senkronizasyonu oldukça yoğun hissedilir." aria-label="C–D sıraları merkez platform"></button>
-              <button type="button" class="radar-blok" data-not="C–D Sıraları (Orta-Ön Sağ): Hareket efektleri canlı, yan duvar ışık çakmaları yakından hissedilir." aria-label="C–D sıraları sağ platform"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">E</span>
-              <button type="button" class="radar-blok" data-not="E Sırası (Yan Sol 4'lü): Perde açısı çok rahat; yan duvar efektleri sol taraftan daha belirgin hissedilir." aria-label="E sırası sol platform"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ E Sırası (Merkez 4'lü Platform): Tavan fanları, yan ışıklar ve 4'lü platform hareketini en dengeli hisseden ideal merkez." aria-label="E sırası merkez platform, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="E Sırası (Yan Sağ 4'lü): Ferah ayak basamağı ve iyi ekran hizası; merkez 4'lüye göre yan rüzgar biraz daha baskın." aria-label="E sırası sağ platform"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">F</span>
-              <button type="button" class="radar-blok" data-not="F Sırası (Yan Sol 4'lü): Dengeli perde açısı ve yüksek görüş hakimiyeti." aria-label="F sırası sol platform"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ F Sırası (Merkez 4'lü Platform): Ekran parlaklığı, tavan fanı dağılımı ve sarsıntı dengesi açısından ikinci en verimli nokta." aria-label="F sırası merkez platform, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="F Sırası (Yan Sağ 4'lü): İyi görüş ve dengeli platform hareketi." aria-label="F sırası sağ platform"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">G–I</span>
-              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Sol): Tüm salonu ve perdeyi rahat gören açı; ön sis ve tavan rüzgarı daha yumuşak hissedilir." aria-label="G–I sıraları arka sol platform"></button>
-              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Merkez): Perdeye hakim ferah görüş; yoğun efekt yerine daha dengeli sarsıntı isteyenler için uygundur." aria-label="G–I sıraları arka merkez platform"></button>
-              <button type="button" class="radar-blok" data-not="G–I Sıraları (Arka Sağ): Rahat izleme açısı, ön efekt ünitelerine mesafeli konum." aria-label="G–I sıraları arka sağ platform"></button>
+              <span class="radar-sira-etiket" aria-hidden="true">E–F</span>
+              <button type="button" class="radar-blok" aria-label="E–F sol platform"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" aria-label="E–F merkez platform, ideal bölge"></button>
+              <button type="button" class="radar-blok" aria-label="E–F sağ platform"></button>
             </div>
           </div>
           <div class="radar-lejant">
@@ -204,78 +242,12 @@
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR -->
-      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-
-        <div class="fotograf-galeri-iki-yatay">
-          <figure class="foto-kart">
-            <img src="img/4dx-img/4dx-arkaperde.jpg" alt="4DX salonu arka sıralarından perde, yan duvar hoparlörleri ve tavan efekt fanları" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Arka Sıradan Tam Perde, Fanlar ve Yan Işık Şeritleri</span>
-              <span class="foto-kamera-bilgi">Tavan efekt üniteleri, yan duvar hoparlörleri ve salon aydınlatma hatları</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/4dx-img/4dx-salon.jpg" alt="4DX ve Gold Class fuaye bekleme alanı, ışıklı 4DX tabelası ve Salon 04 kapı panosu" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon Önü Fuaye ve Bekleme Alanı</span>
-              <span class="foto-kamera-bilgi">Işıklı 4DX duvar tabelası, yüksek masalar ve Salon 04 giriş panosu</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="fotograf-galeri-grid fotograf-galeri-dortlu">
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/4dx-img/4dx-koltuk-1.jpg" alt="4DX E5–E8 4'lü hareket platformu koltukları ve kırmızı kolçaklar" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">E5–E8 Blok — Hareketli Platform Detayı</span>
-              <span class="foto-kamera-bilgi">İdeal E sırası 4'lü koltuk bloğu ve yan duvar ses üniteleri</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/4dx-img/4dx-koltuk-2.jpg" alt="4DX D5–D8 sırası kırmızı kolçak içi bardaklık ve sırtlık detayı" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">D5–D8 Sırası — Kolçak ve Bardaklık</span>
-              <span class="foto-kamera-bilgi">Sarsıntıya uygun derin bardaklık ve ergonomik başlık tasarımı</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/4dx-img/4dx-koltuk-3.jpg" alt="4DX koltuk sıralarının ayak basamakları ve tavan projektör üniteleri" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Sıra Eğimi, Ayak Basamağı ve Efekt Projektörleri</span>
-              <span class="foto-kamera-bilgi">Platform altı ayak destekleri ve üst efekt spotları</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/4dx-img/4dx-koltuk-4.jpg" alt="4DX yan profil koltuk görünümü ve ışıklı sıra numarası" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Koltuk Yan Profili ve Sıra Aydınlatması</span>
-              <span class="foto-kamera-bilgi">Karanlıkta kolay yön bulmayı sağlayan koltuk altı LED numara ışığı</span>
-            </figcaption>
-          </figure>
-
-          <aside class="foto-katki-karti" aria-label="4DX fotoğraf katkısı çağrısı">
-            <span class="foto-katki-etiket">Saha Arşivi</span>
-            <h3>4DX Salonundan Fotoğrafınız Var mı?</h3>
-            <p>
-              Emaar, Piazza veya İstinyePark 4DX salonlarında çektiğiniz koltuk platformu ve perde açısı karelerinizi kendi adınızla yayınlayabiliriz.
-            </p>
-            <a href="deneyim-paylas.html?salon=4DX" class="katki-link-buton">4DX Fotoğrafı Paylaş →</a>
-          </aside>
-        </div>
-      </section>
-
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve efekt deneyiminizi bizimle paylaşabilirsiniz.</p>
+          <p>Koltuk numaranızı ve salon gözleminizi fotoğrafıyla birlikte paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html?salon=4DX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=4DX" class="beyaz-buton">Deneyim Paylaş →</a>
       </div>
 
     </div>
@@ -283,7 +255,7 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>

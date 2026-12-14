@@ -6,7 +6,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>ScreenX Salon İncelemesi | CINEradar</title>
-  <meta name="description" content="ScreenX 270 derece üç cepheli panoramik perde teknolojisi, İstanbul'daki 5 ScreenX sineması, G–H–I tam merkez koltuk haritası ve incelemeler.">
+  <meta name="description" content="ScreenX 270 derece üç cepheli panoramik perde teknolojisi, İstanbul'daki 5 ScreenX sineması, G–I tam merkez koltuk haritası ve incelemeler.">
   <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,57 +42,64 @@
         <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
       </nav>
 
-      <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
+      <!-- 1. BÖLÜM: ÇERÇEVESİZ SİNEMATİK SPLIT HERO -->
+      <section class="detay-split-hero split-tema-screenx" aria-labelledby="salon-baslik">
         <div class="detay-ust-sol">
-          <div class="detay-marka-rozet">
-            <img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo">
+          <div class="detay-ust-kimlik">
+            <div class="detay-marka-rozet">
+              <img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo">
+            </div>
+            <span class="detay-kimlik-ayirici" aria-hidden="true"></span>
+            <div class="detay-skor-blok" aria-label="CINEradar skoru 10 üzerinden 8.7">
+              <span class="detay-skor-deger">8.7</span>
+              <span class="detay-skor-payda">/ 10</span>
+              <span class="detay-skor-etiket">CINEradar Skoru</span>
+            </div>
           </div>
+
           <h1 id="salon-baslik" class="detay-baslik">ScreenX Salon Bilgileri ve İncelememiz</h1>
           <p class="detay-aciklama">
-            Çoklu projeksiyon teknolojisiyle görüntüyü salonun sağ ve sol yan duvarlarına taşıyarak 270 derecelik
-            panoramik bir görüş alanı oluşturan; özellikle geniş mekanlı sahnelerde çevreleme hissi veren formattır.
+            Çoklu projeksiyonla görüntüyü sağ ve sol yan duvarlara taşıyarak 270 derecelik üç cepheli panoramik görüş alanı oluşturan özel formattır.
           </p>
 
-          <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Koltuk Düzeni</span>
-              <span class="teknik-deger">Geniş Açılı Standart Amfi</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Önerilen Sıra</span>
-              <span class="teknik-deger">G - H - I Sıraları (Tam Merkez)</span>
-            </div>
+          <div class="detay-ozet-serit">
+            <span class="detay-ozet-oge">Koltuk Düzeni: <strong>270° Geniş Amfi</strong></span>
+            <span class="detay-serit-nokta" aria-hidden="true">·</span>
+            <span class="detay-ozet-oge">İdeal: <a href="#koltuk-plani">G–I (6–11)</a></span>
+            <button type="button" class="detay-sinema-buton" aria-expanded="false" aria-controls="sinemalar-panel">
+              İstanbul'da 5 Sinema <span class="detay-sinema-ok" aria-hidden="true">↓</span>
+            </button>
           </div>
 
-          <div id="sinemalar" class="ozet-sinemalar-kutu">
-            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+          <div id="sinemalar-panel" class="detay-sinema-panel" hidden>
             <ul class="ozet-sinema-liste" role="list">
-              <li>Akasya AVM — Üsküdar <span>Anadolu Yakası · İdeal: G–H Merkez</span></li>
-              <li>Emaar Square Mall — Üsküdar <span>Anadolu Yakası · İdeal: G–H Merkez</span></li>
-              <li>Hilltown Küçükyalı — Maltepe <span>Anadolu Yakası · İdeal: G Sırası (8–13)</span></li>
-              <li>Kanyon AVM — Şişli (Levent) <span>Avrupa Yakası · İdeal: F–G Merkez Blok</span></li>
-              <li>Vadistanbul AVM — Sarıyer <span>Avrupa Yakası · İdeal: H Sırası Orta</span></li>
+              <li>Akasya AVM — Üsküdar</li>
+              <li>Emaar Square Mall — Üsküdar</li>
+              <li>Hilltown Küçükyalı — Maltepe</li>
+              <li>Kanyon AVM — Şişli</li>
+              <li>Vadistanbul AVM — Sarıyer</li>
             </ul>
-            <a href="sinemalar.html?salon=screenx" class="ozet-sinema-tumu-link">Tüm ScreenX Sinemaları ve Adresleri →</a>
+            <div class="detay-sinema-panel-alt">
+              <a href="sinemalar.html?salon=screenx" class="ozet-sinema-tumu-link">Tüm ScreenX Sinemaları ve Adresleri →</a>
+            </div>
           </div>
 
           <div class="film-uyum-satiri">
-            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <span class="film-uyum-baslik">En Uygun Filmler:</span>
             <div class="film-turu-etiketler">
               <span class="film-etiket">Geniş Manzara &amp; Fantastik</span>
               <span class="film-etiket">Aksiyon &amp; Savaş</span>
               <span class="film-etiket">Konser Filmleri</span>
-              <span class="film-etiket film-etiket-uyari">Kenar Koltuklar İçin Önerilmez</span>
             </div>
           </div>
         </div>
 
-        <div class="detay-kapak-cerceve detay-kapak-yatay">
-          <img src="img/screenx-img/screenx-kapi.jpg" alt="ScreenX Salon 09 ışıklı duvar logosu ve giriş koridoru" width="1600" height="1203" fetchpriority="high">
+        <div class="detay-hero-gorsel detay-hero-gorsel-yatay">
+          <img src="img/screenx-img/screenx-kapi.jpg" alt="ScreenX Salon 09 ışıklı duvar logosu ve giriş koridoru" width="1600" height="1203" class="hero-odak-screenx" fetchpriority="high">
         </div>
       </section>
 
-      <!-- 1. 270 DERECE TAM PERDE GÖRÜNÜMÜ -->
+      <!-- 2. BÖLÜM: 270 DERECE TAM PERDE GÖRÜNÜMÜ -->
       <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
         <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi 270° Tam Perde Görünümü</h2>
         <figure class="tam-perde-kapsayici">
@@ -100,13 +107,13 @@
             <img src="img/screenx-img/screenx-ortaperde.jpg" alt="ScreenX salonu orta bloktan ana perde ve sağ-sol yan yansıtma duvarları görünümü" width="1600" height="900" class="tam-perde-odak-orta" loading="lazy">
           </div>
           <figcaption class="tam-perde-altyazi">
-            <strong>ScreenX 270° Üç Cepheli Panoramik Perde Simetrisi</strong>
-            <span>Ana perde ile sağ ve sol yan duvar yansıtmalarının orta bloktan dengeli görünümü</span>
+            <strong>ScreenX Üç Cepheli Panoramik Simetri</strong>
+            <span>Orta bloktan ana perde ve yan duvar yansıtmaları</span>
           </figcaption>
         </figure>
       </section>
 
-      <!-- 2. DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
+      <!-- 3. BÖLÜM: DENEYİMLERİMİZ VE PUANLAMALARIMIZ -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -135,67 +142,107 @@
           <div class="deneyim-not-karti">
             <div class="deneyim-madde">
               <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                Yan duvarlar filmin tamamında değil, yönetmenin seçtiği aksiyon ve manzara sahnelerinde açılıyor;
-                devreye girdiği anlarda salonun duvarları kaybolmuş hissi yaratıyor.
-              </p>
+              <p>Yan duvar projeksiyonları aksiyon ve geniş manzara sahnelerinde devreye girerek salonun sınırlarını ortadan kaldırır.</p>
             </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
-              <p>
-                ScreenX formatında koltuk seçimi diğer tüm salonlardan daha kritiktir: her iki yan duvarı eşit açıyla
-                görmek için orta-arka sıraların (G, H, I) tam merkez koltukları seçilmelidir.
-              </p>
+              <p>Her iki yan duvarı eşit açıyla görmek için G, H ve I sıralarının tam merkez koltukları (6–11) seçilmelidir.</p>
             </div>
             <div class="deneyim-madde">
               <h3>Kaçınılması Gereken Sıralar</h3>
-              <p>
-                Sağ veya sol koridor kenarındaki koltuklarda oturduğunuzda yakın olduğunuz duvar çok dik açıda kalır
-                ve 270 derece simetrisi bozulur. İlk 3 sıra ise yan perdeleri geride bırakır.
-              </p>
+              <p>Kenar koltuklarda 270° simetri tek tarafa kayar; ilk 3 sıra ise yan perdeleri görüş alanının gerisinde bırakır.</p>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="koltuk-radari" aria-label="ScreenX ideal koltuk bölgesi şeması">
+      <!-- 4. BÖLÜM: EDİTORYAL BENTO FOTOĞRAF VİTRİNİ -->
+      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
+        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
+        <div class="galeri-bento">
+          <figure class="bento-kare bento-8">
+            <img src="img/screenx-img/screenx-genelkoltuk.jpg" alt="ScreenX salonu kademeli amfi sıraları, geniş deri koltuklar ve yan perde duvarı" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">01</span>
+              <span class="bento-baslik">Amfi Sıraları &amp; Yan Perde Duvarı</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-4-uzun">
+            <img src="img/screenx-img/screenx-arkaperde.jpg" alt="ScreenX salonu arka sıradan sol yan duvar ve ana perde görünümü" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">02</span>
+              <span class="bento-baslik">Arka Blok Sol Duvar Açısı</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-4">
+            <img src="img/screenx-img/screenx-arkaperde-2.jpg" alt="ScreenX salonu orta-arka koridor tarafından üç cepheli perde görünümü" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">03</span>
+              <span class="bento-baslik">Üç Cephe Dengesi</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-4">
+            <img src="img/screenx-img/screenx-genelkoltuk-2.jpg" alt="ScreenX C sırası geniş deri koltuklar ve bardaklık detayı" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">04</span>
+              <span class="bento-baslik">C Sırası Deri Koltuklar</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-4">
+            <img src="img/screenx-img/screenx-koltuk-yakin.jpg" alt="ScreenX A1–A4 ön sıra koltukları ve başlık logoları" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">05</span>
+              <span class="bento-baslik">Koltuk &amp; Başlık Detayı</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-5">
+            <img src="img/screenx-img/screenx-koltuk-yakin-2.jpg" alt="ScreenX ön sıra ön korkuluk ve yürüyüş koridoru mesafesi" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">06</span>
+              <span class="bento-baslik">Ön Sıra Koridor Mesafesi</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-7">
+            <img src="img/screenx-img/screenx-salon.jpg" alt="ScreenX salon önü bekleme fuayesi ve deri sandalyeli dinlenme köşesi" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">07</span>
+              <span class="bento-baslik">Salon Önü Fuaye &amp; Dinlenme</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. BÖLÜM: SALON KOLTUK PLANI -->
+      <section id="koltuk-plani" class="detay-bolum" aria-labelledby="koltuk-plani-baslik">
+        <h2 id="koltuk-plani-baslik" class="detay-bolum-baslik">Salon Koltuk Planı ve İdeal Bölge</h2>
+        <div class="koltuk-radari" data-salon-harita="screenx" aria-label="ScreenX Salon 09 270 derece panoramik koltuk haritası">
           <div class="koltuk-radari-baslik">
-            <span>CINEradar 270° Simetri Haritası</span>
-            <span>G – H – I Tam Merkez</span>
+            <span>Salon 09 · ScreenX 270° (176 Koltuk)</span>
+            <span>İdeal: G–I (6–11)</span>
           </div>
           <div class="radar-perde-alan" aria-hidden="true">
-            <span class="radar-perde-etiket">PERDE</span>
+            <span class="radar-perde-etiket">ANA PERDE (270° ÜÇ CEPHE)</span>
             <div class="radar-perde-yay"></div>
           </div>
           <div class="radar-sira-izgara">
             <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">A–C</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Sol): İlk 3 sıra yan projeksiyon duvarlarını görüş alanının gerisinde bırakır; 270° panoramik etki kaybolur." aria-label="A–C sıraları ön sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Merkez): Yan duvar projeksiyonları başın hizasında kaldığı için 270° çevreleme hissi alınamaz." aria-label="A–C sıraları ön merkez blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A–C Sıraları (Ön Sağ): Ana perdeye yakın, yan projeksiyon duvarları görüş açısının dışında kalır." aria-label="A–C sıraları ön sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">D–F</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="D–F Sıraları (Sol Kenar): Sol duvara aşırı yakınlık nedeniyle 270° üç cephe simetrisi bozulur." aria-label="D–F sıraları sol kenar blok"></button>
-              <button type="button" class="radar-blok" data-not="D–F Sıraları (Orta Blok): Ana perde çok net; yan duvarların tamamını tek bakışta görmek için 1–2 sıra geri geçmek daha iyidir." aria-label="D–F sıraları orta blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="D–F Sıraları (Sağ Kenar): Sağ yan projeksiyon çok dik açıda kalır; ScreenX için koridor kenarlarından kaçınılmalıdır." aria-label="D–F sıraları sağ kenar blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">G</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="G Sırası (Sol Kenar): Mesafe iyi olsa da sol duvara yakınlık yüzünden sağ-sol panoramik denge tek taraflı hissedilir." aria-label="G sırası sol kenar blok"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ G Sırası (Tam Merkez): Ana perde ile sağ-sol yan duvarların tam simetrik birleştiği ideal 270° panoramik odak." aria-label="G sırası tam merkez, ideal bölge"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="G Sırası (Sağ Kenar): Sağ duvar baskın kalır; 270° simetrisi için merkez koltuklar seçilmelidir." aria-label="G sırası sağ kenar blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">H–I</span>
-              <button type="button" class="radar-blok" data-not="H–I Sıraları (Sol Blok): Arka mesafe sayesinde simetri ön kenarlara göre daha dengeli, yine de tam merkez kadar eşit değil." aria-label="H–I sıraları sol blok"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ H–I Sıraları (Tam Merkez): Başı çevirmeden her iki yan duvarı ve ana perdeyi aynı anda çevreleyen en dengeli ScreenX bölgesi." aria-label="H–I sıraları tam merkez, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="H–I Sıraları (Sağ Blok): İyi panoramik görüş; sağ yan perde sol duvara göre hafif daha yakın görünür." aria-label="H–I sıraları sağ blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">J–K</span>
-              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sol): Tüm yan duvarlar görüş alanında, ancak ana perde uzaklaştığı için çevreleme yoğunluğu biraz düşer." aria-label="J–K sıraları arka sol blok"></button>
-              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Merkez): Göz yormayan tam 3 cephe hakimiyeti; G–I merkezine göre daha mesafeli bir deneyim sunar." aria-label="J–K sıraları arka merkez blok"></button>
-              <button type="button" class="radar-blok" data-not="J–K Sıraları (Arka Sağ): Rahat arka konum; panoramik etki merkez sıralara göre daha uzaktan hissedilir." aria-label="J–K sıraları arka sağ blok"></button>
+              <span class="radar-sira-etiket" aria-hidden="true">G–I</span>
+              <button type="button" class="radar-blok radar-blok-yakin" aria-label="G–I sol kenar"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" aria-label="G–I tam merkez, ideal bölge"></button>
+              <button type="button" class="radar-blok radar-blok-yakin" aria-label="G–I sağ kenar"></button>
             </div>
           </div>
           <div class="radar-lejant">
@@ -206,86 +253,12 @@
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR -->
-      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-
-        <div class="fotograf-galeri-iki-yatay">
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-genelkoltuk.jpg" alt="ScreenX salonu kademeli amfi sıraları, geniş deri koltuklar ve yan perde duvarı" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon Geniş Açı — Amfi Sıraları ve Yan Perde Duvarı</span>
-              <span class="foto-kamera-bilgi">ScreenX koltuk dizilimi, koridor basamakları ve yan duvar projeksiyon alanı</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-salon.jpg" alt="ScreenX salon önü bekleme fuayesi ve deri sandalyeli dinlenme köşesi" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon Önü Fuaye ve Bekleme Köşesi</span>
-              <span class="foto-kamera-bilgi">Seans öncesi dinlenme masaları ve sinema temalı duvar dekorasyonu</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="fotograf-galeri-grid">
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-arkaperde.jpg" alt="ScreenX salonu arka sıradan sol yan duvar ve ana perde görünümü" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Arka Blok — Sol Duvar ve Ana Perde Açısı</span>
-              <span class="foto-kamera-bilgi">Üst sıralardan yan duvarların panoramik derinliği</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-arkaperde-2.jpg" alt="ScreenX salonu orta-arka koridor tarafından üç cepheli perde görünümü" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Orta-Arka Sıradan Üç Cephe Dengesi</span>
-              <span class="foto-kamera-bilgi">Merkez ve hafif yan açıdan her iki duvar projeksiyonunun görünümü</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-genelkoltuk-2.jpg" alt="ScreenX C sırası geniş deri koltuklar ve bardaklık detayı" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">C Sırası — Geniş Deri Koltuk ve Diz Mesafesi</span>
-              <span class="foto-kamera-bilgi">Kolçak içi bardaklık ve rahat oturma minderleri</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-koltuk-yakin.jpg" alt="ScreenX A1–A4 ön sıra koltukları ve başlık logoları" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">A1–A4 Ön Sıra Koltuk Detayı</span>
-              <span class="foto-kamera-bilgi">Başlık kaplaması ve yan destekli kolçak yapısı</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/screenx-img/screenx-koltuk-yakin-2.jpg" alt="ScreenX ön sıra ön korkuluk ve yürüyüş koridoru mesafesi" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Ön Sıra Koridor ve Korkuluk Mesafesi</span>
-              <span class="foto-kamera-bilgi">A sırası önündeki geniş yürüyüş alanı ve perde mesafesi</span>
-            </figcaption>
-          </figure>
-
-          <aside class="foto-katki-karti" aria-label="ScreenX fotoğraf katkısı çağrısı">
-            <span class="foto-katki-etiket">Saha Arşivi</span>
-            <h3>ScreenX Salonundan Fotoğrafınız Var mı?</h3>
-            <p>
-              Akasya, Emaar, Hilltown Küçükyalı, Kanyon veya Vadistanbul ScreenX salonlarında 3 cepheli panoramik perdeyi gösteren karelerinizi rehberimize gönderebilirsiniz.
-            </p>
-            <a href="deneyim-paylas.html?salon=SCREENX" class="katki-link-buton">ScreenX Fotoğrafı Paylaş →</a>
-          </aside>
-        </div>
-      </section>
-
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve 270 derece perde notunuzu bizimle paylaşabilirsiniz.</p>
+          <p>Koltuk numaranızı ve salon gözleminizi fotoğrafıyla birlikte paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html?salon=SCREENX" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=SCREENX" class="beyaz-buton">Deneyim Paylaş →</a>
       </div>
 
     </div>
@@ -293,7 +266,7 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>

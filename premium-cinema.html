@@ -42,54 +42,61 @@
         <a href="premium-cinema.html" class="salon-kutu-link aktif" aria-current="page">PREMIUM CINEMA</a>
       </nav>
 
-      <section class="detay-ust-ozet" aria-labelledby="salon-baslik">
+      <!-- 1. BÖLÜM: ÇERÇEVESİZ SİNEMATİK SPLIT HERO -->
+      <section class="detay-split-hero split-tema-premium" aria-labelledby="salon-baslik">
         <div class="detay-ust-sol">
-          <span class="salon-etiket detay-etiket etiket-premium">PREMIUM CINEMA</span>
-          <h1 id="salon-baslik" class="detay-baslik">Premium Cinema Salon Bilgileri ve İncelememiz</h1>
-          <p class="detay-aciklama">
-            Standart salonlara göre ekstra genişletilmiş konforlu koltukları, artırılmış sıra arası diz mesafesi ve
-            yüksek akustik yalıtımıyla hem konforu hem de ideal salon büyüklüğünü bir arada sunan formattır.
-          </p>
-
-          <div class="teknik-ozet-grid">
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Koltuk Düzeni</span>
-              <span class="teknik-deger">Geniş Koltuk, Sehpa &amp; Ferah Aralık</span>
-            </div>
-            <div class="teknik-kutu">
-              <span class="teknik-etiket">Önerilen Sıra</span>
-              <span class="teknik-deger">C - D - E Sıraları (Orta Blok)</span>
+          <div class="detay-ust-kimlik">
+            <span class="salon-etiket detay-etiket etiket-premium">PREMIUM CINEMA</span>
+            <span class="detay-kimlik-ayirici" aria-hidden="true"></span>
+            <div class="detay-skor-blok" aria-label="CINEradar skoru 10 üzerinden 8.9">
+              <span class="detay-skor-deger">8.9</span>
+              <span class="detay-skor-payda">/ 10</span>
+              <span class="detay-skor-etiket">CINEradar Skoru</span>
             </div>
           </div>
 
-          <div id="sinemalar" class="ozet-sinemalar-kutu">
-            <span class="ozet-sinemalar-baslik">Bu Salon Hangi Sinemalarda Var?</span>
+          <h1 id="salon-baslik" class="detay-baslik">Premium Cinema Salon Bilgileri ve İncelememiz</h1>
+          <p class="detay-aciklama">
+            Ekstra genişletilmiş ikili koltukları, servis sehpaları ve artırılmış sıra arası diz mesafesiyle yüksek konforu ideal salon boyutuyla birleştirir.
+          </p>
+
+          <div class="detay-ozet-serit">
+            <span class="detay-ozet-oge">Koltuk Düzeni: <strong>İkili VIP &amp; Sehpa</strong></span>
+            <span class="detay-serit-nokta" aria-hidden="true">·</span>
+            <span class="detay-ozet-oge">İdeal: <a href="#koltuk-plani">C–E (3–8)</a></span>
+            <button type="button" class="detay-sinema-buton" aria-expanded="false" aria-controls="sinemalar-panel">
+              İstanbul'da 4 Sinema <span class="detay-sinema-ok" aria-hidden="true">↓</span>
+            </button>
+          </div>
+
+          <div id="sinemalar-panel" class="detay-sinema-panel" hidden>
             <ul class="ozet-sinema-liste" role="list">
-              <li>Akasya AVM — Üsküdar <span>Anadolu Yakası · İdeal: C–E (4–8)</span></li>
-              <li>Anatolium Marmara — Kartal <span>Anadolu Yakası · İdeal: D–E Merkez</span></li>
-              <li>Tepe Nautilus AVM — Kadıköy <span>Anadolu Yakası · İdeal: C–D Merkez</span></li>
-              <li>Avlu 34 AVM — Arnavutköy <span>Avrupa Yakası · İdeal: D–E Orta Blok</span></li>
+              <li>Akasya AVM — Üsküdar</li>
+              <li>Anatolium Marmara — Kartal</li>
+              <li>Tepe Nautilus AVM — Kadıköy</li>
+              <li>Avlu 34 AVM — Arnavutköy</li>
             </ul>
-            <a href="sinemalar.html?salon=premium-cinema" class="ozet-sinema-tumu-link">Tüm Premium Cinema Sinemaları ve Adresleri →</a>
+            <div class="detay-sinema-panel-alt">
+              <a href="sinemalar.html?salon=premium-cinema" class="ozet-sinema-tumu-link">Tüm Premium Cinema Sinemaları ve Adresleri →</a>
+            </div>
           </div>
 
           <div class="film-uyum-satiri">
-            <span class="film-uyum-baslik">Bu Salonda Hangi Filmler İzlenmeli?</span>
+            <span class="film-uyum-baslik">En Uygun Filmler:</span>
             <div class="film-turu-etiketler">
-              <span class="film-etiket">Yerli &amp; Yabancı Dram / Komedi</span>
+              <span class="film-etiket">Dram &amp; Komedi</span>
               <span class="film-etiket">Uzun Süreli Filmler</span>
               <span class="film-etiket">Çift &amp; Arkadaş Seansları</span>
-              <span class="film-etiket">Üst Konfor &amp; İdeal Salon Boyutu</span>
             </div>
           </div>
         </div>
 
-        <div class="detay-kapak-cerceve">
-          <img src="img/premium-img/premium-kapi.jpg" alt="Premium Cinema Salon 05 girişi ve oturma planı" width="900" height="1600" fetchpriority="high">
+        <div class="detay-hero-gorsel">
+          <img src="img/premium-img/premium-kapi.jpg" alt="Premium Cinema Salon 05 girişi ve oturma planı" width="900" height="1600" class="hero-odak-premium" fetchpriority="high">
         </div>
       </section>
 
-      <!-- 1. TAM PERDE GENİŞ GÖRÜNÜM VİTRİNİ -->
+      <!-- 2. BÖLÜM: TAM PERDE GÖRÜNÜMÜ -->
       <section class="detay-bolum" aria-labelledby="tam-perde-baslik">
         <h2 id="tam-perde-baslik" class="detay-bolum-baslik">Salon İçi Tam Perde Görünümü</h2>
         <figure class="tam-perde-kapsayici">
@@ -97,13 +104,13 @@
             <img src="img/premium-img/premium-genis-perde.jpg" alt="Premium Cinema salonunda orta sıradan tam perde ve yan akustik duvar görünümü" width="1600" height="900" loading="lazy">
           </div>
           <figcaption class="tam-perde-altyazi">
-            <strong>Premium Cinema Tam Perde ve Akustik Yan Duvar Mimarisi</strong>
-            <span>Orta sıralardan (C–D) perdenin tamamını karşıdan gören simetrik bakış açısı</span>
+            <strong>Premium Cinema Tam Perde &amp; Akustik Duvarlar</strong>
+            <span>C–D orta bloktan simetrik ekran açısı</span>
           </figcaption>
         </figure>
       </section>
 
-      <!-- 2. DENEYİMLERİMİZ, PUANLAMALARIMIZ VE ORTALANMIŞ CINEradar HARİTASI -->
+      <!-- 3. BÖLÜM: DENEYİMLERİMİZ VE PUANLAMALARIMIZ -->
       <section id="deneyim" class="detay-bolum" aria-labelledby="deneyim-baslik">
         <h2 id="deneyim-baslik" class="detay-bolum-baslik">Deneyimlerimiz ve Puanlamalarımız</h2>
         <div class="deneyim-izgara">
@@ -132,32 +139,87 @@
           <div class="deneyim-not-karti">
             <div class="deneyim-madde">
               <h3>Ekip Gözlem Notumuz</h3>
-              <p>
-                Seans öncesi özel deri koltuklu bekleme fuayesi, salon içi servis sehpaları ve yumuşak dokulu ikili koltuklarıyla
-                Gold Class bütçesine çıkmadan üst düzey VIP hissi sunan çok başarılı bir format.
-              </p>
+              <p>Özel deri bekleme fuayesi, abajurlu servis sehpaları ve yumuşak ikili koltuklarıyla Gold Class'a yakın VIP hissi verir.</p>
             </div>
             <div class="deneyim-madde">
               <h3>İdeal Koltuk ve Bakış Açısı</h3>
-              <p>
-                A'dan G'ye 7 sıralı salon mimarisinde C, D ve E sıralarının merkez koltukları (3–8 numara) perdeyi tam göz
-                hizasında karşılar. Servis sehpaları ve diz mesafesi uzun boylu izleyiciler için bile oldukça ferahtır.
-              </p>
+              <p>C, D ve E sıralarının merkez koltukları (3–8) perdeyi tam göz hizasında karşılar ve ferah diz mesafesi sunar.</p>
             </div>
             <div class="deneyim-madde">
               <h3>Kaçınılması Gereken Sıralar</h3>
-              <p>
-                A sırası perdeye yakın kaldığı için başı yukarı kaldırmayı gerektirir; bunun dışındaki tüm orta ve üst
-                sıralar dengeli bir görüş açısına sahiptir.
-              </p>
+              <p>A sırası perdeye yakın kaldığı için başı hafif yukarıda tutmayı gerektirir; diğer tüm orta ve üst sıralar dengelidir.</p>
             </div>
           </div>
         </div>
+      </section>
 
-        <div class="koltuk-radari" aria-label="Premium Cinema ideal koltuk bölgesi şeması">
+      <!-- 4. BÖLÜM: EDİTORYAL BENTO FOTOĞRAF VİTRİNİ -->
+      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
+        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
+        <div class="galeri-bento">
+          <figure class="bento-kare bento-7">
+            <img src="img/premium-img/premium-salon-genis.jpg" alt="Premium Cinema salonu kademeli amfi sıraları ve ikili koltukların yan geniş açı görünümü" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">01</span>
+              <span class="bento-baslik">Kademeli Amfi &amp; Sıra Eğimi</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-5">
+            <img src="img/premium-img/premium-ontaraf-genis.jpg" alt="Premium Cinema ön sıradan tüm salonun, ikili VIP koltukların ve yan sehpaların geniş görünümü" width="1600" height="900" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">02</span>
+              <span class="bento-baslik">Ön Cepheden Tüm Salon</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/premium-img/premium-bekleme-alani.jpg" alt="Sinema salonu önünde deri koltuklu dinlenme ve bekleme köşesi" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">03</span>
+              <span class="bento-baslik">Özel Bekleme Fuayesi</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/premium-img/premium-koltuk.jpg" alt="Premium sinema B-1 numaralı geniş koltuk ve bardaklık detayı" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">04</span>
+              <span class="bento-baslik">B-1 Koltuk &amp; Bardaklık</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/premium-img/premium-koltuk-2.jpg" alt="Premium C-1 ve C-2 ikili koltuklar, sehpa ve akustik duvar" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">05</span>
+              <span class="bento-baslik">C-1 &amp; C-2 İkili Sehpa Düzeni</span>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-kare bento-3-dikey">
+            <img src="img/premium-img/premium-perde.jpg" alt="Premium sinema salonunda seans sırasında perde parlaklığı ve netliği" width="900" height="1600" loading="lazy">
+            <span class="bento-buyut-ikon" aria-hidden="true">⤢</span>
+            <figcaption class="bento-etiket">
+              <span class="bento-no">06</span>
+              <span class="bento-baslik">Seans İçi Perde Kontrastı</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. BÖLÜM: SALON KOLTUK PLANI -->
+      <section id="koltuk-plani" class="detay-bolum" aria-labelledby="koltuk-plani-baslik">
+        <h2 id="koltuk-plani-baslik" class="detay-bolum-baslik">Salon Koltuk Planı ve İdeal Bölge</h2>
+        <div class="koltuk-radari" data-salon-harita="premium-cinema" aria-label="Premium Cinema Salon 05 ikili VIP koltuk haritası">
           <div class="koltuk-radari-baslik">
-            <span>CINEradar Salon 05 (A–G) Haritası</span>
-            <span>C – D – E Merkez (3–8)</span>
+            <span>Salon 05 · Premium Cinema (70 Koltuk)</span>
+            <span>İdeal: C–E (3–8)</span>
           </div>
           <div class="radar-perde-alan" aria-hidden="true">
             <span class="radar-perde-etiket">PERDE</span>
@@ -165,46 +227,10 @@
           </div>
           <div class="radar-sira-izgara">
             <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">A</span>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A Sırası (Sol Ön): Perdeye yakın ve kenar açı; başı yukarı kaldırmayı gerektirdiğinden kaçınılması önerilir." aria-label="A sırası sol ön blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A Sırası (Orta Ön): Perdeye yakın kaldığı için uzun filmlerde boynu hafif yukarıda tutmayı gerektirir." aria-label="A sırası orta ön blok"></button>
-              <button type="button" class="radar-blok radar-blok-yakin" data-not="A Sırası (Sağ Ön): Yakın mesafe ve yan açı birleşir; B ve üzeri sıralar çok daha dengelidir." aria-label="A sırası sağ ön blok"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">B</span>
-              <button type="button" class="radar-blok" data-not="B Sırası (Sol İkili): Ferah diz mesafesi ve sehpa düzeni çok rahat; perde hafif yukarıda kalır." aria-label="B sırası sol ikili"></button>
-              <button type="button" class="radar-blok" data-not="B Sırası (Orta Blok): Geniş ikili koltuklarda iyi görüş; C–E sıralarına göre ekrana bir adım daha yakındır." aria-label="B sırası orta blok"></button>
-              <button type="button" class="radar-blok" data-not="B Sırası (Sağ İkili): Konforlu yan ikili, dengeli ses ve net perde görünümü." aria-label="B sırası sağ ikili"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">C</span>
-              <button type="button" class="radar-blok" data-not="C Sırası (Sol İkili): Yüksek konfor ve akustik yalıtım; perdeye hafif çapraz bakış." aria-label="C sırası sol ikili"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ C Sırası (Merkez 3–8): Perdeyi tam göz hizasında karşılayan, servis sehpası ve ferah diz mesafesiyle en ideal ilk orta sıra." aria-label="C sırası merkez blok, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="C Sırası (Sağ İkili): Rahat ikili yerleşim, iyi görüş açısı." aria-label="C sırası sağ ikili"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">D</span>
-              <button type="button" class="radar-blok" data-not="D Sırası (Sol İkili): Salonun tam orta yüksekliğinde konforlu yan ikili." aria-label="D sırası sol ikili"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ D Sırası (Merkez 3–8): 7 sıralı Salon 05 mimarisinin tam geometrik merkezi; görüntü, akustik ve konfor dengesi zirvede." aria-label="D sırası merkez blok, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="D Sırası (Sağ İkili): Dengeli ses ve rahat ekran mesafesi." aria-label="D sırası sağ ikili"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">E</span>
-              <button type="button" class="radar-blok" data-not="E Sırası (Sol İkili): Kademeli basamak yüksekliği sayesinde ön sıranın görüşü kapatmadığı rahat yan konum." aria-label="E sırası sol ikili"></button>
-              <button type="button" class="radar-blok radar-blok-ideal" data-not="★ E Sırası (Merkez 3–8): Geniş kadraj hakimiyeti ve tam göz hizası sunan ideal üst-orta merkez koltukları." aria-label="E sırası merkez blok, ideal bölge"></button>
-              <button type="button" class="radar-blok" data-not="E Sırası (Sağ İkili): Ferah ve dengeli üst-orta kenar ikili." aria-label="E sırası sağ ikili"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">F</span>
-              <button type="button" class="radar-blok" data-not="F Sırası (Sol İkili): Sessiz üst sıra ve temiz görüş açısı." aria-label="F sırası sol ikili"></button>
-              <button type="button" class="radar-blok" data-not="F Sırası (Orta Blok): Tüm perdeyi göz yormadan izleyen rahat üst sıra." aria-label="F sırası orta blok"></button>
-              <button type="button" class="radar-blok" data-not="F Sırası (Sağ İkili): Ferah sehpa düzeni ve dengeli arka-üst açı." aria-label="F sırası sağ ikili"></button>
-            </div>
-            <div class="radar-sira">
-              <span class="radar-sira-etiket" aria-hidden="true">G</span>
-              <button type="button" class="radar-blok" data-not="G Sırası (En Arka Sol): Kademeli amfi sayesinde engelsiz görüş, en sakin arka köşe." aria-label="G sırası en arka sol blok"></button>
-              <button type="button" class="radar-blok" data-not="G Sırası (En Arka Merkez): Salona tamamen hakim, ferah ve konforlu son sıra merkezi." aria-label="G sırası en arka merkez blok"></button>
-              <button type="button" class="radar-blok" data-not="G Sırası (En Arka Sağ): Rahat ve izole arka ikili, iyi genel görüş." aria-label="G sırası en arka sağ blok"></button>
+              <span class="radar-sira-etiket" aria-hidden="true">C–E</span>
+              <button type="button" class="radar-blok" aria-label="C–E sol ikili"></button>
+              <button type="button" class="radar-blok radar-blok-ideal" aria-label="C–E merkez ikili, ideal bölge"></button>
+              <button type="button" class="radar-blok" aria-label="C–E sağ ikili"></button>
             </div>
           </div>
           <div class="radar-lejant">
@@ -215,78 +241,12 @@
         </div>
       </section>
 
-      <!-- 3. SALONDA ÇEKTİĞİMİZ FOTOĞRAFLAR -->
-      <section id="fotograflar" class="detay-bolum" aria-labelledby="foto-baslik">
-        <h2 id="foto-baslik" class="detay-bolum-baslik">Salonda Çektiğimiz Fotoğraflar</h2>
-
-        <div class="fotograf-galeri-iki-yatay">
-          <figure class="foto-kart">
-            <img src="img/premium-img/premium-salon-genis.jpg" alt="Premium Cinema salonu kademeli amfi sıraları ve ikili koltukların yan geniş açı görünümü" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon Geniş Açı — Kademeli Amfi ve Sıra Eğimi</span>
-              <span class="foto-kamera-bilgi">Ön sıranın görüşü kapatmadığı yüksek basamaklı koltuk yerleşimi</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart">
-            <img src="img/premium-img/premium-ontaraf-genis.jpg" alt="Premium Cinema ön sıradan tüm salonun, ikili VIP koltukların ve yan sehpaların geniş görünümü" width="1600" height="900" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Ön Cepheden Tüm Salon ve İkili Koltuk Düzeni</span>
-              <span class="foto-kamera-bilgi">A–G sıraları boyunca ikili koltuklar, abajurlu yan sehpalar ve geniş koridor</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="fotograf-galeri-grid fotograf-galeri-dortlu">
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/premium-img/premium-bekleme-alani.jpg" alt="Sinema salonu önünde deri koltuklu dinlenme ve bekleme köşesi" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Salon Önü Bekleme Köşesi</span>
-              <span class="foto-kamera-bilgi">Seans öncesi koridor fuayesindeki deri koltuklu bekleme alanı</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/premium-img/premium-koltuk.jpg" alt="Premium sinema B-1 numaralı geniş koltuk ve bardaklık detayı" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">B-1 Koltuğu — Minder ve Bardaklık</span>
-              <span class="foto-kamera-bilgi">Geniş oturma alanı, kolçak içi bardaklık ve yan sehpa</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/premium-img/premium-koltuk-2.jpg" alt="Premium C-1 ve C-2 ikili koltuklar, sehpa ve akustik duvar" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">C-1 &amp; C-2 İkili Koltuk ve Sehpa Düzeni</span>
-              <span class="foto-kamera-bilgi">Geniş diz mesafesi, servis sehpaları ve akustik yan duvarlar</span>
-            </figcaption>
-          </figure>
-
-          <figure class="foto-kart foto-kart-dikey">
-            <img src="img/premium-img/premium-perde.jpg" alt="Premium sinema salonunda seans sırasında perde parlaklığı ve netliği" width="900" height="1600" loading="lazy">
-            <figcaption class="foto-altyazi">
-              <span class="foto-baslik">Seans İçi Perde Parlaklığı ve Netlik</span>
-              <span class="foto-kamera-bilgi">Orta sıradan tam karartmada ekran kontrastı ve renk canlılığı</span>
-            </figcaption>
-          </figure>
-
-          <aside class="foto-katki-karti" aria-label="Fotoğraf katkısı çağrısı">
-            <span class="foto-katki-etiket">Saha Arşivi</span>
-            <h3>Farklı Bir Premium Salondan Kareniz Var mı?</h3>
-            <p>
-              Akasya, Anatolium Marmara, Tepe Nautilus veya Avlu 34 Premium salonlarında deneyimlediğiniz sıra ve açı fotoğraflarını bizimle paylaşabilirsiniz.
-            </p>
-            <a href="deneyim-paylas.html?salon=PREMIUM%20CINEMA" class="katki-link-buton">Premium Fotoğrafı Gönder →</a>
-          </aside>
-        </div>
-      </section>
-
       <div class="alt-cagri-kutu">
         <div>
           <h3>Bu Salonda Film İzlediniz mi?</h3>
-          <p>Oturduğunuz koltuk numarasını, konfor gözleminizi ve perde açısı notunuzu bizimle paylaşabilirsiniz.</p>
+          <p>Koltuk numaranızı ve salon gözleminizi fotoğrafıyla birlikte paylaşabilirsiniz.</p>
         </div>
-        <a href="deneyim-paylas.html?salon=PREMIUM%20CINEMA" class="beyaz-buton">Deneyim Formunu Doldur →</a>
+        <a href="deneyim-paylas.html?salon=PREMIUM%20CINEMA" class="beyaz-buton">Deneyim Paylaş →</a>
       </div>
 
     </div>
@@ -294,7 +254,7 @@
 
   <footer class="alt-bilgi">
     <div class="konteyner alt-bilgi-ic">
-      <span>© 2026 CINEradar — Sinema Salon ve Koltuk İnceleme Projesi</span>
+      <span>© 2026 CINEradar</span>
       <a href="index.html">← Ana Sayfaya Dön</a>
     </div>
   </footer>
