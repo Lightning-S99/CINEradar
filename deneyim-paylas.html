@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Salon ve Koltuk Deneyimi Paylaş | CINEradar</title>
+  <meta name="description" content="İstanbul'daki özel sinema salonlarında oturduğunuz koltuk açısı, ses ve konfor gözlemlerinizi CINEradar deneyim formuyla paylaşın.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="index.html#salonlar">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton" aria-current="page">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bolum">
+    <div class="konteyner">
+
+      <!-- SALONLAR ARASI HIZLI GEÇİŞ KAPSÜL KUTULARI -->
+      <nav class="salon-kutulari-bar" aria-label="Salon formatları hızlı erişim">
+        <a href="imax.html" class="salon-kutu-link">IMAX</a>
+        <a href="4dx.html" class="salon-kutu-link">4DX</a>
+        <a href="screenx.html" class="salon-kutu-link">SCREENX</a>
+        <a href="starium.html" class="salon-kutu-link">STARIUM</a>
+        <a href="premium-cinema.html" class="salon-kutu-link">PREMIUM CINEMA</a>
+      </nav>
+
+      <!-- KULLANICIDAN DENEYİM ALINAN KOYU SİNEMA TEMALI FORM BÖLÜMÜ -->
+      <section class="form-dis-kapsayici" aria-labelledby="form-ana-baslik">
+        <h1 id="form-ana-baslik" class="form-ust-baslik">Salon ve Koltuk Deneyimi Paylaş</h1>
+        <p class="form-ust-aciklama">
+          İzlediğiniz salonun koltuk numarasını, görüş açısını ve varsa fotoğrafını paylaşın.
+        </p>
+
+        <div class="form-cerceve-kutu">
+          <form id="salon-kayit-formu" action="#" method="post" enctype="multipart/form-data" aria-labelledby="form-ana-baslik">
+
+            <!-- Spam bot koruması (gerçek kullanıcılara görünmez) -->
+            <div class="bot-koruma-alani" aria-hidden="true">
+              <label for="website-url">Web Sitesi</label>
+              <input type="text" id="website-url" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-ikili-satir">
+              <div class="form-grup">
+                <label for="ad-soyad" class="form-etiket">
+                  Ad Soyad <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="ad-soyad"
+                  name="ad_soyad"
+                  class="form-girdi"
+                  placeholder="Örn: Ayşe Yılmaz"
+                  autocomplete="name"
+                  enterkeyhint="next"
+                  maxlength="80"
+                  aria-describedby="hata-ad-soyad"
+                  required
+                >
+                <p id="hata-ad-soyad" class="form-hata-metni">Hata: Lütfen adınızı ve soyadınızı girin.</p>
+              </div>
+
+              <div class="form-grup">
+                <label for="eposta" class="form-etiket">
+                  E-Posta Adresi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="eposta"
+                  name="eposta"
+                  class="form-girdi"
+                  placeholder="Örn: ayse@ornek.edu.tr"
+                  autocomplete="email"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="next"
+                  maxlength="120"
+                  aria-describedby="hata-eposta"
+                  required
+                >
+                <p id="hata-eposta" class="form-hata-metni">Hata: Lütfen geçerli bir e-posta adresi girin.</p>
+              </div>
+            </div>
+
+            <div class="form-ikili-satir">
+              <div class="form-grup">
+                <label for="ilce" class="form-etiket">
+                  İlçe Seçimi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <select id="ilce" name="ilce" class="form-secim" aria-describedby="hata-ilce" required>
+                  <option value="">-- İlçe seçiniz --</option>
+                  <optgroup label="Anadolu Yakası (Öncelikli Saha)">
+                    <option value="Kadıköy">Kadıköy</option>
+                    <option value="Üsküdar">Üsküdar</option>
+                    <option value="Ataşehir">Ataşehir</option>
+                    <option value="Ümraniye">Ümraniye</option>
+                    <option value="Maltepe">Maltepe</option>
+                    <option value="Kartal">Kartal</option>
+                    <option value="Pendik">Pendik</option>
+                    <option value="Tuzla">Tuzla</option>
+                    <option value="Beykoz">Beykoz</option>
+                    <option value="Çekmeköy">Çekmeköy</option>
+                    <option value="Sancaktepe">Sancaktepe</option>
+                    <option value="Sultanbeyli">Sultanbeyli</option>
+                    <option value="Şile">Şile</option>
+                    <option value="Adalar">Adalar</option>
+                  </optgroup>
+                  <optgroup label="Avrupa Yakası">
+                    <option value="Arnavutköy">Arnavutköy</option>
+                    <option value="Bakırköy">Bakırköy</option>
+                    <option value="Başakşehir">Başakşehir</option>
+                    <option value="Bayrampaşa">Bayrampaşa</option>
+                    <option value="Beşiktaş">Beşiktaş</option>
+                    <option value="Beyoğlu">Beyoğlu</option>
+                    <option value="Esenyurt">Esenyurt</option>
+                    <option value="Fatih">Fatih</option>
+                    <option value="Güngören">Güngören</option>
+                    <option value="Sarıyer">Sarıyer</option>
+                    <option value="Şişli">Şişli</option>
+                  </optgroup>
+                </select>
+                <p id="hata-ilce" class="form-hata-metni">Hata: Lütfen sinemanın bulunduğu ilçeyi seçin.</p>
+              </div>
+
+              <div class="form-grup">
+                <label for="salon-formati" class="form-etiket">
+                  Salon Formatı <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <select id="salon-formati" name="salon_formati" class="form-secim" aria-describedby="hata-format" required>
+                  <option value="">-- Salon formatı seçiniz --</option>
+                  <option value="IMAX">IMAX</option>
+                  <option value="4DX">4DX</option>
+                  <option value="SCREENX">SCREENX</option>
+                  <option value="STARIUM">STARIUM</option>
+                  <option value="PREMIUM CINEMA">PREMIUM CINEMA</option>
+                  <option value="Standart Salon">Standart Salon</option>
+                </select>
+                <p id="hata-format" class="form-hata-metni">Hata: Lütfen değerlendirdiğiniz salon formatını seçin.</p>
+              </div>
+            </div>
+
+            <div class="form-ikili-satir">
+              <div class="form-grup">
+                <label for="sinema-salon" class="form-etiket">
+                  Sinema ve Salon Adı <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="sinema-salon"
+                  name="sinema_salon"
+                  class="form-girdi"
+                  placeholder="Örn: Akasya AVM — Salon 7"
+                  enterkeyhint="next"
+                  maxlength="120"
+                  aria-describedby="hata-sinema"
+                  required
+                >
+                <p id="hata-sinema" class="form-hata-metni">Hata: Lütfen sinema ve salon adını belirtin.</p>
+              </div>
+
+              <div class="form-grup">
+                <label for="sira-koltuk" class="form-etiket">
+                  Sıra ve Koltuk Numarası <span class="zorunlu-isaret" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="sira-koltuk"
+                  name="sira_koltuk"
+                  class="form-girdi"
+                  placeholder="Örn: G Sırası 8 No (İdeal)"
+                  enterkeyhint="next"
+                  maxlength="80"
+                  aria-describedby="hata-koltuk"
+                  required
+                >
+                <p id="hata-koltuk" class="form-hata-metni">Hata: Lütfen sıra ve koltuk numarasını girin.</p>
+              </div>
+            </div>
+
+            <div class="form-grup">
+              <label for="salon-fotografi" class="form-etiket">
+                Salon Fotoğrafı (İsteğe Bağlı)
+              </label>
+              <input
+                type="file"
+                id="salon-fotografi"
+                name="salon_fotografi"
+                class="form-dosya-girdi"
+                accept="image/jpeg,image/png,image/webp"
+                aria-describedby="foto-yardim hata-foto"
+              >
+              <p id="hata-foto" class="form-hata-metni">Hata: Yalnızca JPG, PNG veya WebP formatında (en fazla 8 MB) görsel yükleyebilirsiniz.</p>
+              <div id="dosya-onizleme-kutu" class="dosya-onizleme-kutu" hidden>
+                <img id="dosya-onizleme-thumb" class="dosya-onizleme-thumb" alt="Seçilen fotoğraf önizlemesi" width="68" height="44">
+                <p id="dosya-onizleme-bilgi" class="dosya-onizleme-bilgi"></p>
+              </div>
+              <p id="foto-yardim" class="form-yardim-metni">JPG, PNG veya WebP · Maks. 8 MB</p>
+            </div>
+
+            <div class="form-grup">
+              <label for="salon-gozlem" class="form-etiket">
+                Koltuk Açısı ve Salon Gözlemi <span class="zorunlu-isaret" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="salon-gozlem"
+                name="salon_gozlem"
+                class="form-metin-alani"
+                placeholder="Perde açısı, altyazı hizası, diz mesafesi ve ses dengesi hakkında gözleminizi yazın..."
+                maxlength="1000"
+                aria-describedby="hata-gozlem"
+                required
+              ></textarea>
+              <p id="hata-gozlem" class="form-hata-metni">Hata: Lütfen koltuk açısı ve salon gözleminizi yazın.</p>
+            </div>
+
+            <div class="form-buton-satiri">
+              <button type="submit" class="buton-gonder">Deneyimi Gönder</button>
+              <button type="reset" class="buton-temizle">Formu Temizle</button>
+            </div>
+
+            <div id="form-sonuc-mesaji" class="form-sonuc-mesaji" role="status" hidden></div>
+          </form>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 CINEradar</span>
+      <a href="index.html">← Ana Sayfaya Dön</a>
+    </div>
+  </footer>
+
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

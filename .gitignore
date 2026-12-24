@@ -1,0 +1,36 @@
+# =========================================================
+# CINEradar — GitHub Gizlilik ve Güvenlik Filtresi (.gitignore)
+# =========================================================
+
+# Ham fotoğraflar ve kişisel taslak dosyaları
+*.heic
+*.HEIC
+*.pdf
+newimg/
+_gizli/
+_taslak/
+Floating Action Button.png
+
+# Gizli anahtarlar, şifreler ve ortam değişkenleri
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+config.local.*
+
+# macOS ve Windows sistem dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Editör ayar klasörleri
+.vscode/
+.idea/
+*.swp
+*~

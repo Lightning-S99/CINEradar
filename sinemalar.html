@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>İstanbul Sinema Salonları | CINEradar</title>
+  <meta name="description" content="İstanbul Anadolu ve Avrupa Yakası'nda IMAX, 4DX, ScreenX, STARIUM ve Premium Cinema bulunan 11 sinemanın ilçe ve format bazlı rehberi.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="index.html#salonlar" class="aktif-bolum">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bolum">
+    <div class="konteyner">
+
+      <section class="sinema-rehber-ust" aria-labelledby="sinemalar-ana-baslik">
+        <h1 id="sinemalar-ana-baslik" class="sinema-rehber-baslik">İstanbul Sinema Salonları</h1>
+        <p class="sinema-rehber-aciklama">
+          Özel salon formatlarını ilçe veya yakaya göre filtreleyin.
+        </p>
+      </section>
+
+      <section class="sinema-filtre-panel" aria-label="Sinema salonu filtreleme seçenekleri">
+        <div class="sinema-format-butonlar" role="group" aria-label="Salon formatına göre filtrele">
+          <button type="button" class="sinema-format-buton aktif" data-sinema-format="tumu" aria-pressed="true">Tümü (11)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="imax" aria-pressed="false">IMAX (4)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="4dx" aria-pressed="false">4DX (3)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="screenx" aria-pressed="false">SCREENX (5)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="starium" aria-pressed="false">STARIUM (1)</button>
+          <button type="button" class="sinema-format-buton" data-sinema-format="premium-cinema" aria-pressed="false">PREMIUM CINEMA (4)</button>
+        </div>
+
+        <div class="sinema-filtre-alt">
+          <div class="sinema-ilce-grup">
+            <label for="sinema-ilce-filtre" class="sinema-ilce-etiket">İlçe / Yaka</label>
+            <select id="sinema-ilce-filtre" class="sinema-ilce-secim">
+              <option value="tumu">Tüm İstanbul (11 Sinema)</option>
+              <option value="yaka:anadolu">Anadolu Yakası (6)</option>
+              <option value="yaka:avrupa">Avrupa Yakası (5)</option>
+              <optgroup label="Anadolu Yakası İlçeleri">
+                <option value="Kadıköy">Kadıköy</option>
+                <option value="Kartal">Kartal</option>
+                <option value="Maltepe">Maltepe</option>
+                <option value="Üsküdar">Üsküdar</option>
+              </optgroup>
+              <optgroup label="Avrupa Yakası İlçeleri">
+                <option value="Arnavutköy">Arnavutköy</option>
+                <option value="Esenyurt">Esenyurt</option>
+                <option value="Sarıyer">Sarıyer</option>
+                <option value="Şişli">Şişli</option>
+              </optgroup>
+            </select>
+          </div>
+          <p id="sinema-sonuc-sayac" class="sinema-sonuc-sayac" aria-live="polite">11 sinema listeleniyor</p>
+        </div>
+      </section>
+
+      <section aria-label="Sinema listesi">
+        <div class="sinema-rehber-grid">
+
+          <article class="sinema-rehber-kart" data-formatlar="imax screenx premium-cinema" data-ilce="Üsküdar" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Akasya AVM</h2>
+              <span class="sinema-konum-rozet">Üsküdar · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Acıbadem Mahallesi, Çeçen Sokak No:25, Üsküdar / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-imax" aria-label="IMAX"><img src="img/imax-img/imax-logo.jpg" alt="IMAX" width="756" height="195" loading="lazy"></a>
+              <a href="screenx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-screenx" aria-label="ScreenX"><img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo" loading="lazy"></a>
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="4dx screenx" data-ilce="Üsküdar" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Emaar Square Mall</h2>
+              <span class="sinema-konum-rozet">Üsküdar · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Ünalan Mah., Ayazma Cad. No:78 Kapı No:B1-N-15, Üsküdar / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="4dx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-4dx" aria-label="4DX"><img src="img/4dx-img/4dx-logo.svg" alt="4DX" width="500" height="201" loading="lazy"></a>
+              <a href="screenx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-screenx" aria-label="ScreenX"><img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax screenx" data-ilce="Maltepe" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Hilltown Küçükyalı</h2>
+              <span class="sinema-konum-rozet">Maltepe · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Aydınevler Mahallesi, Çamlıca Sitesi Yolu Sk., 34765 Maltepe / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-imax" aria-label="IMAX"><img src="img/imax-img/imax-logo.jpg" alt="IMAX" width="756" height="195" loading="lazy"></a>
+              <a href="screenx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-screenx" aria-label="ScreenX"><img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="starium 4dx" data-ilce="Maltepe" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Maltepe Piazza AVM</h2>
+              <span class="sinema-konum-rozet">Maltepe · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Cevizli Mahallesi, Tugay Yolu Cd. No:71, Maltepe / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="starium.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-starium" aria-label="STARIUM"><img src="img/starium-img/starium-logo.jpg" alt="STARIUM" width="510" height="152" loading="lazy"></a>
+              <a href="4dx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-4dx" aria-label="4DX"><img src="img/4dx-img/4dx-logo.svg" alt="4DX" width="500" height="201" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="premium-cinema" data-ilce="Kartal" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Anatolium Marmara</h2>
+              <span class="sinema-konum-rozet">Kartal · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Soğanlık Yeni Mah., Soğanlık D-100 Kuzey Yanyol Cad. No:72, Kartal / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="premium-cinema" data-ilce="Kadıköy" data-yaka="anadolu">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Tepe Nautilus AVM</h2>
+              <span class="sinema-konum-rozet">Kadıköy · Anadolu</span>
+            </div>
+            <p class="sinema-adres">Fatih Cad. No:1, Acıbadem, Kadıköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax 4dx" data-ilce="Sarıyer" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">İstinyePark AVM</h2>
+              <span class="sinema-konum-rozet">Sarıyer · Avrupa</span>
+            </div>
+            <p class="sinema-adres">İstinyePark AVM, İstinye Bayırı Cad., İstinye, Sarıyer / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-imax" aria-label="IMAX"><img src="img/imax-img/imax-logo.jpg" alt="IMAX" width="756" height="195" loading="lazy"></a>
+              <a href="4dx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-4dx" aria-label="4DX Yeni"><img src="img/4dx-img/4dx-logo.svg" alt="4DX" width="500" height="201" loading="lazy"><span class="yeni-mini-etiket">Yeni</span></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="screenx" data-ilce="Sarıyer" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Vadistanbul AVM</h2>
+              <span class="sinema-konum-rozet">Sarıyer · Avrupa</span>
+            </div>
+            <p class="sinema-adres">Vadistanbul, Ayazağa, Sarıyer / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="screenx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-screenx" aria-label="ScreenX"><img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="screenx" data-ilce="Şişli" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Kanyon AVM</h2>
+              <span class="sinema-konum-rozet">Şişli (Levent) · Avrupa</span>
+            </div>
+            <p class="sinema-adres">Büyükdere Cad. No:185, Levent, Şişli / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="screenx.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-screenx" aria-label="ScreenX"><img src="img/screenx-img/screenx-logo.png" alt="ScreenX" width="800" height="170" class="ters-beyaz-logo" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="imax" data-ilce="Esenyurt" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Marmara Park AVM</h2>
+              <span class="sinema-konum-rozet">Esenyurt · Avrupa</span>
+            </div>
+            <p class="sinema-adres">Güzelyurt Mahallesi, 1. Cadde No:33A, Esenyurt / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="imax.html" class="sinema-format-rozet sinema-logo-rozet sinema-logo-rozet-imax" aria-label="IMAX"><img src="img/imax-img/imax-logo.jpg" alt="IMAX" width="756" height="195" loading="lazy"></a>
+            </div>
+          </article>
+
+          <article class="sinema-rehber-kart" data-formatlar="premium-cinema" data-ilce="Arnavutköy" data-yaka="avrupa">
+            <div class="sinema-kart-ust">
+              <h2 class="sinema-kart-baslik">Avlu 34 AVM</h2>
+              <span class="sinema-konum-rozet">Arnavutköy · Avrupa</span>
+            </div>
+            <p class="sinema-adres">Arnavutköy Merkez Mahallesi, 34275 Arnavutköy / İstanbul</p>
+            <div class="sinema-format-rozetler">
+              <a href="premium-cinema.html" class="sinema-format-rozet etiket-premium">Premium Cinema</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="sinema-bos-durum" class="sinema-bos-durum" hidden>
+          Seçtiğiniz salon formatı ve ilçe kriterine uyan sinema bulunamadı.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 CINEradar</span>
+      <a href="index.html">← Ana Sayfaya Dön</a>
+    </div>
+  </footer>
+
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>CINEradar | Sinema Salon ve Koltuk Deneyimleri</title>
+  <meta name="description" content="İstanbul'daki IMAX, 4DX, ScreenX, STARIUM ve Premium Cinema salon teknolojileri, gerçek saha fotoğrafları ve ideal koltuk rehberi.">
+  <link rel="icon" type="image/svg+xml" href="img/cineradar-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="ust-menu">
+    <div class="konteyner ust-menu-ic">
+      <a href="index.html" class="site-logo">
+        <img src="img/cineradar-logo.svg" alt="CINEradar" width="192" height="40">
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="menu-linkler">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="#salonlar">Salonlar</a></li>
+          <li><a href="deneyim-paylas.html" class="menu-vurgu-buton">Deneyim Paylaş</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="hero-kaydirma-alani" class="hero-kaydirma-alani">
+      <div class="hero-sabit-sahne">
+        <!-- 1. AÇILIŞ SİYAH HERO EKRANI: KAYDIRDIKÇA YUKARI DOĞRU SİLİNEN GİRİŞ SÖZÜ -->
+        <section id="acilis-hero" class="acilis-hero" aria-label="Giriş ekranı">
+          <p id="acilis-hero-yazi" class="acilis-hero-yazi">Bilet almadan önce salona ışığı tut.</p>
+        </section>
+
+        <!-- 2. FENER AÇILIŞ EKRANI: FENER TUTUNCA BELİREN MARKA İMZASI VE ANA MOTTO -->
+        <section id="fener-alani" class="fener-alani" aria-label="Fener etkileşimli açılış ekranı">
+          <!-- İmleci / dokunuşu takip eden gerçekçi ve akıcı fener ışık hüzmesi -->
+          <div id="fener-isik-izi" class="fener-isik-izi" aria-hidden="true"></div>
+
+          <!-- Feneri karanlığa tutunca altta ortaya çıkan ana motto -->
+          <div class="fener-gizli-katman">
+            <h1 class="fener-gizli-motto">
+              Işıklar söndüğünde<br><span>kaliteyi, konforu ve en iyi açıyı</span> biz aydınlatıyoruz.
+            </h1>
+          </div>
+
+          <div class="fener-alt-ipucu">
+            <button type="button" id="fener-isik-buton" class="fener-isik-buton" aria-pressed="false">
+              <svg class="fener-buton-ikon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+                <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M8 1.6v1.8M8 12.6v1.8M1.6 8h1.8M12.6 8h1.8M3.5 3.5l1.3 1.3M11.2 11.2l1.3 1.3M12.5 3.5l-1.3 1.3M4.8 11.2l-1.3 1.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+              <span class="fener-isik-metin">Işığı Aç</span>
+            </button>
+            <span class="fener-kapsul-ayrac" aria-hidden="true"></span>
+            <a href="#salonlar" class="asagi-kaydir-link">
+              <span>Salonları Keşfet</span>
+              <span class="asagi-kaydir-ok" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- SALONLAR BÖLÜMÜ -->
+    <section id="salonlar" class="bolum">
+      <div class="konteyner">
+        <div class="bolum-baslik-alani">
+          <h2 class="bolum-baslik">Özel Sinema Salon Teknolojileri</h2>
+        </div>
+
+        <!-- İHTİYACA GÖRE HIZLI SALON KARAR YARDIMCISI -->
+        <div class="hizli-secim-bar" role="group" aria-label="Önceliğinize göre salon filtrele">
+          <span class="hizli-secim-etiket">Önceliğiniz:</span>
+          <button type="button" class="salon-filtre-buton aktif" data-salon-filtre="tumu" aria-pressed="true">Tüm Salonlar (5)</button>
+          <button type="button" class="salon-filtre-buton" data-salon-filtre="dev-perde" aria-pressed="false">Dev Perde &amp; Ses</button>
+          <button type="button" class="salon-filtre-buton" data-salon-filtre="konfor" aria-pressed="false">VIP Koltuk Konforu</button>
+          <button type="button" class="salon-filtre-buton" data-salon-filtre="efekt" aria-pressed="false">Hareket &amp; 270° Efekt</button>
+        </div>
+
+        <!-- 5'Lİ SALON KARTLARI İZGARASI -->
+        <div class="salon-kartlari-grid">
+
+          <!-- 1. IMAX -->
+          <article class="salon-kart" data-kategori="dev-perde">
+            <a href="imax.html" class="kart-gorsel-link">
+              <img src="img/imax-img/imax-kapi.jpg" alt="IMAX Salon 7 mavi ışıklı giriş kapısı" width="900" height="1600" class="kapak-odak-imax" fetchpriority="high">
+              <span class="salon-logo-rozet salon-logo-rozet-imax">
+                <img src="img/imax-img/imax-logo.jpg" alt="" width="756" height="195" aria-hidden="true">
+              </span>
+              <!-- GEÇİCİ OLARAK KALDIRILDI (puanlama):
+              <span class="kart-puan-rozet" aria-label="CINEradar puanı 10 üzerinden 9.3">★ 9.3</span>
+              -->
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-slogan">Maksimum Görüntü ve Kristal Ses Kalitesi!</h3>
+              <a href="imax.html" class="incele-buton" aria-label="İncele — IMAX salonu">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="sinemalar.html?salon=imax" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.3a4.9 4.9 0 0 0-4.9 4.9c0 3.5 4.9 8.5 4.9 8.5s4.9-5 4.9-8.5A4.9 4.9 0 0 0 8 1.3zm0 6.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z"/></svg>
+                  </span>
+                  <span>Hangi sinemalarda?</span>
+                </a>
+                <!-- GEÇİCİ OLARAK KALDIRILDI (puan ve koltuklar):
+                <a href="imax.html#deneyim" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.5l2 4.1 4.5.7-3.2 3.1.8 4.5L8 11.8l-4.1 2.1.8-4.5L1.5 6.3l4.5-.7z"/></svg>
+                  </span>
+                  <span>Puan &amp; koltuklar</span>
+                </a>
+                -->
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. 4DX -->
+          <article class="salon-kart" data-kategori="efekt">
+            <a href="4dx.html" class="kart-gorsel-link">
+              <img src="img/4dx-img/4dx-kapi.jpg" alt="4DX Salon 04 giriş tabelası ve koltuk yerleşim panosu" width="900" height="1600" class="kapak-odak-4dx" loading="lazy">
+              <span class="salon-logo-rozet">
+                <img src="img/4dx-img/4dx-logo.svg" alt="" width="500" height="201" aria-hidden="true">
+              </span>
+              <span class="kart-puan-rozet" aria-label="CINEradar puanı 10 üzerinden 8.8">★ 8.8</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-slogan">Filme Göre Hareket Eden Koltuklar!</h3>
+              <a href="4dx.html" class="incele-buton" aria-label="İncele — 4DX salonu">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="sinemalar.html?salon=4dx" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.3a4.9 4.9 0 0 0-4.9 4.9c0 3.5 4.9 8.5 4.9 8.5s4.9-5 4.9-8.5A4.9 4.9 0 0 0 8 1.3zm0 6.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z"/></svg>
+                  </span>
+                  <span>Hangi sinemalarda?</span>
+                </a>
+                <a href="4dx.html#deneyim" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.5l2 4.1 4.5.7-3.2 3.1.8 4.5L8 11.8l-4.1 2.1.8-4.5L1.5 6.3l4.5-.7z"/></svg>
+                  </span>
+                  <span>Puan &amp; koltuklar</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. SCREENX -->
+          <article class="salon-kart" data-kategori="efekt dev-perde">
+            <a href="screenx.html" class="kart-gorsel-link">
+              <img src="img/screenx-img/screenx-kapi.jpg" alt="ScreenX Salon 06 kırmızı ışıklı giriş kapısı" width="1600" height="900" class="kapak-odak-screenx" loading="lazy">
+              <span class="salon-logo-rozet salon-logo-rozet-screenx">
+                <img src="img/screenx-img/screenx-logo.png" alt="" width="800" height="170" class="ters-beyaz-logo" aria-hidden="true">
+              </span>
+              <span class="kart-puan-rozet" aria-label="CINEradar puanı 10 üzerinden 8.7">★ 8.7</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-slogan">270 Derece Üç Cepheli Panoramik Perde!</h3>
+              <a href="screenx.html" class="incele-buton" aria-label="İncele — ScreenX salonu">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="sinemalar.html?salon=screenx" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.3a4.9 4.9 0 0 0-4.9 4.9c0 3.5 4.9 8.5 4.9 8.5s4.9-5 4.9-8.5A4.9 4.9 0 0 0 8 1.3zm0 6.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z"/></svg>
+                  </span>
+                  <span>Hangi sinemalarda?</span>
+                </a>
+                <a href="screenx.html#deneyim" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.5l2 4.1 4.5.7-3.2 3.1.8 4.5L8 11.8l-4.1 2.1.8-4.5L1.5 6.3l4.5-.7z"/></svg>
+                  </span>
+                  <span>Puan &amp; koltuklar</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. STARIUM -->
+          <article class="salon-kart" data-kategori="dev-perde">
+            <a href="starium.html" class="kart-gorsel-link">
+              <img src="img/starium-img/starium-kapi.jpg" alt="STARIUM Salon 01 ışıklı giriş kapısı ve koltuk panosu" width="900" height="1600" class="kapak-odak-starium" loading="lazy">
+              <span class="salon-logo-rozet salon-logo-rozet-starium">
+                <img src="img/starium-img/starium-logo.jpg" alt="" width="510" height="152" aria-hidden="true">
+              </span>
+              <!-- GEÇİCİ OLARAK KALDIRILDI (puanlama):
+              <span class="kart-puan-rozet" aria-label="CINEradar puanı 10 üzerinden 9.0">★ 9.0</span>
+              -->
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-slogan">Daha Gerçekçi ve Canlı Görüntü!</h3>
+              <a href="starium.html" class="incele-buton" aria-label="İncele — STARIUM salonu">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="sinemalar.html?salon=starium" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.3a4.9 4.9 0 0 0-4.9 4.9c0 3.5 4.9 8.5 4.9 8.5s4.9-5 4.9-8.5A4.9 4.9 0 0 0 8 1.3zm0 6.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z"/></svg>
+                  </span>
+                  <span>Hangi sinemalarda?</span>
+                </a>
+                <!-- GEÇİCİ OLARAK KALDIRILDI (puan ve koltuklar):
+                <a href="starium.html#deneyim" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.5l2 4.1 4.5.7-3.2 3.1.8 4.5L8 11.8l-4.1 2.1.8-4.5L1.5 6.3l4.5-.7z"/></svg>
+                  </span>
+                  <span>Puan &amp; koltuklar</span>
+                </a>
+                -->
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. PREMIUM CINEMA -->
+          <article class="salon-kart" data-kategori="konfor">
+            <a href="premium-cinema.html" class="kart-gorsel-link">
+              <img src="img/premium-img/premium-kapi.jpg" alt="Premium Cinema Salon 05 girişi ve oturma planı" width="900" height="1600" class="kapak-odak-premium" loading="lazy">
+              <span class="salon-etiket etiket-premium kart-metin-rozet">PREMIUM CINEMA</span>
+              <span class="kart-puan-rozet" aria-label="CINEradar puanı 10 üzerinden 8.9">★ 8.9</span>
+            </a>
+            <div class="kart-govde">
+              <h3 class="kart-slogan">Deri Koltuklarda Konforlu Sinema Deneyimi!</h3>
+              <a href="premium-cinema.html" class="incele-buton" aria-label="İncele — Premium Cinema salonu">İncele</a>
+              <div class="kart-alt-linkler">
+                <a href="sinemalar.html?salon=premium-cinema" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.3a4.9 4.9 0 0 0-4.9 4.9c0 3.5 4.9 8.5 4.9 8.5s4.9-5 4.9-8.5A4.9 4.9 0 0 0 8 1.3zm0 6.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z"/></svg>
+                  </span>
+                  <span>Hangi sinemalarda?</span>
+                </a>
+                <a href="premium-cinema.html#deneyim" class="kart-mini-link">
+                  <span class="mini-ikon" aria-hidden="true">
+                    <svg viewBox="0 0 16 16"><path d="M8 1.5l2 4.1 4.5.7-3.2 3.1.8 4.5L8 11.8l-4.1 2.1.8-4.5L1.5 6.3l4.5-.7z"/></svg>
+                  </span>
+                  <span>Puan &amp; koltuklar</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="konteyner alt-bilgi-ic">
+      <span>© 2026 CINEradar</span>
+    </div>
+  </footer>
+
+  <button type="button" id="misir-fab" class="misir-fab" aria-label="Sayfanın başına dön">
+    <span class="misir-fab-etiket" aria-hidden="true">Yukarı Çık</span>
+    <img src="img/popcorn-fab.png" alt="" width="320" height="320" loading="lazy">
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
